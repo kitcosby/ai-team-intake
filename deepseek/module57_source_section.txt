@@ -1,0 +1,114 @@
+1.IX.E — Exact source boundary of Book 1
+
+Theorem 1.IX.T4 — Source-provenance theorem [R]
+
+The mathematical content of Book 1 is supported by:
+
+• the revised inherited framework certified in Book 0;
+
+• ordinary real arithmetic, trigonometry, analysis, topology, and the limited smooth-manifold facts explicitly invoked;
+
+• and claim-level re-derivation of the pre-operator mathematical content historically present in T0–T3.
+
+No post-T3 physics import, later T-series result, S-series result, loose-paper conjecture, empirical calibration, spreadsheet pattern, or conversational exploration is required as a premise of Book 1.
+
+Proof.
+
+The source provenance of each section has been recorded in its closure ledger. Sections 1.I–1.VII draw their historical mathematical questions primarily from T0 but re-establish the relevant statements in the revised dependency order. Section 1.VIII uses T0’s minimality distinctions and standard mathematical representation results, while explicitly deferring T1’s empirical-coordinate invariance theorem. No theorem in Book 1 requires later physical or empirical material. ∎
+
+Corollary 1.IX.C8 — Historical agreement is not dependency
+
+A later historical source may agree with a Book 1 theorem or contain an earlier version of it. That agreement does not make the later source a premise of the reconstructed proof.
+
+Corollary 1.IX.C9 — Historical disagreement is auditable
+
+If a later historical document uses a different sign convention, domain, notation, seam rule, or physical interpretation, the disagreement must be handled downstream as a source-reconciliation question. It does not silently alter the certified Book 1 mathematics.
+
+1.IX.F — Certification of the symbol and collision policy
+
+Theorem 1.IX.T5 — Book 1 symbol-certification theorem [R]
+
+Every symbol materially used in Book 1 is either:
+
+1. inherited standard mathematical notation;
+
+2. defined in the Book 1 Legend of Symbols and formally introduced in the body before theorem-level use;
+
+3. or explicitly marked as reserved for a later book.
+
+The collision policy fixed in 1.I remains in force.
+
+In particular:
+
+• H remains reserved for the later harmonic carrier and has not been used for a phase translation;
+
+• τ_a denotes phase translation;
+
+• ι and ι_d denote the two scalar reflections;
+
+• Σ, Σ_s, and Σ_c denote seam sets;
+
+• O_j denotes geometric octants while [O] is a domain tag;
+
+• ρ and δ remain reserved for later roles rather than being reused casually;
+
+• and the unnamed reciprocal-conjugate factors retain the neutral Book 1 notation F_s^± and F_c^± until Book 2.
+
+Proof.
+
+This follows from the Legend of Symbols, the collision rules of 1.I, and the definitions introduced section by section. ∎
+
+Corollary 1.IX.C10 — Historical aliases are not parallel current notation
+
+Retired historical symbols may appear in provenance notes, but they do not create alternate current definitions. The reconstructed manuscript has one active notation at each dependency layer.
+
+1.IX.G — What Book 1 has established
+
+Theorem 1.IX.T6 — Book 1 mathematical-constitution theorem [R]
+
+Relative to the inherited mathematical background and the revised source boundary, Book 1 establishes all of the following without a Projection-specific mathematical axiom:
+
+1. a lifted real phase coordinate with distinct 2π and π quotient spaces;
+
+2. exact quotient fibers and the information lost at each quotient;
+
+3. the analytic seam set Σ and its sine-zero and cosine-zero subclasses;
+
+4. the common reciprocal-trigonometric domain D and its quadrant decomposition;
+
+5. the geometric octant refinement without physical interpretation;
+
+6. the exact branch records α, β, and ε and the lawful global treatment of absolute values;
+
+7. four positive unnamed reciprocal-conjugate factors;
+
+8. exact reciprocal pairing, reflection exchange, complementary exchange, quarter-turn transport, and π-periodicity of those factors;
+
+9. principal and transported half-angle charts, exact ranges, monotonicity, midpoint values, and octant comparison ordering;
+
+10. channel-natural domains D_s and D_c and the distinction between common-domain exclusion and function-specific singularity;
+
+11. exact one-sided boundary traces, removable opposite-channel omissions, and own-channel zero–pole exchange;
+
+12. the split-boundary space D̂, its two directional seam copies, the gluing quotient, and the separation between split bookkeeping and glued continuation;
+
+13. the distinction among display, generator, axiomatic, and interpretive minimality;
+
+14. reconstruction invariance under invertible coordinate change;
+
+15. the complete-circle obstruction to one global continuous injective real scalar;
+
+16. the exact task-factorization criterion for lossy compression;
+
+17. the no-smuggling theorem and domain nonpromotion firewall;
+
+18. and a complete source/status ledger for the transition into the named operator calculus.
+
+Proof.
+
+Items 1–18 summarize the proved results of Sections 1.II–1.IX. Each item is supported by the theorem and closure ledgers already established. ∎
+
+Corollary 1.IX.C11 — Book 1 is mathematically substantive but physically uncommitted
+
+The book establishes an exact reciprocal-trigonometric representation theory, but it does not establish what, if anything, that mathematics represents in nature.
+

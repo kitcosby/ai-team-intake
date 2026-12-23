@@ -1,0 +1,76 @@
+1.VII — BOUNDARY LIMITS, CONTINUOUS EXTENSION, GLUING, AND SPLIT-BOUNDARY GRAMMAR
+
+1.VII.A — Common domain versus channel-natural domains
+
+The common domain D was chosen because all four reciprocal-trigonometric constituents must coexist there. That common restriction must not be mistaken for the natural domain of each individual channel.
+
+Definition 1.VII.D1 — Sine-channel natural domain
+
+Define
+
+D_s=ℝ\Σ_s.
+
+On D_s, the functions csc x and cot x are finite, so the two sine-channel factors
+
+|csc x|±cot x
+
+are ordinary finite real functions.
+
+Definition 1.VII.D2 — Cosine-channel natural domain
+
+Define
+
+D_c=ℝ\Σ_c.
+
+On D_c, the functions sec x and tan x are finite, so the two cosine-channel factors
+
+|sec x|±tan x
+
+are ordinary finite real functions.
+
+Theorem 1.VII.T1 — Common-domain intersection [D]
+
+The four-factor common domain is
+
+D=D_s∩D_c.
+
+Proof.
+
+The sine channel requires sin x≠0 and the cosine channel requires cos x≠0. Their simultaneous domain is therefore the set on which both conditions hold, namely ℝ\(Σ_s∪Σ_c)=D. ∎
+
+Corollary 1.VII.C1 — Not every exclusion from D is a singularity of every channel
+
+At a cosine-zero seam b∈Σ_c, the sine-channel factors are regular because sin b=±1. At a sine-zero seam b∈Σ_s, the cosine-channel factors are regular because cos b=±1.
+
+Thus “excluded from the common domain D” and “singular for this particular function” are different statements.
+
+Theorem 1.VII.T2 — Opposite-seam regular values [R]
+
+At every cosine-zero seam b∈Σ_c,
+
+|csc b|+cot b=1,
+
+|csc b|−cot b=1.
+
+At every sine-zero seam b∈Σ_s,
+
+|sec b|+tan b=1,
+
+|sec b|−tan b=1.
+
+Proof.
+
+If b∈Σ_c, then cos b=0 and sin b=±1. Hence |csc b|=1 and cot b=0. The sine-channel identities follow.
+
+If b∈Σ_s, then sin b=0 and cos b=±1. Hence |sec b|=1 and tan b=0. The cosine-channel identities follow. ∎
+
+Corollary 1.VII.C2 — Channelwise extension from D to its natural domain
+
+The sine-channel factors defined in 1.V on D extend uniquely and smoothly to D_s by the same formulas |csc x|±cot x.
+
+The cosine-channel factors extend uniquely and smoothly to D_c by the same formulas |sec x|±tan x.
+
+At the newly admitted opposite-seam points, the value is 1.
+
+This is not a regularization by convention. The formulas were already ordinary smooth functions there; only the four-factor common-domain restriction had temporarily excluded those points.
+

@@ -1,0 +1,110 @@
+1.VIII.F — Lossy compression and task-relative sufficiency
+
+Definition 1.VIII.D11 — Compression map
+
+Let Z be a representation image and let
+
+χ:Z→W
+
+be any map. The map χ is a compression when the downstream representation uses χ(z) instead of the full z.
+
+The compression is lossless on Z when χ is injective and lossy when χ is not injective.
+
+Definition 1.VIII.D12 — Mathematical task map
+
+A task map is a declared function
+
+u:Z→Y
+
+whose value is the mathematical output the representation is required to preserve for a particular task.
+
+Theorem 1.VIII.T6 — Exact task-factorization criterion [D]
+
+A compression χ:Z→W preserves the task u exactly if and only if u is constant on every fiber of χ.
+
+Equivalently, exact preservation holds if and only if there exists a map
+
+ū:χ(Z)→Y
+
+such that
+
+u=ū∘χ
+
+on Z.
+
+Proof.
+
+If u=ū∘χ and χ(z₁)=χ(z₂), then
+
+u(z₁)=ū(χ(z₁))=ū(χ(z₂))=u(z₂),
+
+so u is constant on each fiber.
+
+Conversely, suppose u is constant on every fiber. For w∈χ(Z), choose any z with χ(z)=w and define
+
+ū(w)=u(z).
+
+Fiber constancy makes this definition independent of the chosen z. Hence u=ū∘χ. ∎
+
+Corollary 1.VIII.C8 — Lossy can be sufficient without being complete
+
+A noninjective compression may preserve one task exactly while destroying information required by another task.
+
+Therefore “lossy” does not mean “useless,” and “sufficient for this task” does not mean “complete representation of the original state.”
+
+Corollary 1.VIII.C9 — Quotient sufficiency is task-relative
+
+The folding
+
+κ:𝕋₂π→𝕋π
+
+is lossy relative to recovery of phase modulo 2π because it identifies [x]₂π and [x+π]₂π. Yet it is sufficient for every π-periodic task, including evaluation of the four-factor family proved in 1.V.
+
+This is a direct example of Theorem 1.VIII.T6.
+
+Negative Theorem 1.VIII.N1 — More outputs cannot undo a prior noninjective compression
+
+Suppose χ identifies z₁≠z₂. Then no deterministic downstream function
+
+G:W→Y
+
+can produce different outputs for z₁ and z₂ from χ(z) alone.
+
+Proof.
+
+Both states supply the same downstream input χ(z₁)=χ(z₂). A deterministic function takes one value on one input. ∎
+
+Corollary 1.VIII.C10 — Display expansion is not information recovery
+
+A downstream map may turn one compressed scalar into ten, one hundred, or infinitely many displayed quantities. If those quantities are all deterministic functions of the same compressed value, distinctions already collapsed by the compression remain collapsed.
+
+1.VIII.G — Invariant content
+
+Definition 1.VIII.D13 — Reconstruction invariant
+
+A reconstruction invariant of an information-equivalence class is any property of the represented state distinctions that is preserved under every admitted invertible change of representation.
+
+Examples include injectivity or noninjectivity relative to a fixed state set, fiber cardinalities under a transported map, intrinsic smooth dimension under diffeomorphic coordinate change, and whether a declared state distinction is reconstructible.
+
+By contrast, raw coordinate values, coefficient patterns, plotting axes, apparent linearity, and the number of ambient display components need not be invariant.
+
+Theorem 1.VIII.T7 — Fiber structure under invertible output coordinate change [D]
+
+Let E:𝒮→Z and let T:E(𝒮)→Z' be bijective. Define E'=T∘E. Then for every s₁,s₂∈𝒮,
+
+E(s₁)=E(s₂)
+
+if and only if
+
+E'(s₁)=E'(s₂).
+
+Hence E and E' induce exactly the same partition of 𝒮 into reconstruction fibers.
+
+Proof.
+
+If E(s₁)=E(s₂), applying T gives equality of E'. Conversely, equality of E' and injectivity of T imply equality of E. ∎
+
+Corollary 1.VIII.C11 — Information loss is invariant under later invertible coordinates
+
+Once a representation has identified two states, any later invertible reparameterization of that representation preserves the identification. An invertible change of output coordinates cannot restore the missing distinction.
+

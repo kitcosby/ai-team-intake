@@ -1,0 +1,74 @@
+1.V.D — Reflection and complementary exchange
+
+The reciprocal structure is not merely algebraic; the normalized phase involutions exchange the conjugate factors exactly.
+
+Theorem 1.V.T5 — Phase-reflection conjugation [D]
+
+Under ι(x)=−x,
+
+F_s^+(−x)=F_s^−(x),
+
+F_s^−(−x)=F_s^+(x),
+
+F_c^+(−x)=F_c^−(x),
+
+F_c^−(−x)=F_c^+(x).
+
+Proof.
+
+Absolute secant and cosecant are even, while tangent and cotangent are odd:
+
+|csc(−x)|=|csc x|,
+
+cot(−x)=−cot x,
+
+|sec(−x)|=|sec x|,
+
+tan(−x)=−tan x.
+
+Substitution into the four definitions gives the result. ∎
+
+Corollary 1.V.C5 — Reflection is reciprocal inversion [D]
+
+Combining Theorem 1.V.T5 with reciprocal conjugacy,
+
+F_s^+(−x)=1/F_s^+(x),
+
+F_c^+(−x)=1/F_c^+(x),
+
+and likewise for the minus factors.
+
+Thus phase reflection acts as inversion within each positive conjugate channel.
+
+Theorem 1.V.T6 — Complementary-reflection channel exchange [D]
+
+Under ι_d(x)=π/2−x,
+
+F_s^+(ι_d x)=F_c^+(x),
+
+F_s^−(ι_d x)=F_c^−(x),
+
+F_c^+(ι_d x)=F_s^+(x),
+
+F_c^−(ι_d x)=F_s^−(x).
+
+Proof.
+
+Use
+
+sin(π/2−x)=cos x,
+
+cos(π/2−x)=sin x,
+
+so
+
+|csc(π/2−x)|=|sec x|,
+
+cot(π/2−x)=tan x,
+
+and similarly in the opposite channel. ∎
+
+Corollary 1.V.C6 — Complementarity preserves conjugate sign
+
+The complementary reflection exchanges sine and cosine channels without exchanging plus and minus. Phase reflection exchanges plus and minus without exchanging channels. These are distinct symmetries and must not be conflated.
+

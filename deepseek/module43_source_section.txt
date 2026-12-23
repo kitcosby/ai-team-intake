@@ -1,0 +1,68 @@
+1.VI.E — Midpoint values and why octants matter
+
+The octant subdivision introduced in 1.III becomes mathematically useful because the two plus factors cross exactly once inside each quadrant, at the quadrant midpoint.
+
+Definition 1.VI.D2 — Quadrant midpoint [Q]
+
+For each k∈ℤ, define
+
+m_k=(2k+1)π/4.
+
+Then m_k is the common boundary between O_{2k} and O_{2k+1} and satisfies
+
+ξ_k(m_k)=π/4.
+
+Theorem 1.VI.T8 — Exact midpoint values [Q]
+
+Let ε be the constant branch sign on Q_k. At x=m_k,
+
+F_s^+(m_k)=F_c^+(m_k)=√2+ε,
+
+F_s^−(m_k)=F_c^−(m_k)=√2−ε.
+
+Proof.
+
+If k is even, ε=+1. The even-chart formulas at ξ_k=π/4 give
+
+cot(π/8)=tan(3π/8)=√2+1,
+
+and
+
+tan(π/8)=tan(π/8)=√2−1.
+
+If k is odd, ε=−1. The odd-chart formulas exchange the two values, giving plus factors √2−1 and minus factors √2+1. These two cases are exactly √2±ε. ∎
+
+Corollary 1.VI.C7 — Reciprocal midpoint pair [Q]
+
+At every quadrant midpoint,
+
+(√2+ε)(√2−ε)=1,
+
+so the common plus value and common minus value remain reciprocal conjugates.
+
+Theorem 1.VI.T9 — Octant comparison ordering [O]
+
+For x∈O_{2k}, the first octant of Q_k,
+
+F_s^+(x)>F_c^+(x),
+
+F_s^−(x)<F_c^−(x).
+
+For x∈O_{2k+1}, the second octant of Q_k,
+
+F_s^+(x)<F_c^+(x),
+
+F_s^−(x)>F_c^−(x).
+
+At their common boundary m_k, the corresponding factors are equal.
+
+Proof.
+
+By Theorem 1.VI.T7, F_s^+ decreases strictly across Q_k while F_c^+ increases strictly. Theorem 1.VI.T8 gives their unique crossing at m_k. Hence the stated ordering holds on the two sides.
+
+The minus-factor inequalities follow by reciprocal inversion of positive quantities. ∎
+
+Clarification 1.VI.CL2 — Comparison ordering is not yet operator dominance
+
+The inequalities in Theorem 1.VI.T9 are exact mathematical comparisons. Book 1 does not attach a physical meaning such as dominant channel, active mode, growth sector, energy preference, or causal direction to the larger value. Any such interpretation is downstream.
+

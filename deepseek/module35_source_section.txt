@@ -1,0 +1,80 @@
+1.V.C — Sum, difference, and threshold identities
+
+Theorem 1.V.T3 — Channel reconstruction by sum and difference [D]
+
+For every x∈D,
+
+F_s^+ + F_s^− = 2|csc x|,
+
+F_s^+ − F_s^− = 2cot x,
+
+F_c^+ + F_c^− = 2|sec x|,
+
+F_c^+ − F_c^− = 2tan x.
+
+Proof.
+
+Add and subtract the defining expressions. ∎
+
+Corollary 1.V.C3 — Each conjugate pair determines its envelope and signed tangent variable [D]
+
+The sine pair determines
+
+|csc x|=(F_s^+ + F_s^−)/2,
+
+cot x=(F_s^+ − F_s^−)/2,
+
+while the cosine pair determines
+
+|sec x|=(F_c^+ + F_c^−)/2,
+
+tan x=(F_c^+ − F_c^−)/2.
+
+Theorem 1.V.T4 — Unit-threshold classification [D]
+
+For the sine channel,
+
+F_s^+>1  ⇔ cot x>0,
+
+F_s^+=1  ⇔ cot x=0,
+
+F_s^+<1  ⇔ cot x<0.
+
+Likewise,
+
+F_c^+>1  ⇔ tan x>0,
+
+F_c^+=1  ⇔ tan x=0,
+
+F_c^+<1  ⇔ tan x<0.
+
+On D, the equalities F_s^+=1 and F_c^+=1 never occur.
+
+Proof.
+
+Because F_s^+F_s^−=1 with both factors positive,
+
+F_s^+>1 ⇔ F_s^+>F_s^−.
+
+By Theorem 1.V.T3,
+
+F_s^+−F_s^−=2cot x,
+
+so the sign of F_s^+−1 agrees with the sign of cot x. The equality case would require cot x=0, which occurs when cos x=0, excluded from D. The cosine-channel statement is identical, with tan x=0 requiring sin x=0, also excluded from D. ∎
+
+Corollary 1.V.C4 — Common threshold side is ε [D]
+
+Because
+
+sgn(tan x)=sgn(cot x)=ε,
+
+we have
+
+ε=+1  ⇔ F_s^+>1 and F_c^+>1,
+
+ε=−1  ⇔ F_s^+<1 and F_c^+<1.
+
+Equivalently, when ε=+1 the minus factors lie in (0,1), and when ε=−1 the minus factors lie in (1,∞).
+
+Thus the product sign ε may be read from which side of the unit threshold either plus factor occupies. This is a mathematical branch statement, not a physical binary observable.
+

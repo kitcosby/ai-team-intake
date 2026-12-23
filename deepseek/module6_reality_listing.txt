@@ -1,0 +1,39 @@
+# Module 6 reality listing — prepared by Muse loop, 2026-11-27
+# Source index: ~/workspace/DOCUMENTATION.md (2242 bytes as named in QUEUE.md; actual size checked below)
+# DOCUMENTATION.md actual size: 2242 bytes
+# For LOCAL entries: exists yes/no, size in bytes, first heading line if markdown (first line starting with '#'), else first non-empty line truncated.
+# For URL entries: local filesystem check NOT APPLICABLE — marked URL-ONLY (the loop did not fetch URLs for this listing; status for those rows should be UNVERIFIABLE-FROM-EXCERPTS unless you can verify from the excerpt text alone).
+
+1. URL | https://github.com/kitcosby/rad-pipeline | exists=n/a (url-only) | size=- | first_heading=-
+2. URL | https://github.com/kitcosby/rad-pipeline/blob/main/docs/ARCHITECTURE.md | exists=n/a (url-only) | size=- | first_heading=-
+3. LOCAL | workspace/rad-pipeline/discovery/docs/ARCHITECTURE.md | exists=yes | size=15160 | first_heading=# Architecture-Led Rapid Application Development Pipeline
+4. LOCAL | workspace/rad-pipeline/discovery/docs/IMPLEMENTATION-PLAN.md | exists=yes | size=8284 | first_heading=# RAD Pipeline — Implementation Plan
+5. LOCAL | workspace/rad-pipeline/discovery/docs/CONTRACTS.md | exists=yes | size=4988 | first_heading=# RAD Pipeline — Core Contracts v0.1
+6. LOCAL | workspace/rad-pipeline/discovery/docs/STATE-MACHINE.md | exists=yes | size=2272 | first_heading=# RAD Pipeline — State Transition Rules v0.1
+7. LOCAL | workspace/rad-pipeline/discovery/docs/INTEGRATION-MAP.md | exists=yes | size=10083 | first_heading=# RAD Pipeline — Existing Infrastructure and Queue Integration Map
+8. LOCAL | workspace/rad-pipeline/discovery/docs/GPT-BRIEF.md | exists=yes | size=7455 | first_heading=# GPT Standing Brief — Lampy work queue
+9. LOCAL | workspace/rad-pipeline/COLD-START.md | exists=yes | size=10232 | first_heading=# Cold-Start Packet — RAD team state in one read
+10. LOCAL | workspace/GPT-TRANSFER-PROMPT-2026-11-27.md | exists=yes | size=6129 | first_heading=# GPT transfer prompt — pipeline work (2026-11-27)
+11. LOCAL | workspace/GEMINI-ONBOARDING-2026-11-27.md | exists=yes | size=5512 | first_heading=# Gemini onboarding — Kit Cosby's research program (2026-11-27)
+12. LOCAL | workspace/rad-pipeline/CHARTER-DRAFT.md | exists=yes | size=4692 | first_heading=# RAD team charter — division of labor (DRAFT, agent-negotiated)
+13. URL | https://github.com/kitcosby/bible-project | exists=n/a (url-only) | size=- | first_heading=-
+14. URL | https://github.com/kitcosby/BibleApp | exists=n/a (url-only) | size=- | first_heading=-
+15. URL | https://github.com/kitcosby/BibleApp-pwa | exists=n/a (url-only) | size=- | first_heading=-
+16. LOCAL | workspace/bible-project/WORKS_CITED.md | exists=yes | size=1859 | first_heading=# Works Cited — Bible Project
+17. LOCAL | workspace/bible-project/NOTATION_LEDGER.md | exists=yes | size=108263 | first_heading=# Bible Project — Notation Ledger
+18. LOCAL | workspace/bible-project/README.md | exists=yes | size=30174 | first_heading=# Bible Project
+19. LOCAL | workspace/bible-project/BIBLE_BRIEFING_FOR_CHATGPT.md | exists=yes | size=9052 | first_heading=# Bible project — catch-up briefing (as of 2026-11-07, rev. 2)
+20. URL | https://bibleapp-pwa.vercel.app | exists=n/a (url-only) | size=- | first_heading=-
+21. URL | https://kitcosby.github.io/r-theory-rewrite/ | exists=n/a (url-only) | size=- | first_heading=-
+22. URL | https://github.com/kitcosby/r-theory-rewrite | exists=n/a (url-only) | size=- | first_heading=-
+23. URL | https://github.com/kitcosby/geometry-first | exists=n/a (url-only) | size=- | first_heading=-
+24. URL | https://github.com/kitcosby/euclid-proofs | exists=n/a (url-only) | size=- | first_heading=-
+25. URL | https://github.com/kitcosby/R-Theory | exists=n/a (url-only) | size=- | first_heading=-
+26. URL | https://github.com/kitcosby/lampy-installer | exists=n/a (url-only) | size=- | first_heading=-
+27. URL | https://github.com/kitcosby/lampy-single | exists=n/a (url-only) | size=- | first_heading=-
+28. URL | https://github.com/kitcosby/lampy-admin | exists=n/a (url-only) | size=- | first_heading=-
+29. URL | https://github.com/kitcosby/lampy-deps | exists=n/a (url-only) | size=- | first_heading=-
+30. URL | https://github.com/kitcosby/genealogy | exists=n/a (url-only) | size=- | first_heading=-
+31. LOCAL | workspace/genealogy/verified/VERIFIED.md | exists=yes | size=3027 | first_heading=# The verified tree — "1 Timothy 1:4"
+32. URL | https://github.com/kitcosby/gwen-training | exists=n/a (url-only) | size=- | first_heading=-
+33. URL | https://github.com/kitcosby/qa-ceg | exists=n/a (url-only) | size=- | first_heading=-

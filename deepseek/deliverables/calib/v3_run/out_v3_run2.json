@@ -1,0 +1,211 @@
+{
+  "source": "calib/snippet.md",
+  "generated_by": "run.py v3 (second-attempt checker-tolerance repair)",
+  "results": [
+    {
+      "claim": "Claim 1 (PROVED): S(x)^2 - C(x)^2 = -1 for all real x",
+      "scope": "PROVED",
+      "self_check": true,
+      "statistic": "relative error of closed-form product (-e^-x)(e^x) vs -1; plus relative agreement of closed-form factors with naive S,C",
+      "tolerance": 1e-12,
+      "why": "The factors S-C = -e^-x and S+C = e^x are evaluated directly from the exponential, avoiding the catastrophic cancellation of subtracting two ~1.1e4 operands at |x|=10. The product -e^-x * e^x is identically -1 at unit magnitude, so a relative tolerance is scale-free and honest.",
+      "worst_product_relative_error": 2.2204460492503126e-16,
+      "worst_product_at_x": 10.0,
+      "worst_factor_relative_error": 1.1101120078736241e-16,
+      "worst_factor_at_x": 0.0001,
+      "samples": [
+        0.0,
+        1e-08,
+        0.0001,
+        0.1,
+        1.0,
+        3.0,
+        10.0,
+        -0.1,
+        -1.0,
+        -3.0,
+        -10.0
+      ]
+    },
+    {
+      "claim": "Claim 2 (CHECKED): S(x)=2 has exactly one real solution x = ln(2+sqrt(5)) = 1.4436354751788103...",
+      "scope": "CHECKED",
+      "self_check": true,
+      "statistic": "residual |S(root)-2|; sign change of S-2 on a bracket; min C>0",
+      "tolerance": 1e-15,
+      "why": "Residual is ~1e-16 at double precision; strict monotonicity (S'=C>=1) certifies uniqueness of the root in the bracket.",
+      "root": 1.4436354751788103,
+      "residual": 0.0,
+      "bracket_sign_change": true,
+      "min_derivative_on_bracket": 1.4792577004077854
+    },
+    {
+      "claim": "Claim 3 (ASSERTED): S(x)/x extends continuously to x=0 with value 1",
+      "scope": "ASSERTED",
+      "self_check": true,
+      "statistic": "(A) monotone decrease + shrink ratio of |S(x)/x-1| on |x|=1e-1..1e-5 (above noise floor); (B) series value |S(x)/x-1| at |x|=1e-8 vs 1e-15",
+      "tolerance": {
+        "trend_shrink_ratio_max": 1e-08,
+        "series_dev_max": 1e-15
+      },
+      "why": "S(x)/x-1 = x^2/6+O(x^4). Direct evaluation is reliable while x^2 >> eps (x >= 1e-5); there the deviations shrink like x^2, so a strict decrease plus an 1e-8 shrink ratio is the right limit statement. For x below the noise floor (x=1e-8) direct S(x)/x is rounding-limited, so the series 1+x^2/6+... is used; its deviation is ~x^2/6 ~ 1.7e-17, well under 1e-15.",
+      "trend_mags": [
+        0.1,
+        0.01,
+        0.001,
+        0.0001,
+        1e-05
+      ],
+      "trend_deviations": [
+        0.0016675001984409743,
+        1.6666749992122476e-05,
+        1.6666668134490692e-07,
+        1.6668897373506297e-09,
+        1.2102319146833906e-11
+      ],
+      "trend_strictly_decreasing": true,
+      "trend_shrink_ratio": 7.257761743086413e-09,
+      "series_x_small": 1e-08,
+      "series_value": 1.0,
+      "series_deviation": 0.0,
+      "series_tolerance": 1e-15
+    },
+    {
+      "claim": "Claim 4 (unlabeled): for x>0, S(x)>x; equality only in limit x->0",
+      "scope": null,
+      "self_check": true,
+      "statistic": "sign of S(x)-x for x>0, tiny-x gaps from series x^3/3!+x^5/5!+...; series-vs-direct relative agreement at x=1e-1 (well-conditioned)",
+      "tolerance": {
+        "all_gaps_strictly_positive": true,
+        "series_vs_direct_rel_max": 1e-11
+      },
+      "why": "For x < 1e-4 direct S(x)-x is cancellation-dominated (gap ~ x^3/6 while S ~ x), so the all-positive series certifies the sign. At x=1e-1 the direct form is well-conditioned (gap/S ~ 1.7e-3), so series and direct agree to ~1e-13 relative; 1e-11 is an honest tolerance for that conditioning.",
+      "series_cutoff": 0.0001,
+      "rows": [
+        {
+          "x": 1e-08,
+          "gap": 1.6666666666666668e-25,
+          "method": "series"
+        },
+        {
+          "x": 1e-07,
+          "gap": 1.666666666666667e-22,
+          "method": "series"
+        },
+        {
+          "x": 1e-06,
+          "gap": 1.6666666666667498e-19,
+          "method": "series"
+        },
+        {
+          "x": 1e-05,
+          "gap": 1.6666666666750004e-16,
+          "method": "series"
+        },
+        {
+          "x": 0.0001,
+          "gap": 1.6668896894288937e-13,
+          "method": "direct"
+        },
+        {
+          "x": 0.001,
+          "gap": 1.6666668132409024e-10,
+          "method": "direct"
+        },
+        {
+          "x": 0.01,
+          "gap": 1.666674999210166e-07,
+          "method": "direct"
+        },
+        {
+          "x": 0.1,
+          "gap": 0.00016675001984409188,
+          "method": "direct"
+        },
+        {
+          "x": 1.0,
+          "gap": 0.17520119364380138,
+          "method": "direct"
+        },
+        {
+          "x": 3.0,
+          "gap": 7.017874927409903,
+          "method": "direct"
+        },
+        {
+          "x": 10.0,
+          "gap": 11003.232874703393,
+          "method": "direct"
+        }
+      ],
+      "all_gaps_positive": true,
+      "cross_check_x": 0.1,
+      "cross_check_series_gap": 0.00016675001984402588,
+      "cross_check_direct_gap": 0.00016675001984409188,
+      "cross_check_relative_difference": 3.9580689292745343e-13,
+      "cross_check_tolerance": 1e-11
+    },
+    {
+      "claim": "Claim 5 (INCOMPLETE): partial sums of series for S(1) reach 1e-12 accuracy by the 8th term",
+      "scope": "INCOMPLETE",
+      "self_check": true,
+      "statistic": "first partial-sum index with |sum - S(1)| <= 1e-12",
+      "tolerance": 1e-12,
+      "why": "Terms decay factorially (1/(2k-1)!), so absolute error 1e-12 is reached within a handful of terms; 8 terms is a sound bound and the check verifies it directly.",
+      "first_index_within_tol": 7,
+      "target_S1": 1.1752011936438014,
+      "partial_sums": [
+        [
+          1,
+          1.0,
+          0.17520119364380138
+        ],
+        [
+          2,
+          1.1666666666666667,
+          0.008534526977134638
+        ],
+        [
+          3,
+          1.175,
+          0.00020119364380133398
+        ],
+        [
+          4,
+          1.1751984126984127,
+          2.780945388636269e-06
+        ],
+        [
+          5,
+          1.1752011684303352,
+          2.5213466203766188e-08
+        ],
+        [
+          6,
+          1.1752011934824436,
+          1.6135781599757593e-10
+        ],
+        [
+          7,
+          1.175201193643034,
+          7.673861546209082e-13
+        ],
+        [
+          8,
+          1.1752011936437987,
+          2.6645352591003757e-15
+        ],
+        [
+          9,
+          1.1752011936438016,
+          2.220446049250313e-16
+        ],
+        [
+          10,
+          1.1752011936438016,
+          2.220446049250313e-16
+        ]
+      ]
+    }
+  ]
+}

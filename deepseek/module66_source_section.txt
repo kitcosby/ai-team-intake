@@ -1,0 +1,120 @@
+2.II.G — Midpoint structure and octant ordering
+
+Definition 2.II.D4 — Quadrant midpoint
+
+Let
+
+m_k=(2k+1)π/4.
+
+Then m_k separates the two open octants inside Q_k.
+
+Theorem 2.II.T10 — Exact midpoint values [Q]
+
+At x=m_k,
+
+srx=cxp=√2+ε,
+
+sxp=crx=√2−ε.
+
+Proof.
+
+At the midpoint, ξ_k=π/4. For ε=+1, the relevant values are
+
+cot(π/8)=tan(3π/8)=√2+1
+
+and
+
+tan(π/8)=√2−1.
+
+For ε=−1 the quarter-turn chart exchanges the two reciprocal values. Both cases are represented by √2±ε. ∎
+
+Theorem 2.II.T11 — Octant crossing order [O]
+
+On the first octant O_{2k} of Q_k,
+
+srx>cxp,
+
+sxp<crx.
+
+On the second octant O_{2k+1},
+
+srx<cxp,
+
+sxp>crx.
+
+At m_k the corresponding pairs are equal.
+
+Proof.
+
+Across every quadrant, srx decreases while cxp increases. Their unique crossing is the midpoint value given by Theorem 2.II.T10. Reciprocal inversion reverses the inequalities for sxp and crx. ∎
+
+Clarification 2.II.CL3 — Ordering is mathematical, not physical dominance
+
+The inequalities describe which positive primitive is numerically larger on each octant. No physical preference, active channel, energy dominance, growth mode, chirality, or causal direction is assigned.
+
+2.II.H — Stereographic recovery from the sine half-angle generator
+
+The half-angle coordinate z=srx allows the ordinary trigonometric data modulo the half-turn branch to be written rationally.
+
+Theorem 2.II.T12 — Sine-channel stereographic recovery [D_s]
+
+Let
+
+z=srx>0.
+
+Then
+
+|sin x|=2z/(z²+1),
+
+|csc x|=(z²+1)/(2z),
+
+cot x=(z²−1)/(2z).
+
+Proof.
+
+Because sxp=1/z,
+
+|csc x|=(srx+sxp)/2
+
+=(z+1/z)/2
+
+=(z²+1)/(2z),
+
+and hence
+
+|sin x|=2z/(z²+1).
+
+Similarly,
+
+cot x=(srx−sxp)/2
+
+=(z−1/z)/2
+
+=(z²−1)/(2z). ∎
+
+Corollary 2.II.C5 — Common-domain tangent and cosine magnitude from z [D]
+
+On D, where cot x≠0,
+
+tan x=2z/(z²−1),
+
+and
+
+|cos x|=|z²−1|/(z²+1).
+
+Proof.
+
+Reciprocate the cotangent formula. Then use
+
+|cos x|=|sin x|·|cot x|. ∎
+
+Corollary 2.II.C6 — Signed unit-circle recovery with one half-turn label
+
+If α=sgn(sin x) is supplied in addition to z, then
+
+sin x=2αz/(z²+1),
+
+cos x=α(z²−1)/(z²+1).
+
+Thus z supplies the complete continuous half-period coordinate, while α supplies the discrete half-turn branch needed to reconstruct the signed unit-circle point.
+

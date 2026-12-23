@@ -1,0 +1,122 @@
+1.V — RECIPROCAL-CONJUGATE IDENTITIES BEFORE OPERATOR NAMING
+
+1.V.A — Neutral notation for the four factors
+
+The previous section established the exact global absolute-value envelopes and the sign data required to rationalize them chartwise. We may now study the four reciprocal-conjugate factors as ordinary mathematical functions on D without yet assigning their later canonical R names.
+
+Definition 1.V.D1 — Sine-channel factors [D]
+
+Define
+
+F_s^+(x)=|csc x|+cot x,
+
+F_s^−(x)=|csc x|−cot x.
+
+Definition 1.V.D2 — Cosine-channel factors [D]
+
+Define
+
+F_c^+(x)=|sec x|+tan x,
+
+F_c^−(x)=|sec x|−tan x.
+
+The symbols F_s^± and F_c^± are neutral Book 1 placeholders. They exist only to state the pre-operator mathematics compactly. Book 2 will assign the canonical R-operator names after this section closes.
+
+1.V.B — Positivity and reciprocal conjugacy
+
+Lemma 1.V.L1 — Strict envelope inequality [D]
+
+For every x∈D,
+
+|csc x|>|cot x|
+
+and
+
+|sec x|>|tan x|.
+
+Proof.
+
+From the ordinary Pythagorean reciprocal identities,
+
+csc²x−cot²x=1,
+
+sec²x−tan²x=1.
+
+Therefore
+
+|csc x|²−|cot x|²=1>0,
+
+|sec x|²−|tan x|²=1>0.
+
+Both leading magnitudes are positive, so the first magnitude in each pair is strictly larger than the second. ∎
+
+Theorem 1.V.T1 — Positivity of the four factors [D]
+
+For every x∈D,
+
+F_s^+(x)>0,
+
+F_s^−(x)>0,
+
+F_c^+(x)>0,
+
+F_c^−(x)>0.
+
+Proof.
+
+For either sign,
+
+|csc x|±cot x ≥ |csc x|−|cot x|>0
+
+by Lemma 1.V.L1. The cosine-channel proof is identical. ∎
+
+Theorem 1.V.T2 — Exact reciprocal conjugacy [D]
+
+For every x∈D,
+
+F_s^+(x)F_s^−(x)=1,
+
+F_c^+(x)F_c^−(x)=1.
+
+Proof.
+
+Using difference of squares,
+
+F_s^+F_s^−
+
+=(|csc x|+cot x)(|csc x|−cot x)
+
+=|csc x|²−cot²x
+
+=csc²x−cot²x
+
+=1.
+
+Likewise,
+
+F_c^+F_c^−
+
+=(|sec x|+tan x)(|sec x|−tan x)
+
+=sec²x−tan²x
+
+=1. ∎
+
+Corollary 1.V.C1 — Mutual inversion [D]
+
+Because all four factors are positive and nonzero,
+
+F_s^−=1/F_s^+,
+
+F_s^+=1/F_s^−,
+
+F_c^−=1/F_c^+,
+
+F_c^+=1/F_c^−.
+
+Thus each channel consists of one positive scalar and its exact reciprocal.
+
+Corollary 1.V.C2 — No zero and no sign ambiguity on D
+
+None of the four factors vanishes or becomes negative anywhere on D. Any later sign change assigned to a difference, quotient, composite, or transition function therefore cannot be attributed to a sign change of these four factors themselves.
+

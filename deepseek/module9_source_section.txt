@@ -1,0 +1,90 @@
+Audit Pass C — Book T2
+
+Purpose of the T2 audit
+
+Book T2 is the first source layer in which the revised theory can test internal orientation rather than only a sign carried by an external readout. Its derived real-linear lift and complex-structure operator provide genuine orientation-sensitive mathematics; its Clifford, reflection, Pin, tensor, and operator constructions test how that structure extends, with each construction retaining the status assigned to it in T2. The audit question is therefore not merely whether T2 can display handedness. It is whether the derived and explicitly extended structures, kept distinct, select one handed realization, one global seam lift, or one physical chirality as preferred.
+
+T2 dependency spine — certified form
+
+M2 projection/readout/rank firewall
+
+→ real projective linearization of the inherited Riccati flow
+
+→ derived two-component real lift with no increase of projective state rank
+
+→ oriented exchange complex structure J² = −I
+
+→ explicit distinction between a complex structure and an independent complex phase
+
+→ declared Clifford generator embeddings, grading, reflection, and bilinear structure
+
+→ candidate Pin/central-lift constructions and monodromy
+
+→ explicit complex-ray completion only after an independent relative phase is added
+
+→ tensor-product composition and operator-space closure as declared mathematical extensions
+
+→ Hamiltonian expressibility, Lie closure, tomography, and control theorems conditional on their stated extension and operational premises
+
+→ final promotion firewall separating formal reconstruction from physical selection.
+
+A. Real lift and intrinsic-rank status — certified
+
+The scalar Riccati dynamics inherited from T0 admits an exact homogeneous two-component real linear lift. After quotient by common nonzero scale, the state lies in RP¹ and retains one real continuous degree of freedom. The displayed two components therefore do not defeat the T1 rank theorem.
+
+Within that lift, the exchange operator J satisfies
+
+J² = −I.
+
+This is an exact real complex structure. It changes the algebraic representation available on the channel plane, but it does not create an independently variable relative phase. A full CP¹ state requires an additional circular coordinate φ; when φ is independently variable, the completed state has local real rank two. That φ is a mathematical extension, not a theorem extracted from the one-generator T0 state.
+
+B. Internal orientation is representable — certified with declared orientation data
+
+Every real two-dimensional complex structure satisfying K² = −I belongs to one GL(2,R) conjugacy class. A displayed matrix J is nevertheless not basis-free. Once an oriented Euclidean two-plane, or equivalently an ordered oriented orthonormal channel basis, is declared, exactly one orthogonal complex structure is compatible with that orientation. Reversing the plane orientation replaces J by −J.
+
+This is the first decisive orientation result of the inherited formal corpus. Mathematical handedness is not missing. The internal algebra can represent the two orientations and their reversal exactly. What is not supplied is a theorem privileging J over −J before the relevant orientation data are declared.
+
+Accordingly, the strong historical worry that the formalism is mathematically incapable of carrying orientation is retired. The remaining question is selection, not representation.
+
+C. Seam, Pin, and central-lift nonselection — certified
+
+The local Riccati lift and the existence of J do not force a unique folded seam law. Within T2 the possible seam identifications include J, −J, reflections, and other explicitly declared boundary maps. A particular folded passage rule therefore remains additional global data unless necessity is proved within a declared candidate class.
+
+T2.II sharpens this result. The real reflection skeleton and a complex signed seam lift can realize different central extensions while sharing the same projective quotient. In the explicit construction, the real D4 skeleton and the complex Q8 lift are indistinguishable after quotient by the central sign. Projective and quadratic readouts therefore cannot recover the missing central ± choice.
+
+This is not an obstruction to representing a lift. It is an obstruction to selecting one from the local/projective data used by T2. No physical Pin structure, spacetime reflection law, fermion boundary condition, or preferred seam monodromy is derived.
+
+D. Clifford and signature discipline — certified
+
+The real matrix algebra M₂(R) supports more than one Clifford presentation. In particular, the same ungraded algebra admits both the declared Cl(1,1)-type generator plane and a positive-positive Cl(2,0)-type presentation. Signature therefore belongs to the declared vector subspace, quadratic form, and grading; it is not recoverable from the matrix algebra alone.
+
+The Pauli completion after complex extension is likewise a representation theorem, not a physical-spin theorem. A complete operator basis does not supply a physical rotation or Lorentz group, observable units, state preparation, detector bridge, dynamics, calibration, or empirical validation. Physical spin and physical chirality remain outside the inherited mathematical result.
+
+E. Composition and control add structure but no chirality selector — certified audit boundary
+
+T2.III introduces tensor-product composition as an explicit mathematical extension. Its operator-space and local-tomography results are exact relative to that extension; they do not derive physical subsystem composition or a physical handedness law.
+
+T2.IV develops Hamiltonian expressibility, Lie closure, control, observability, calibration, and falsification contracts only after the relevant state, generator, control, and detector premises are declared. Its own closure retains the distinction between mathematical availability and physical Hamiltonian selection.
+
+Accordingly, T2.III–IV add no derived physical chirality selector. They enlarge representation and control possibilities, but any preferred handedness would still require a declared physical dynamics, boundary condition, preparation rule, or orientation-sensitive observable contract.
+
+F. T2 inheritance disposition
+
+CERTIFIED AS DERIVED REPRESENTATION MATHEMATICS: real projective Riccati lift; projective rank-one status; J² = −I; real matrix closure; conjugacy classification of real two-dimensional complex structures; orientation-relative uniqueness of the orthogonal complex structure; exact Clifford identities after a presentation is declared; bilinear and reflection transformation theorems; and the resulting information-loss and central-sign obstructions.
+
+RETAINED AS EXPLICIT MATHEMATICAL EXTENSIONS OR PRESENTATION DATA, NOT DERIVED NECESSITIES: ordered oriented channel plane; specific Clifford vector embedding and grading; complex scalar extension; independent relative phase φ; C²/CP¹ completion; tensor-product composition; multipartite state spaces; selected control and detector parameter spaces; and chosen seam representatives.
+
+NOT INHERITED AS PHYSICAL CONTENT: physical qubit or spin ontology; Born probabilities; repeated-preparation semantics; physical subsystem independence; physical time; an action scale; any microscopic Hamiltonian; laboratory controls or detectors; noise model; causal interpretation; physical Pin/Spin structure; physical chirality; empirical quantum mechanics; or any calibration or validation result.
+
+PHYSICS IMPORT COUNT INTO REVISED M3: 0.
+
+R-SPECIFIC MATHEMATICAL AXIOM COUNT ADDED BY THE T2 AUDIT: 0.
+
+PHYSICAL HANDEDNESS SELECTION: absent.
+
+Third audit conclusion
+
+M3 is now frozen as an algebraic and representation layer with explicit internal orientation machinery. The T2 audit defeats the claim that Projection Craft needs a new mathematical axiom merely in order to represent handedness. It also defeats the opposite overclaim that the existence of J, a Clifford presentation, a Pin candidate, or a control algebra selects nature’s handedness.
+
+The exact surviving statement is narrower: T2 represents orientation and mirror reversal, but it does not select a preferred physical chirality or a unique global central lift. No Orientation Axiom is warranted at M3.
+

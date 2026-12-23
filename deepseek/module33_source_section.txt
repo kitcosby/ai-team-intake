@@ -1,0 +1,116 @@
+1.IV.F — Smoothness and sign changes
+
+The absolute-value envelopes are smooth on D even though the corresponding global absolute-value functions develop nonsmooth points at the zeros that have been removed.
+
+Theorem 1.IV.T12 — Componentwise smoothness [D]
+
+The functions
+
+|sin x|,
+
+|cos x|,
+
+|csc x|,
+
+|sec x|,
+
+α,
+
+β,
+
+ε
+
+are smooth on each connected component Q_k of D. The discrete sign functions α,β,ε have derivative zero on every Q_k.
+
+Proof.
+
+On Q_k, α and β are constant by Theorem 1.IV.T3. Hence
+
+|sin x|=α sin x,
+
+|cos x|=β cos x,
+
+|csc x|=α csc x,
+
+|sec x|=β sec x,
+
+with fixed coefficients ±1. Each trigonometric function is smooth on Q_k, and constant sign functions have zero derivative there. ∎
+
+Clarification 1.IV.CL1 — Zero derivative does not mean absent information
+
+Although α,β,ε are locally constant and have zero derivative within a quadrant, they distinguish disconnected branches of D. Differential data inside one connected chart therefore need not contain all global discrete branch information.
+
+This distinction will matter later whenever a local differential equation is used to reconstruct a global state: continuous generator data and discrete chart data must not be conflated.
+
+Clarification 1.IV.CL2 — The sign functions are not extended through seams here
+
+Book 1 defines α and β only where their underlying sine and cosine values are nonzero. Assigning sgn(0)=0 would be a conventional extension of the sign function, but it would not make reciprocal trigonometric expressions finite at the seam. No such extension is needed for the present calculus.
+
+1.IV.G — Branch information under the π quotient
+
+The half-turn behavior of α and β gives a precise relation to the quotient hierarchy of 1.II.
+
+Theorem 1.IV.T13 — Half-turn branch loss [D]
+
+The ordered pair (α,β) is not π-periodic:
+
+(α(x+π),β(x+π))=(−α(x),−β(x)).
+
+By contrast,
+
+ε(x+π)=ε(x).
+
+Therefore the full ordered sign pair does not descend unchanged through the half-period identification x∼x+π, while ε does.
+
+Proof.
+
+This is Corollary 1.IV.C4. ∎
+
+Corollary 1.IV.C10 — The π quotient preserves product sign but erases simultaneous sign reversal
+
+The half-period quotient can retain the distinction ε=+1 versus ε=−1 while identifying the two branch pairs
+
+(+1,+1)∼(−1,−1)
+
+and
+
+(+1,−1)∼(−1,+1).
+
+Thus the passage to π-periodic data is not loss of all sign information. It is specifically loss of the simultaneous half-turn sign reversal.
+
+Negative Theorem 1.IV.N3 — A π-periodic scalar cannot recover the full ordered sign pair without extra branch data
+
+Suppose f:D→Y satisfies f(x+π)=f(x) whenever both points lie in D. Then no deterministic function of f(x) alone can distinguish the ordered pair (α,β) at x from the ordered pair at x+π in every case.
+
+Proof.
+
+The two inputs have the same f-value by π-periodicity, while their ordered sign pairs are opposite. A deterministic downstream function of the common f-value must return the same output for both and therefore cannot reproduce both branch pairs. ∎
+
+This theorem is purely mathematical. It does not identify the missing binary distinction with any physical hidden variable.
+
+1.IV.H — Non-scope
+
+Nothing in the sign chart establishes that α, β, or ε is a physical orientation, charge, parity, spin, arrow of time, matter/antimatter label, or mirror-sector index. The sign functions are exact branch records for ordinary trigonometric functions on the disconnected domain D.
+
+Likewise, the fact that ε is π-periodic does not make it a preferred physical observable. It merely shows that ε survives one quotient that erases the simultaneous reversal of α and β.
+
+Book 1, Section 1.IV — Closure ledger
+
+Inherited mathematics used: sign and absolute value; ordinary sine, cosine, tangent, cotangent, secant, and cosecant; double-angle identity; continuity on connected intervals; and the domain/quadrant/symmetry structure proved in 1.III.
+
+Book 1 symbols used: α, β, ε, D, Q_k, τ_{π/2}, τ_π, ι, and ι_d. No new operator names are introduced.
+
+New R-specific mathematical axioms: 0.
+
+Physics imports: 0.
+
+Projection contracts: 0.
+
+Empirical calibrations: 0.
+
+Physical sign interpretations: 0.
+
+Proved in 1.IV: exact sign reconstruction; reciprocal absolute-value envelopes; tangent/cotangent sign ε; ε=sgn(sin 2x); quadrant sign constancy and the four-quadrant sign cycle; the fact that ε contains less branch information than (α,β); exact sign transport under quarter-turn, half-turn, and the two reflections; branch-explicit rational forms for the four unnamed reciprocal-conjugate expressions; precise conditions under which absolute values may be simplified; componentwise smoothness; and the half-turn branch information lost by π-periodic representations.
+
+Certified handoff: 1.V treats the four still-unnamed expressions |csc x|±cot x and |sec x|±tan x as a mathematical reciprocal-conjugate family, proves positivity, exact reciprocal pairing, reflection exchange, π-periodicity, and descent to the half-period quotient, and only then hands the structure to Book 2 for canonical R-operator naming.
+

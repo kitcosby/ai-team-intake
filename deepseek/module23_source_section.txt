@@ -1,0 +1,86 @@
+1.III — RECIPROCAL-TRIGONOMETRIC DOMAIN D, QUADRANTS, OCTANTS, AND THE ANALYTIC SEAM SET
+
+1.III.A — Why a restricted domain is required
+
+The ordinary trigonometric functions used later do not share one natural domain. The functions tan x and sec x fail where cos x=0, while cot x and csc x fail where sin x=0. Because the reciprocal-conjugate calculus will use all four simultaneously, Book 1 must first isolate the common domain on which every constituent is defined.
+
+This restriction is analytic. It says where particular formulas are defined as ordinary real functions. It does not identify a singular point with a physical event, boundary, collision, horizon, transition, or discontinuity in nature.
+
+Definition 1.III.D1 — Sine-zero seam set
+
+Define
+
+Σ_s={kπ:k∈ℤ}.
+
+Equivalently, Σ_s is the zero set of sin x.
+
+Definition 1.III.D2 — Cosine-zero seam set
+
+Define
+
+Σ_c={π/2+kπ:k∈ℤ}.
+
+Equivalently, Σ_c is the zero set of cos x.
+
+Definition 1.III.D3 — Analytic seam set
+
+Define
+
+Σ=Σ_s∪Σ_c.
+
+Theorem 1.III.T1 — Uniform seam formula [R]
+
+The analytic seam set is exactly
+
+Σ={kπ/2:k∈ℤ}.
+
+Proof.
+
+Every even integer k=2n gives
+
+kπ/2=nπ∈Σ_s.
+
+Every odd integer k=2n+1 gives
+
+kπ/2=π/2+nπ∈Σ_c.
+
+Conversely, every element of Σ_s has the form 2n·π/2 and every element of Σ_c has the form (2n+1)π/2. Therefore their union is precisely {kπ/2:k∈ℤ}. ∎
+
+Definition 1.III.D4 — Indexed seam points
+
+For k∈ℤ, write
+
+b_k=kπ/2.
+
+Thus
+
+Σ={b_k:k∈ℤ}.
+
+Theorem 1.III.T2 — Alternating seam decomposition [R]
+
+The two seam families are disjoint and alternate along the lifted phase line:
+
+Σ_s={b_{2n}:n∈ℤ},
+
+Σ_c={b_{2n+1}:n∈ℤ},
+
+Σ_s∩Σ_c=∅.
+
+Proof.
+
+The first two identities follow from the even/odd decomposition in Theorem 1.III.T1. If a point belonged to both Σ_s and Σ_c, sine and cosine would vanish simultaneously there. But sin²x+cos²x=1 forbids this. Hence the two sets are disjoint. ∎
+
+Corollary 1.III.C1 — Exactly one trigonometric channel fails at each seam
+
+At every b_k∈Σ, exactly one of sin b_k and cos b_k is zero.
+
+If k is even, sin b_k=0 and cos b_k=±1.
+
+If k is odd, cos b_k=0 and sin b_k=±1.
+
+Therefore the sine-reciprocal pair {csc,cot} and the cosine-reciprocal pair {sec,tan} have alternating pole locations rather than a common pole at each seam.
+
+1.III.B — The common reciprocal-trigonometric domain
+
+Definition 1.III.D5 — Reciprocal-trigonometric domain
+

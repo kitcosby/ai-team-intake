@@ -1,0 +1,457 @@
+IMPLEMENTATION ROOT: /home/mcpgw/projects/qa-wp1/wp23-next-2026-11-21/implementation
+FILE COUNT (all, excl __pycache__): 150
+FILE <sqlite3.Connection object at 0x70fb7d757b40> 16384B
+FILE <sqlite3.Connection object at 0x77bf23d32640> 16384B
+FILE <sqlite3.Connection object at 0x792d9fd57b40> 16384B
+FILE <sqlite3.Connection object at 0x7c9e45153b40> 16384B
+FILE <sqlite3.Connection object at 0x7df05634fb40> 16384B
+FILE <sqlite3.Connection object at 0x7df05634fe40> 16384B
+FILE <sqlite3.Connection object at 0x7eae9fb77b40> 16384B
+FILE <sqlite3.Connection object at 0x7eaea02a2640> 16384B
+FILE <sqlite3.Connection object at 0x7f93958d7640> 16384B
+FILE README.md 28314B
+FILE REGISTRY-CHAIN.md 2735B
+FILE TEST-RESULTS.txt 12202B
+FILE api.py 29504B
+FILE approvals.py 13929B
+FILE authenticated_registry.py 17406B
+FILE candidate_target.py 12784B
+FILE catalog_relationship.py 4763B
+FILE catalog_relationship_adapter.py 2910B
+FILE catalog_relationship_cli.py 1928B
+FILE catalog_relationship_external_v2.py 11799B
+FILE checkpoint_compat_bridge.py 1307B
+FILE checkpoint_store_migration.py 8055B
+FILE clock_audit_errors.py 55B
+FILE clock_integrity_audit.py 6289B
+FILE clock_integrity_namespace.py 2600B
+FILE clock_integrity_witness.py 24874B
+FILE compat.py 7214B
+FILE cr001-repro/e2e_client.py 8130B
+FILE cr001-repro/gateway.py 45916B
+FILE cr001-repro/gateway.py.orig 25303B
+FILE cr001-repro/http/e2e_client.py 8142B
+FILE cr001-repro/http/logs/audit.jsonl 50157B
+FILE cr001-repro/http/projects/gpt-queue/inbox/20261113T070000Z-urgent-e2e-roundtrip.md 218B
+FILE cr001-repro/http/projects/gpt-queue/inbox/acks/20261113T070000Z-urgent-e2e-roundtrip.ack.md 152B
+FILE cr001-repro/http/projects/gpt-queue/outbox/20261121T175329102783Z-note-e2e-reply.md 160B
+FILE cr001-repro/http/run-e2e.sh 2496B
+FILE cr001-repro/http/server.log 810B
+FILE cr001-repro/http/server/gateway.py 45950B
+FILE cr001-repro/http/server/oauth_as.py 21580B
+FILE cr001-repro/inbox_tools_test.py 19452B
+FILE cr001-repro/manifest.json 1737B
+FILE cr001-repro/oauth_as.py 21543B
+FILE cr001-repro/run-function.sh 172B
+FILE cr_artifact_resolver.py 11232B
+FILE cr_external_relationship_rehearsal.py 9212B
+FILE cr_lineage.py 32337B
+FILE cr_source_set_adapter.py 13718B
+FILE disposable_deploy/README.md 1768B
+FILE disposable_deploy/config.json 251B
+FILE disposable_deploy/credentials.py 921B
+FILE disposable_deploy/server.py 2049B
+FILE disposable_deploy/worker-manager-config.json 179B
+FILE disposable_deploy/worker_manager.py 2872B
+FILE finding_map.py 12807B
+FILE http_adapter.py 2210B
+FILE http_app_factory.py 1732B
+FILE http_security.py 10313B
+FILE http_write_adapter.py 7388B
+FILE lifecycle.py 5794B
+FILE outbox_operator.py 4409B
+FILE outbox_rehearsal.py 2393B
+FILE outbox_worker.py 17429B
+FILE pinned_source.py 3877B
+FILE rad_reference_gate.py 2862B
+FILE rad_schema.py 1789B
+FILE registry.py 19959B
+FILE registry_backup.py 17228B
+FILE registry_chain.py 35478B
+FILE registry_checkpoint.py 5108B
+FILE registry_wsgi.py 755B
+FILE requirements-registry-chain.txt 36B
+FILE schemas/evidence.schema.json 2312B
+FILE schemas/finding.schema.json 5897B
+FILE shared_sqlite_limiter.py 12913B
+FILE snapshot_manifest.py 2344B
+FILE tests/candidate_target_helpers.py 1160B
+FILE tests/e4_manager_runner.py 6096B
+FILE tests/registry_fixture.py 1214B
+FILE tests/test_audit_head_publication_order.py 4192B
+FILE tests/test_authenticated_registry.py 28877B
+FILE tests/test_candidate_target_freshness.py 12659B
+FILE tests/test_catalog_relationship.py 2762B
+FILE tests/test_catalog_relationship_callers.py 3037B
+FILE tests/test_checkpoint_backup_dependencies.py 4440B
+FILE tests/test_checkpoint_backup_guard_edges.py 4902B
+FILE tests/test_checkpoint_backup_guard_sqlite_edges.py 9310B
+FILE tests/test_checkpoint_backup_preflight.py 6594B
+FILE tests/test_checkpoint_backup_preflight.py.tmp 0B
+FILE tests/test_checkpoint_backup_write_guards.py 4582B
+FILE tests/test_checkpoint_compat_bridge.py 1432B
+FILE tests/test_checkpoint_migration_crash_recovery.py 12600B
+FILE tests/test_checkpoint_store_migration.py 3199B
+FILE tests/test_clock_audit_multiprocess.py 1545B
+FILE tests/test_clock_audit_real_mount.py 8552B
+FILE tests/test_clock_audit_stress.py 8021B
+FILE tests/test_clock_audit_witness.py 49006B
+FILE tests/test_clock_integrity_namespace_races.py 4561B
+FILE tests/test_clock_integrity_supervisor_restart.py 8999B
+FILE tests/test_compat_adapter.py 3980B
+FILE tests/test_cr001_lineage.py 11123B
+FILE tests/test_cr_artifact_resolver.py 10521B
+FILE tests/test_cr_resolver_stale_matrix.py 8400B
+FILE tests/test_cr_source_set_adapter.py 5926B
+FILE tests/test_d3_symlink_attacks.py 5525B
+FILE tests/test_disposable_deploy_http.py 5157B
+FILE tests/test_disposable_deploy_multiprocess.py 3651B
+FILE tests/test_disposable_worker_manager.py 33304B
+FILE tests/test_e4_process_boundary.py 17795B
+FILE tests/test_external_relationship_v2.py 19151B
+FILE tests/test_finding_map.py 14633B
+FILE tests/test_http_adapter.py 2066B
+FILE tests/test_http_app_factory.py 2565B
+FILE tests/test_http_lifecycle_adapter.py 2547B
+FILE tests/test_http_security.py 13946B
+FILE tests/test_http_write_adapter.py 7004B
+FILE tests/test_legacy_bugs_compat.py 5756B
+FILE tests/test_outbox_operator.py 9866B
+FILE tests/test_outbox_worker.py 35513B
+FILE tests/test_pinned_source.py 1170B
+FILE tests/test_qualification.py 27107B
+FILE tests/test_rad_evidence_schema.py 6208B
+FILE tests/test_rad_reference_gate.py 1956B
+FILE tests/test_reciprocity_outbox.py 5436B
+FILE tests/test_recovery_races.py 3837B
+FILE tests/test_registry.py 4089B
+FILE tests/test_registry_backup_restore.py 11962B
+FILE tests/test_registry_chain.py 14820B
+FILE tests/test_registry_chain_backup.py 2701B
+FILE tests/test_registry_chain_matrix.py 13130B
+FILE tests/test_registry_chain_process_concurrency.py 7245B
+FILE tests/test_registry_wsgi_entrypoint.py 1996B
+FILE tests/test_shared_sqlite_limiter.py 18795B
+FILE tests/test_snapshot_manifest.py 2314B
+FILE tests/test_trust_governance.py 16430B
+FILE tests/test_trust_governance_process.py 9265B
+FILE tests/test_trust_lifecycle.py 9973B
+FILE tests/test_trusted_keys.py 3667B
+FILE tests/test_utc_cursor_contract.py 5230B
+FILE tests/test_witness_authority.py 16102B
+FILE tests/test_worker_event_poller.py 25043B
+FILE tests/test_worker_events_cli.py 1710B
+FILE tests/test_wp23_followons.py 19915B
+FILE tools/benchmark_registry_chain.py 3151B
+FILE tools/benchmark_registry_chain_cold_characterization.py 5465B
+FILE trust_governance.py 15482B
+FILE trusted_keys.py 21855B
+FILE utc_cursor_contract.py 4474B
+FILE witness_authority.py 11375B
+FILE worker_event_poller.py 4655B
+FILE worker_events_cli.py 817B
+
+SIGNATURES AND MODULE DOCSTRINGS FOR CORE REGISTRY MODULES (siblings in the same implementation; full inventory of 150 files is in the file list above; modules not listed here are present in the file list only):
+
+MODULE api.py
+  DOCSTRING: WP2 local library/CLI adapter; deliberately no GitHub/network operations.
+  def strict_json_loads(raw)
+  def get_record(db_path, public_id)
+  def list_records(db_path, record_type, status, limit, offset, title_contains, repository, after_id)
+  def _normalize_repository_filter(repository)
+  def _cursor_filter_fingerprint(record_type, status, title_contains, repository)
+  def _ensure_page_cursor_store(db_path)
+  def _issue_page_cursor(db_path, last_pk, fingerprint, now)
+  def _resolve_page_cursor(db_path, token, fingerprint, now)
+  def list_records_page(db_path, record_type, status, limit, cursor, title_contains, repository)
+  def update_payload(db_path, public_id, patch, actor, expected_revision)
+  def add_evidence(db_path, public_id, evidence_id, rad_class, source, actor, summary, limitations, content_hash, locator, baseline, revision_ref, cycle_id, run_id, stage_id, related_artifact_ids)
+  def add_rad_evidence(db_path, public_id, payload)
+  def append_event(db_path, public_id, event_id, event_type, actor, payload, source, evidence_refs)
+  def link_repository(db_path, public_id, locator, actor, relationship, source)
+  def relate_duplicate(db_path, public_id, related_public_id, disposition, rationale, actor)
+  def export_record(db_path, public_id)
+  def main(argv)
+MODULE approvals.py
+  DOCSTRING: Copy-only, Ed25519-signed, durable OWNER approval grants.
+  def ensure_schema(db_path)
+  def generate_test_keypair()
+  def _private(raw)
+  def _public(raw)
+  def _canonical(obj)
+  def _parse_aware(value, field)
+  def issue_approval(db_path, approval_id, public_id, action, approver, expires_at, rationale, private_key, scope)
+  def revoke_approval(db_path, approval_id, actor, reason, private_key)
+  def verify_approval(db_path, approval_id, public_id, action, public_key, now)
+  def verify_approval_resolved(db_path, approval_id, public_id, action, key_id, resolver, now)
+MODULE authenticated_registry.py
+  DOCSTRING: Disposable Ed25519-authenticated registry snapshot resolver.
+  class AuthenticatedRegistryError
+  def _parse_utc(value)
+  def _check_freshness(issued_at, now, max_age, skew)
+  def _pairs(items)
+  def _canonical(value)
+  def _strict_json(raw)
+  class _Snapshot
+  class AuthenticatedRegistryResolver
+    def __init__(self, envelope_bytes, trusted_key_resolver)
+    def begin_snapshot(self)
+    def resolve_at(self, snapshot, ref, kind)
+    def _check_clock_integrity(self, current_clock)
+    def clock_integrity_audit(self)
+    def validate_snapshot(self, snapshot)
+    def consume(self, snapshot, operation)
+    def provenance(self)
+MODULE checkpoint_store_migration.py
+  DOCSTRING: Disposable transactional migration rehearsal for checkpoint stores.
+  def _sqlite_affinity(declared_type)
+  def _validate_legacy_backup(c, legacy_rows)
+  def _install_backup_write_guards(c)
+  def migrate_checkpoint_store(path)
+  def rollback_migration(path)
+MODULE clock_integrity_audit.py
+  DOCSTRING: Disposable durable append-only hash-chained clock-integrity audit JSONL.
+  def _canon(obj)
+  def _hash(event)
+  def _validate_parent_chain(path)
+  def _validate_regular_fd(fd, label)
+  def read_events(path, witness_checkpoint_path, witness_public_key, witness_audit_id, expected_witness_generation, _parent_fd, _leaf)
+  def append_event(path, event, reason, wall_time, monotonic, _lock_fd, _parent_fd, _leaf)
+MODULE compat.py
+  DOCSTRING: WP2 read/bridge helpers for the legacy issues/repos schema.
+  def normalize_legacy_repo_slug(slug)
+  def backfill_repository_provenance(db_path, actor)
+  def get_legacy_issue(db_path, legacy_issue_id)
+  def list_legacy_issues(db_path, qa_status)
+  def preview_next_qa_id(db_path)
+  def create_from_legacy_intake(db_path, product, check_name, observed, repro_steps, suite_ref, actor, idempotency_key, repo_slug, day)
+  def legacy_sync_guard()
+MODULE cr_lineage.py
+  DOCSTRING: Copy-only historical import of LAMPY-CR-001 with explicit source provenance.
+  def sha256(path)
+  def ensure_lineage_schema(db_path)
+  def _read_json(path)
+  def import_cr001(db_path, source_dir, source_refs, function_suite_result)
+MODULE finding_map.py
+  DOCSTRING: Conservative, schema-validated QA -> RAD Finding v0.1 projection.
+  class MappingError
+  def _optional_text(source, target, key)
+  def qa_to_rad_finding(record)
+MODULE http_adapter.py
+  DOCSTRING: Copy-only WSGI adapter: authenticated read endpoints for the registry.
+  class RegistryReadAdapter
+    def __init__(self, db_path)
+    def __call__(self, environ, start_response)
+    def _send(start_response, status, payload, extra)
+MODULE http_app_factory.py
+  DOCSTRING: Fail-closed composition root for registry HTTP routes.
+  def registry_route_policies()
+  class _Dispatch
+    def __init__(self, read, write)
+    def __call__(self, environ, start_response)
+  def build_registry_app(db_path, token_resolver, limiter)
+MODULE http_security.py
+  DOCSTRING: Copy-only WSGI security boundary for the RAD registry API.
+  class Principal
+  class RoutePolicy
+    def __post_init__(self)
+  class Authorization
+  class AuthenticationFailed
+  class AuthorizationDenied
+  class TokenBucketLimiter
+    def __init__(self, clock, max_buckets, idle_ttl)
+    def consume(self, key, capacity, refill_per_second)
+  class SecurityGate
+    def _compile_route_pattern(raw)
+    def __init__(self, policies, token_resolver, limiter)
+    def _bearer(header)
+    def authorize(self, method, path, authorization_header)
+  class RateLimitExceeded
+    def __init__(self, retry_after)
+  class WSGISecurityMiddleware
+    def __init__(self, app, gate)
+    def _respond(start_response, status, payload, headers)
+    def __call__(self, environ, start_response)
+MODULE http_write_adapter.py
+  DOCSTRING: Copy-only authenticated WSGI intake/mutation adapter.
+  class RegistryWriteAdapter
+    def __init__(self, db_path, approval_public_key, approval_key_id, approval_resolver)
+    def __call__(self, environ, start_response)
+    def _send(start_response, status, payload, extra)
+MODULE lifecycle.py
+  DOCSTRING: WP3 guarded lifecycle prototype. No network access; Kit-owned actions require Kit actor.
+  def transition(db_path, public_id, target, actor, authority, expected_revision, evidence_ids, approval, approval_public_key, approval_key_id, approval_resolver, candidate_resolver)
+MODULE outbox_operator.py
+  DOCSTRING: Audited manual recovery for terminal outbox operations (disposable prototype).
+  def _parse_lease_until(value)
+  def requeue_blocked(db, operation_id, actor, reason, now)
+MODULE outbox_worker.py
+  DOCSTRING: Durable local outbox worker with renewable SQLite leases and injected transport.
+  def _dt(value)
+  def _stamp(value)
+  def retry_delay_seconds(operation_id, attempt, base, cap, jitter)
+  def _ensure_lease_table(db)
+  def list_worker_events(db, operation_id, limit)
+  def _record_worker_event(db, operation_id, worker_id, details)
+  def _heartbeat(db, oid, owner, lease_seconds, stop, interval, lost)
+  def run_once(db, transport, now, limit, lease_seconds, heartbeat_interval, worker_id, max_attempts)
+MODULE rad_schema.py
+  DOCSTRING: Pinned RAD JSON Schema validation for disposable QA/CR evidence records.
+  def load_schema()
+  def validate_evidence(payload)
+MODULE registry.py
+  DOCSTRING: Copy-only v1 registry schema and transactional migration runner.
+  def utcnow()
+  class RegistryConnection
+    def _begin_chain_write_if_needed(self, sql)
+    def _drain_before_commit(self)
+    def execute(self, sql, parameters)
+    def executemany(self, sql, seq_of_parameters)
+    def executescript(self, sql_script)
+    def commit(self)
+    def __exit__(self, exc_type, exc_value, traceback)
+  def connect(path)
+  def _status(row)
+  def migrate_copy(db_path, fault_after)
+  def create_record(db_path, record_type, title, payload, actor, idempotency_key, operation_scope)
+MODULE registry_backup.py
+  DOCSTRING: Explicit-path whole-registry SQLite backup and atomic restore.
+  class RegistryBackupError
+  def _now()
+  def _sha256(path)
+  def _fsync_file(path)
+  def _fsync_dir(path)
+  def _require_regular_file(path, label)
+  def _connect(path)
+  def _migration_versions(con)
+  def _validate_database(path)
+  def _publish_new_file(staged, destination)
+  def _write_json_atomic(path, value)
+  def backup_registry(source, backup)
+  def _validate_backup(backup)
+  def restore_registry(backup, destination)
+MODULE registry_chain.py
+  DOCSTRING: Registry-native global JCS/SHA-256 chain and independently signed checkpoints.
+  def _jcs(value)
+  def _sha(data)
+  def _utc()
+  def _genesis_predecessor(instance_id)
+  def _canonical_row(con, table, rowid_col, rowid)
+  def drain_pending(con)
+  def checkpoint_body(con, checkpoint_id, metadata)
+  def create_test_checkpoint(db_path, checkpoint_path, private_key_path, public_key_path, metadata)
+  def verify_checkpoint(checkpoint_path, public_key_path)
+  def _trigger_sql(table, object_type, object_id_expr, record_expr, revision_expr, fields)
+  def install_chain(db_path, registry_instance_id)
+  def verify_registry_chain(db_path, checkpoint_path, public_key_path)
+  def migrate_legacy_copy(source_db, destination_db, manifest_path, registry_instance_id)
+MODULE registry_checkpoint.py
+  DOCSTRING: Disposable durable monotonic checkpoint for authenticated registry snapshots.
+  class RegistryCheckpointError
+  def _canonical(value)
+  def _parent(path)
+  def _read(path)
+  def accept_generation(path, registry_id, generation, envelope_sha256, accepted_at)
+  def generation_lease(path, registry_id, generation, envelope_sha256)
+MODULE registry_wsgi.py
+  DOCSTRING: Deployment-facing WSGI factory; all HTTP paths go through the sealed app factory.
+  def create_app(db_path, token_resolver, limiter)
+MODULE shared_sqlite_limiter.py
+  DOCSTRING: Disposable-capable cross-process token bucket backed by SQLite transactions.
+  class LimiterStorageUnavailable
+  class SQLiteTokenBucketLimiter
+    def __init__(self, path, clock, busy_timeout_ms)
+    def _connect(self)
+    def checkpoint(self, mode)
+    def integrity_check(self)
+    def _copy_database(source, target)
+    def _check_database(db)
+    def backup_to(self, destination)
+    def restore_from(cls, source_path, destination, clock, busy_timeout_ms)
+    def _generation_paths(directory, generation_id)
+    def _retention_lock(lock_path)
+    def create_retained_backup(self, directory, generation_id, keep)
+    def _create_retained_backup_locked(self, directory, generation_id, keep)
+    def restore_retained_backup(cls, directory, generation_id, destination, clock, busy_timeout_ms)
+    def consume(self, key, capacity, refill_per_second)
+MODULE snapshot_manifest.py
+  DOCSTRING: Freeze a declared disposable source set and derive byte-based digests.
+  def canonical(obj)
+  def freeze_declared(root, baseline_locator, declared, destination, max_bytes, metadata)
+MODULE trust_governance.py
+  DOCSTRING: Disposable G2/B2 trust-governance primitives.
+  class GovernanceError
+  def canonical(value)
+  def _signed_payload(payload)
+  def _loads(raw)
+  def _key(pins, key_id, role)
+  def _sign(domain, payload, key_id, private_bytes)
+  def _verify(domain, raw, pins, role)
+  def sign_kit_authorization(claims, key_id, private_bytes)
+  def verify_kit_authorization(certificate, kit_pins)
+  class AuthorizationLedger
+    def __init__(self, path)
+    def consume(self, certificate, kit_pins)
+  def sign_distribution(payload, key_id, private_bytes)
+  def verify_pinned_distribution(package, distributor_pins)
+  class WitnessLedger
+    def __init__(self, path, domain_id, witness_key_id, private_key_bytes)
+    def advance(self)
+  def verify_witness_receipt(receipt, witness_pins)
+MODULE trusted_keys.py
+  DOCSTRING: Disposable OWNER trust store with revocation, rotation, audit and signed distribution.
+  class TrustStoreError
+  def _canonical(value)
+  def _secure_parent(path)
+  def _audit_hash(event)
+  def _validate_audit(events)
+  def _validate(data)
+  def _read_store(path)
+  def _atomic_write(path, data, create, expected)
+  def _event(data, action, key_id, reason, occurred_at, actor)
+  def _mutate(path, operation)
+  def initialize_store(path, key_id, public_key, occurred_at)
+  def add_trusted_key(path, key_id, public_key, identity, authority_class, reason, occurred_at)
+  def revoke_trusted_key(path, key_id, reason, occurred_at, actor)
+  def rotate_trusted_key(path, old_key_id, new_key_id, new_public_key, reason, occurred_at, actor)
+  def active_key_lease(path, key_id, expected_public_key)
+  def resolve_trusted_key(path, key_id)
+  def audit_trust_store(path)
+  def export_trust_store(path, distributor_key_id, distributor_private_key_bytes, created_at)
+  def verify_trust_store_distribution(package_bytes, distributor_public_key_bytes, expected_distributor_key_id)
+  def import_trust_store_distribution(path, package_bytes, distributor_public_key_bytes, occurred_at, expected_distributor_key_id, actor)
+  def migrate_trust_store_v1(path, occurred_at, reason)
+MODULE witness_authority.py
+  DOCSTRING: Disposable Unix-socket witness authority with UID-separated query/update.
+  class TokenBucket
+    def __init__(self, rate, burst, clock)
+    def allow(self)
+  class DurableReplayLedger
+    def __init__(self, path, max_rows)
+    def _connect(self)
+    def _init(self)
+    def claim(self, registry_id, nonce, issued_at, now)
+  def canonical(value)
+  def mac_for(key, body)
+  def signed_request(key, body)
+  def _read_key(path, owner_uid, mode)
+  class WitnessAuthority
+    def __init__(self, socket_path, floor_path, app_key_path, admin_key_path, app_uid, authority_uid, clock)
+    def _peer(self, conn)
+    def _verify(self, envelope, key)
+    def handle(self, conn)
+    def _serve_connection(self, conn)
+    def serve(self)
+  def request(socket_path, envelope, expected_peer_uid, timeout)
+  def main()
+MODULE worker_event_poller.py
+  DOCSTRING: Prototype polling/alert contract. No scheduler or external delivery included.
+  def poll_batch(db, cursor, limit)
+  def deliver_batch(batch, sink, cursor)
+  class DurableCheckpoint
+    def __init__(self, path, consumer)
+    def _connect(self)
+    def _ensure(self)
+    def load(self)
+    def save(self, cursor)
+  def deliver_and_checkpoint(batch, sink, checkpoint)

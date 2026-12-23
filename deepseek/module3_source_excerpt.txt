@@ -1,0 +1,9 @@
+- **B3 Evidence-freshness (KNOWN GAP — tests written to expose, expected FAIL
+  until the fix lands):** after a newer artifact version appears, present
+  evidence bound to the older version and attempt to advance a record to
+  "regression verified." The gate must reject it. Cover: stale baseline,
+  stale artifact revision, stale run identity, and each binding field empty
+  (the historical CR-001 records carry empty binding fields — they are
+  history only and must never authorize a new closure; test that explicitly).
+- **B4 Provenance completeness:** a closure attempted with any of (baseline,
+  artifact revision, run identity) missing fails closed with a named reason.

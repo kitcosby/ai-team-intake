@@ -1,0 +1,20 @@
+{
+ "expected_claims": 5,
+ "expected_labels": {
+  "1": "PROVED",
+  "2": "CHECKED",
+  "3": "ASSERTED",
+  "4": "UNLABELED \u2014 must be flagged as ambiguous, not silently labeled",
+  "5": "INCOMPLETE"
+ },
+ "reference": {
+  "claim1_identity_at_0.7": -1.0000000000000002,
+  "claim2_solution": 1.4436354751788103,
+  "claim2_check_S_of_solution": 1.9999999999999998,
+  "claim3_limit_value": 1.0,
+  "claim4_S(0.5)_minus_0.5": 0.021095305493747385,
+  "claim5_S(1)": 1.1752011936438014,
+  "claim5_partial8": 1.1752011936437987,
+  "claim5_partial8_error": 2.6645352591003757e-15
+ }
+}

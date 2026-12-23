@@ -1,0 +1,84 @@
+1.VI.D — Global quadrant ranges
+
+Theorem 1.VI.T6 — Exact ranges by branch sign [Q]
+
+On any quadrant with ε=+1,
+
+F_s^+,F_c^+ ∈(1,+∞),
+
+F_s^−,F_c^− ∈(0,1).
+
+On any quadrant with ε=−1,
+
+F_s^+,F_c^+ ∈(0,1),
+
+F_s^−,F_c^− ∈(1,+∞).
+
+Each displayed interval is the exact image of the corresponding function on that quadrant.
+
+Proof.
+
+If ε=+1, the quadrant index k is even, so Theorem 1.VI.T4 reduces the problem to the principal ranges of Theorem 1.VI.T3.
+
+If ε=−1, k is odd. Then Theorem 1.VI.T5 shows that the plus factors are tan(π/4−ξ_k/2) and tan(ξ_k/2), both ranging through (0,1), while the minus factors are tan(π/4+ξ_k/2) and cot(ξ_k/2), both ranging through (1,+∞). ∎
+
+Corollary 1.VI.C4 — Range recovers ε [D]
+
+For either plus factor,
+
+ε=sgn(F_s^+−1)=sgn(F_c^+−1).
+
+For either minus factor,
+
+ε=−sgn(F_s^−−1)=−sgn(F_c^−−1).
+
+Thus the unit threshold encodes the product-sign branch throughout D.
+
+Theorem 1.VI.T7 — Uniform quadrant monotonicity [Q]
+
+Across every open quadrant Q_k, as x increases from its left seam toward its right seam,
+
+F_s^+ decreases strictly,
+
+F_s^− increases strictly,
+
+F_c^+ increases strictly,
+
+F_c^− decreases strictly.
+
+Proof.
+
+The reduced coordinate ξ_k increases strictly with x. In the even-chart formulas of Theorem 1.VI.T4, cot(ξ_k/2) and tan(π/4−ξ_k/2) decrease, while tan(ξ_k/2) and tan(π/4+ξ_k/2) increase.
+
+The odd-chart formulas of Theorem 1.VI.T5 assign those same monotone functions to the corresponding factors in exactly the same directional pattern. ∎
+
+Corollary 1.VI.C5 — One-sided range table [B]
+
+For even k, as x runs left-to-right across Q_k,
+
+F_s^+: +∞→1,
+
+F_s^−: 0→1,
+
+F_c^+: 1→+∞,
+
+F_c^−: 1→0.
+
+For odd k,
+
+F_s^+: 1→0,
+
+F_s^−: 1→+∞,
+
+F_c^+: 0→1,
+
+F_c^−: +∞→1.
+
+Every arrow denotes one-sided limiting behavior. No endpoint value is assigned to the original reciprocal-trigonometric function at the excluded seam.
+
+Corollary 1.VI.C6 — Each factor is a quadrant coordinate [Q]
+
+On every fixed Q_k, each of F_s^+, F_s^−, F_c^+, and F_c^− is continuous and strictly monotone, hence injective onto its exact open range.
+
+Therefore any one of the four factors can be used as a local scalar coordinate on a declared quadrant. This is a local mathematical statement; it does not yet establish a preferred global generator or physical coordinate.
+

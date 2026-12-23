@@ -1,0 +1,92 @@
+1.I.E — The representation firewall
+
+Book 1 must also distinguish mathematical information from the amount of notation used to display it. Later books will repeatedly use vectors, matrices, coframes, projective lifts, normalized partitions, and coordinate transforms. None of those constructions permits us to infer independent degrees of freedom merely by counting displayed components.
+
+Definition 1.I.D20 — Display dimension
+
+Display dimension is the number of scalar slots used by a chosen representation.
+
+Definition 1.I.D21 — Intrinsic state dimension
+
+Intrinsic state dimension is the local number of independent continuous parameters required to specify a state in the represented state space, after declared equivalences or quotients are taken into account.
+
+These two notions need not agree. A one-dimensional curve may be displayed in ℝ² or ℝ³. A homogeneous two-component vector may represent a one-dimensional projective state after common scale is removed. Conversely, one scalar coordinate cannot parameterize a complete circle continuously and injectively with a single global chart.
+
+Constitutional Rule 1.I.R2 — No component counting
+
+The number of displayed components, named functions, matrix entries, coordinate labels, or plotted axes is not by itself a count of independent generators or intrinsic degrees of freedom.
+
+A full treatment of the four minimalities—display, generator, axiomatic, and interpretive—is deferred to 1.VIII, where the relevant inherited theorems are assembled explicitly.
+
+1.I.F — The no-smuggling rule
+
+The formal reconstruction is intentionally hostile to hidden assumptions. This is not because later physical interpretations are forbidden; it is because their evidential role must remain visible.
+
+Constitutional Rule 1.I.R3 — No semantic promotion
+
+A dimensionless phase variable does not become time, distance, mass, energy, entropy, probability, curvature, field strength, or another physical quantity by being renamed. A sign does not become physical charge or chirality by analogy. A normalized positive tuple does not become a probability distribution without a probability model. A smooth continuation across an analytic seam does not become a physical crossing law. A quotient does not become an ontology merely because it is mathematically economical.
+
+Constitutional Rule 1.I.R4 — No imported-law disguise
+
+If a later construction reproduces a familiar physical equation only after that equation, its action principle, or an equivalent physical law has been imported, the result is a reconstruction or benchmark conditional on that import. It is not a derivation of the imported law from Book 1 mathematics.
+
+Constitutional Rule 1.I.R5 — No lost-information recovery by relabeling
+
+If a quotient, projection, normalization, or deterministic map discards a distinction and no independent record retains it, downstream notation cannot reconstruct the lost information merely by increasing the number of displayed outputs.
+
+Theorem 1.I.T4 — Book 1 formal isolation
+
+Any theorem proved in Book 1 from inherited mathematics, definitions, and earlier Book 1 theorems has zero dependence on physical observables, dimensional calibration, empirical data, or post-T3 corpus claims.
+
+Proof.
+
+By Declaration 1.I.D1, the source boundary excludes post-T3 material. By Definitions 1.I.D10 and 1.I.D11, physics imports and projection contracts are explicitly identified categories and are forbidden here. By Constitutional Rules 1.I.R1–R5, neither domain widening, semantic renaming, representation change, nor hidden imported-law use can substitute for an admitted premise. Therefore a valid Book 1 proof terminates entirely inside inherited mathematics and the explicit definitions of this book. ∎
+
+Corollary 1.I.C3 — Book 1 is a normalization layer
+
+Book 1 may reorganize, rename, and re-prove inherited mathematical structure, but it may not enlarge the physical content of the theory.
+
+1.I.G — Dependency-first writing order
+
+Every later section of Book 1 follows the same order:
+
+1. declare the domain and inherited objects;
+
+2. define any new notation;
+
+3. prove local identities before global ones;
+
+4. distinguish branch data from invariant data;
+
+5. state boundary behavior separately from interior identities;
+
+6. prove extensions explicitly rather than assigning values by convention;
+
+7. distinguish quotienting from gluing;
+
+8. distinguish representation size from intrinsic information;
+
+9. close with a dependency and status ledger.
+
+This order is not merely stylistic. It is part of the error-control architecture of the reconstruction. The historical corpus was productive but frequently moved among local charts, global forms, physical analogies, and later interpretations faster than a single consolidated text can safely permit. The reconstructed volume therefore makes every such transition explicit.
+
+Book 1, Section 1.I — Closure ledger
+
+Inherited declarations used: ordinary real arithmetic, algebra, topology, real analysis, absolute value, sign, trigonometry, radian phase, quotient notation, and the frozen Book 0 source boundary.
+
+New notation normalized here: Σ, Σ_s, Σ_c, b_k, τ_a, ι, ι_d, bracketed domain/status tags, and reserved-symbol rules.
+
+New R-specific mathematical axioms: 0.
+
+Physics imports: 0.
+
+Projection contracts: 0.
+
+Empirical calibrations: 0.
+
+Post-T3 premises: 0.
+
+Proved in 1.I: status nonpromotion; domain inheritance; representational neutrality of collision cleanup; formal isolation of Book 1; and the constitutional no-smuggling rules that govern all later sections.
+
+Certified handoff: 1.II defines the lifted phase line and the two mathematical quotient spaces before any reciprocal-trigonometric domain restrictions or operator names are introduced.
+

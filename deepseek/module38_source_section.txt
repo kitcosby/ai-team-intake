@@ -1,0 +1,44 @@
+1.V.F — Descent to the half-period quotient
+
+Theorem 1.V.T9 — Descent theorem [D]
+
+Each of the four functions F_s^± and F_c^± descends uniquely to a function on the admissible part of the half-period quotient 𝕋π obtained by removing the two seam classes [0]π and [π/2]π.
+
+Equivalently, if x,y∈D and
+
+[x]π=[y]π,
+
+then
+
+F_s^±(x)=F_s^±(y),
+
+F_c^±(x)=F_c^±(y).
+
+Proof.
+
+Equality [x]π=[y]π means y=x+nπ for some n∈ℤ. By Theorem 1.V.T8, all four factors are π-periodic, so their values agree. The two seam classes are removed because the original reciprocal-trigonometric factors are undefined there. ∎
+
+Corollary 1.V.C9 — Natural static state quotient
+
+For the four-factor family alone, the quotient 𝕋π is sufficient to represent static phase dependence on its admissible domain. The larger circle 𝕋₂π contains a half-turn distinction that the family does not see.
+
+Clarification 1.V.CL1 — Sufficient representation is not physical ontology
+
+The statement that 𝕋π is sufficient for this family means only that the four functions factor through the quotient. It does not assert that physical states separated by π are identical, nor that 𝕋π is nature’s state space.
+
+Negative Theorem 1.V.N1 — No static recovery of the 2π branch from the four-factor family [D]
+
+There is no deterministic function of the static quadruple
+
+(F_s^+,F_s^−,F_c^+,F_c^−)
+
+that returns [x]₂π for every x∈D.
+
+Proof.
+
+The quadruple has the same value at x and x+π by Corollary 1.V.C8, while
+
+[x]₂π≠[x+π]₂π.
+
+A deterministic function of identical input cannot return two distinct outputs. ∎
+

@@ -1,0 +1,54 @@
+{
+ "117:1": {
+  "hebrew_word_count": 5,
+  "kjv_word_count": 12,
+  "alignment_rows": 17,
+  "seq_contiguous_1_to_n": true,
+  "dangling_hebrew_refs": 0,
+  "dangling_kjv_refs": 0,
+  "dangling_ylt_refs": 8,
+  "null_hebrew": 12,
+  "null_kjv": 5,
+  "null_ylt": 9,
+  "hebrew_words_unaligned": [],
+  "kjv_words_unaligned": [],
+  "duplicate_hebrew_alignments": 0,
+  "duplicate_kjv_alignments": 0,
+  "ylt_renderings_in_verse": 8,
+  "ylt_renderings_unreferenced_by_alignment": [
+   234099,
+   234100,
+   234101,
+   234102,
+   234103,
+   234104,
+   234105,
+   234106
+  ],
+  "ylt_alignment_refs_total_nonnull": 8
+ },
+ "117:2": {
+  "hebrew_word_count": 7,
+  "kjv_word_count": 21,
+  "alignment_rows": 23,
+  "seq_contiguous_1_to_n": true,
+  "dangling_hebrew_refs": 0,
+  "dangling_kjv_refs": 0,
+  "dangling_ylt_refs": 3,
+  "null_hebrew": 16,
+  "null_kjv": 2,
+  "null_ylt": 20,
+  "hebrew_words_unaligned": [],
+  "kjv_words_unaligned": [],
+  "duplicate_hebrew_alignments": 0,
+  "duplicate_kjv_alignments": 0,
+  "ylt_renderings_in_verse": 4,
+  "ylt_renderings_unreferenced_by_alignment": [
+   234107,
+   234108,
+   234109,
+   351415
+  ],
+  "ylt_alignment_refs_total_nonnull": 3
+ }
+}

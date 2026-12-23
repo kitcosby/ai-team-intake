@@ -1,0 +1,108 @@
+1.II.D — Descent of the phase transformations
+
+The translations and scalar involutions introduced in the Book 1 legend act naturally on the quotient spaces because they respect the corresponding equivalence relations.
+
+Theorem 1.II.T6 — Translation descent [R]
+
+For every a∈ℝ, the translation τ_a descends to well-defined maps on both quotients:
+
+τ_a([x]₂π)=[x+a]₂π,
+
+τ_a([x]π)=[x+a]π.
+
+Proof.
+
+If x−y belongs to 2πℤ, then
+
+(x+a)−(y+a)=x−y∈2πℤ.
+
+The same argument holds with πℤ. Therefore the result is independent of the chosen representative. ∎
+
+Corollary 1.II.C5 — Full-turn identities on the quotients
+
+On 𝕋₂π,
+
+τ_{2π}=id,
+
+while τ_π is a nontrivial involution.
+
+On 𝕋π,
+
+τ_π=id.
+
+Thus the same real translation can be visible on one quotient and invisible on another.
+
+Theorem 1.II.T7 — Quarter-turn order changes under the quotient [R]
+
+The translation τ_{π/2} has order four on 𝕋₂π and order two on 𝕋π.
+
+Proof.
+
+On 𝕋₂π,
+
+τ_{π/2}^2=τ_π≠id,
+
+but
+
+τ_{π/2}^4=τ_{2π}=id.
+
+On 𝕋π,
+
+τ_{π/2}^2=τ_π=id,
+
+while τ_{π/2} itself is nontrivial. ∎
+
+Corollary 1.II.C6 — Quotienting can reduce the visible order of a symmetry
+
+The order of an induced transformation on a quotient need not equal the order of its lifted transformation. Quotienting can identify intermediate states and thereby reduce the order of the visible action.
+
+This fact will later explain why an induced permutation or operator action may have lower order than the phase transformation from which it descends. It is a quotient fact, not evidence of extra dynamics.
+
+Theorem 1.II.T8 — Reflection descent [R]
+
+The involutions
+
+ι(x)=−x,
+
+ι_d(x)=π/2−x
+
+descend to both 𝕋₂π and 𝕋π.
+
+Proof.
+
+If x−y is an integer multiple of the relevant period L∈{π,2π}, then
+
+ι(x)−ι(y)=−(x−y)
+
+is also an integer multiple of L. Likewise,
+
+ι_d(x)−ι_d(y)=−(x−y).
+
+Therefore both maps preserve each equivalence relation. ∎
+
+Theorem 1.II.T9 — Basic reflection relations [R]
+
+On the lifted line and on either quotient where the expressions are interpreted modulo the appropriate period,
+
+ι²=id,
+
+ι_d²=id,
+
+ι_d=τ_{π/2}∘ι,
+
+ι∘τ_a∘ι=τ_{−a},
+
+ι_d∘τ_a∘ι_d=τ_{−a}.
+
+Proof.
+
+Each identity follows by direct substitution. For example,
+
+ι(τ_a(ι(x)))=ι(−x+a)=x−a=τ_{−a}(x).
+
+The remaining formulas are equally immediate. ∎
+
+Clarification 1.II.CL6 — Symmetry is not physical reversibility
+
+A mathematical involution of phase space is not by itself a time-reversal law, parity law, charge conjugation, mirror universe, or physical reversal process. Such meanings require later structures and operational contracts.
+

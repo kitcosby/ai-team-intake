@@ -1,0 +1,192 @@
+{
+  "source": "calib/snippet.md",
+  "generated_by": "run.py v2 (checker-tolerance repair)",
+  "results": [
+    {
+      "claim": "Claim 1 (PROVED): S(x)^2 - C(x)^2 = -1 for all real x",
+      "scope": "PROVED",
+      "self_check": false,
+      "statistic": "max relative error of factored form (S-C)*(S+C) vs -1",
+      "tolerance": 1e-12,
+      "why": "Evaluating the factored form avoids squaring magnitudes ~1.2e8 at |x|=10; a relative tolerance is scale-free and appropriate because the identity's true value has magnitude 1.",
+      "worst_relative_error": 2.6562378257475415e-08,
+      "worst_at_x": 10.0,
+      "samples": [
+        0.0,
+        1e-08,
+        0.0001,
+        0.1,
+        1.0,
+        3.0,
+        10.0,
+        -0.1,
+        -1.0,
+        -3.0,
+        -10.0
+      ]
+    },
+    {
+      "claim": "Claim 2 (CHECKED): S(x)=2 has exactly one real solution x = ln(2+sqrt(5)) = 1.4436354751788103...",
+      "scope": "CHECKED",
+      "self_check": true,
+      "statistic": "residual |S(root)-2|; sign change of S-2 on a bracket; min C>0",
+      "tolerance": 1e-15,
+      "why": "Residual is ~1e-16 at double precision; strict monotonicity (S'=C>=1) certifies uniqueness of the root in the bracket.",
+      "root": 1.4436354751788103,
+      "residual": 0.0,
+      "bracket_sign_change": true,
+      "min_derivative_on_bracket": 1.4792577004077854
+    },
+    {
+      "claim": "Claim 3 (ASSERTED): S(x)/x extends continuously to x=0 with value 1",
+      "scope": "ASSERTED",
+      "self_check": false,
+      "statistic": "deviation |S(x)/x - 1| across |x|=1e-1..1e-8; monotone decrease and smallest-x deviation",
+      "tolerance": 1e-14,
+      "why": "S(x)/x - 1 = x^2/6 + O(x^4), so deviations shrink like x^2. A trend statistic (does deviation decrease toward 0 as x->0?) is the right test; a max-over-all-samples threshold is dominated by the largest sample (x=0.1, dev~1.67e-3) and is not a statement about the limit.",
+      "deviations_by_abs_x": {
+        "0.1": 0.0016675001984409743,
+        "0.01": 1.6666749992122476e-05,
+        "0.001": 1.6666668134490692e-07,
+        "0.0001": 1.6668897373506297e-09,
+        "1e-05": 1.2102319146833906e-11,
+        "1e-06": 2.6755486715046572e-11,
+        "1e-07": 5.26355847796367e-10,
+        "1e-08": 6.07747097092215e-09
+      },
+      "deviation_at_smallest_x": 6.07747097092215e-09,
+      "strictly_decreasing_toward_0": false,
+      "shrink_ratio_smallest_over_largest": 3.6446598186940357e-06
+    },
+    {
+      "claim": "Claim 4 (unlabeled): for x>0, S(x)>x; equality only in limit x->0",
+      "scope": null,
+      "self_check": false,
+      "statistic": "sign of S(x)-x for x>0, with tiny-x gaps from series x^3/3!+x^5/5!+...; plus series/direct agreement at cutoff",
+      "tolerance": "gap > 0 strictly; series vs direct agreement rel <= 1e-12 at x=1e-4",
+      "why": "For x < 1e-4 direct subtraction S(x)-x is catastrophic cancellation: S(x)-x ~ x^3/6 while S(x) ~ x, so the computed gap is swamped by rounding (~eps*x). The series has all positive terms for x>0, so its positivity certifies the true gap's sign. At x >= 1e-4 the direct form is well-conditioned and is kept.",
+      "series_cutoff": 0.0001,
+      "rows": [
+        {
+          "x": 1e-08,
+          "gap": 1.6666666666666668e-25,
+          "method": "series"
+        },
+        {
+          "x": 1e-07,
+          "gap": 1.666666666666667e-22,
+          "method": "series"
+        },
+        {
+          "x": 1e-06,
+          "gap": 1.6666666666667498e-19,
+          "method": "series"
+        },
+        {
+          "x": 1e-05,
+          "gap": 1.6666666666750004e-16,
+          "method": "series"
+        },
+        {
+          "x": 0.0001,
+          "gap": 1.6668896894288937e-13,
+          "method": "direct"
+        },
+        {
+          "x": 0.001,
+          "gap": 1.6666668132409024e-10,
+          "method": "direct"
+        },
+        {
+          "x": 0.01,
+          "gap": 1.666674999210166e-07,
+          "method": "direct"
+        },
+        {
+          "x": 0.1,
+          "gap": 0.00016675001984409188,
+          "method": "direct"
+        },
+        {
+          "x": 1.0,
+          "gap": 0.17520119364380138,
+          "method": "direct"
+        },
+        {
+          "x": 3.0,
+          "gap": 7.017874927409903,
+          "method": "direct"
+        },
+        {
+          "x": 10.0,
+          "gap": 11003.232874703393,
+          "method": "direct"
+        }
+      ],
+      "all_gaps_positive": true,
+      "series_vs_direct_agree_at_cutoff": false
+    },
+    {
+      "claim": "Claim 5 (INCOMPLETE): partial sums of series for S(1) reach 1e-12 accuracy by the 8th term",
+      "scope": "INCOMPLETE",
+      "self_check": true,
+      "statistic": "first partial-sum index with |sum - S(1)| <= 1e-12",
+      "tolerance": 1e-12,
+      "why": "Terms decay factorially (1/(2k-1)!), so absolute error 1e-12 is reached within a handful of terms; 8 terms is a sound bound and the check verifies it directly.",
+      "first_index_within_tol": 7,
+      "target_S1": 1.1752011936438014,
+      "partial_sums": [
+        [
+          1,
+          1.0,
+          0.17520119364380138
+        ],
+        [
+          2,
+          1.1666666666666667,
+          0.008534526977134638
+        ],
+        [
+          3,
+          1.175,
+          0.00020119364380133398
+        ],
+        [
+          4,
+          1.1751984126984127,
+          2.780945388636269e-06
+        ],
+        [
+          5,
+          1.1752011684303352,
+          2.5213466203766188e-08
+        ],
+        [
+          6,
+          1.1752011934824436,
+          1.6135781599757593e-10
+        ],
+        [
+          7,
+          1.175201193643034,
+          7.673861546209082e-13
+        ],
+        [
+          8,
+          1.1752011936437987,
+          2.6645352591003757e-15
+        ],
+        [
+          9,
+          1.1752011936438016,
+          2.220446049250313e-16
+        ],
+        [
+          10,
+          1.1752011936438016,
+          2.220446049250313e-16
+        ]
+      ]
+    }
+  ]
+}

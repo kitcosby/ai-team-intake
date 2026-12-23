@@ -1,0 +1,64 @@
+1.I.C — Domain grammar
+
+The reconstructed theory attaches every theorem to its narrowest valid domain. This rule is necessary because the same symbolic expression can have different meanings and regularity properties on the lifted line, the reciprocal-trigonometric domain, a single quadrant, a single octant, a one-sided boundary limit, a split-boundary extension, or a quotient space.
+
+Definition 1.I.D15 — Narrowest valid domain
+
+The narrowest valid domain of a statement is the smallest declared domain on which every term appearing in that statement is defined and every step in its proof is valid without an unproved extension.
+
+Constitutional Rule 1.I.R1 — No silent widening
+
+A [Q] theorem may not be cited as a [D] theorem merely because the same formula looks plausible in another quadrant. A [D] theorem may not be cited as an [R] theorem at excluded seam points. A [B] one-sided limit does not define the value of the original function at the boundary. A [S] split-boundary construction does not imply that its duplicated endpoints have been glued. An [E] externally dependent claim cannot be used as a premise of the internal formal core.
+
+Theorem 1.I.T2 — Domain inheritance
+
+If theorem T depends on antecedents A₁,…,A_n, then T is valid only where all A_i are simultaneously valid, unless a separate extension argument proves a larger domain.
+
+Proof.
+
+Every proof step must be meaningful. If one antecedent is undefined or unproved outside its stated domain, then the chain of implication terminates there. A larger displayed formula cannot repair that missing premise. Therefore the default domain of the conclusion is contained in the intersection of the antecedent domains. Any enlargement requires an additional proof. ∎
+
+Corollary 1.I.C2 — Chart-local identities remain chart-local
+
+Whenever an absolute value is simplified by fixing the signs of sin x or cos x, the resulting formula carries at most [Q] status until an independent proof reconstructs a branch-correct [D] formula.
+
+1.I.D — Canonical notation and collision cleanup
+
+The historical corpus was written as a sequence of separate essays. Symbols that were harmlessly overloaded in different local contexts become dangerous when the essays are consolidated into one dependency-first volume. Book 1 therefore normalizes several symbols before the substantive calculus begins.
+
+Declaration 1.I.D16 — Translation notation
+
+All scalar phase translations are written
+
+τ_a(x)=x+a.
+
+In particular, quarter-turn and half-turn translations are τ_{π/2} and τ_π. The symbol H is not used for a half-turn map because H is reserved downstream for the harmonic carrier.
+
+Declaration 1.I.D17 — Reflection notation
+
+Scalar phase reflection is
+
+ι(x)=−x,
+
+and complementary/diagonal reflection is
+
+ι_d(x)=π/2−x.
+
+The symbol J is reserved downstream for the T2 exchange complex structure satisfying J²=−I. The symbol ρ is reserved for later representation maps, and δ is reserved for differences, variations, distributions, or other contexts where that notation is conventional.
+
+Declaration 1.I.D18 — Seam notation
+
+The analytic seam set is denoted Σ, with sine-zero and cosine-zero subsets Σ_s and Σ_c. Historical uses of a bare B for seam notation are retired in the reconstructed text so that [B] can function unambiguously as a boundary-status tag.
+
+Declaration 1.I.D19 — Operator-family notation
+
+When Book 2 later needs a symbol for a family of primitive operators, it shall use a calligraphic label such as 𝒫 rather than the bare symbol O. The bare letter O is left available for octant indexing and other standard uses.
+
+Theorem 1.I.T3 — Collision cleanup is representationally neutral
+
+Replacing a historically overloaded symbol by a one-to-one renamed symbol changes no theorem whose proof depends only on the object denoted and not on the typography of the denotation.
+
+Proof.
+
+Let f be a bijection from the old admissible names in a fixed context to the new names. Substituting f(name) wherever name appears preserves the referenced object and all relations among referenced objects. Since the proof depends on those relations rather than the glyph itself, the theorem is unchanged. What changes is only the risk of ambiguity when formerly separate contexts are combined. ∎
+

@@ -1,0 +1,59 @@
+Book 0 final status
+
+FORMAL INHERITANCE AUDIT: complete.
+
+M0–M4: frozen.
+
+ORIENTATION REPRESENTATION: solved.
+
+CANONICAL PREFERENCE FROM ORIENTATION-SYMMETRIC FORMAL STRUCTURE: obstructed.
+
+PREFERRED PHYSICAL CHIRALITY: unresolved and deferred to physics.
+
+ADDED MATHEMATICAL AXIOMS: 0.
+
+PHYSICS IMPORTS INTO FORMAL CORE: 0.
+
+BOOK 1 — MATHEMATICAL CONSTITUTION
+
+Purpose
+
+Book 1 reconstructs the mathematical constitution beneath the later R-operator calculus. Its task is deliberately narrower than the historical theory’s task. It does not introduce physical time, probability, dynamics, geometry as ontology, field laws, calibration, or empirical interpretation. It also does not yet assign Projection-specific names to the reciprocal-conjugate trigonometric factors that will become the canonical operators of Book 2.
+
+The purpose of this book is to establish the admissible phase spaces, domains, sign charts, reciprocal identities, half-angle charts, boundary grammar, representation rules, and proof-status discipline from which the named calculus may then be built without ambiguity. Every statement is to be read with its narrowest valid domain and status. Where a result is chart-local, it remains chart-local. Where a quotient loses information, that loss is recorded rather than repaired by interpretation. Where a later physical meaning would require an additional law or projection contract, that meaning is deferred.
+
+BOOK 1 LEGEND OF SYMBOLS
+
+Legend rule
+
+The legend is an index of notation, not a substitute for formal definition. Every symbol appearing in a theorem must still be defined in the body before use. Symbols inherited from earlier mathematics are listed when they are materially used in this book. Symbols newly normalized for the reconstructed manuscript are marked as such. No Projection-specific R-operator names appear in this legend.
+
+ℝ — real number line; ambient lifted phase line when used for x. Type: set / one-dimensional manifold. Domain: global. Status: inherited mathematics. Units: dimensionless phase coordinate unless a later contract says otherwise.
+
+ℤ — integers. Type: discrete set. Domain: global. Status: inherited mathematics.
+
+x — lifted phase coordinate. Type: real scalar variable. Domain: usually ℝ, restricted as declared. Status: inherited coordinate. Units: radians when used inside trigonometric functions. No physical-time interpretation is implied.
+
+π — the usual circular constant. Status: inherited mathematics.
+
+sin, cos, tan, cot, sec, csc — ordinary real trigonometric functions on their natural domains. Status: inherited mathematics.
+
+|·| — absolute value. Type: real-valued map. Status: inherited mathematics. Absolute values on secant and cosecant are constitutive to the global reciprocal forms used later and may not be discarded without a declared sign chart.
+
+sgn — sign function on nonzero real inputs, taking values in {−1,+1}. Status: inherited mathematics.
+
+𝕋₂π = ℝ/(2πℤ) — full phase circle. Type: quotient space. Status: inherited mathematical phase quotient. No physical state-space interpretation is implied.
+
+𝕋π = ℝ/(πℤ) — half-period quotient. Type: quotient space. Status: mathematical quotient used only after π-periodicity has been proved for the relevant objects. It is not declared a physical state space.
+
+Σ = {kπ/2 : k∈ℤ} — analytic seam set for the reciprocal-trigonometric domain. Type: discrete subset of ℝ. Status: normalized notation for the reconstructed book; historically related seam notation is retired here to avoid collision.
+
+Σ_s = {kπ : k∈ℤ} — sine-zero subset of Σ. Type: discrete subset. Status: normalized notation.
+
+Σ_c = {π/2+kπ : k∈ℤ} — cosine-zero subset of Σ. Type: discrete subset. Status: normalized notation.
+
+b_k = kπ/2 — kth seam location. Type: indexed real boundary point. Status: normalized notation.
+
+D = ℝ\Σ — reciprocal-trigonometric domain on which sin x and cos x are both nonzero. Type: open disconnected subset of ℝ. Status: inherited mathematical domain, normalized notation retained.
+
+Q_k = (kπ/2,(k+1)π/2) — kth open quadrant. Type: connected component of D. Status: inherited chart domain.

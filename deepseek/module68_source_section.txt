@@ -1,0 +1,88 @@
+2.II.J — What the half-angle atlas has and has not done
+
+The half-angle atlas has produced a strong mathematical reduction:
+
+• srx is a bijective positive coordinate for phase modulo π on its natural sine domain;
+
+• sxp is its reciprocal;
+
+• the full common-domain quartet admits two transported quadrant charts;
+
+• the branch sign ε is encoded by whether srx lies above or below 1;
+
+• ordinary sine/cosine magnitudes are rational in z=srx;
+
+• and the double-angle pair sin 2x, cos 2x is completely rational in z without the lost half-turn branch.
+
+It has not yet proved the first climax of Book 2. In particular, urx and uxp have not yet been defined, so the identity
+
+urx+uxp=4/sin 2x
+
+has not yet entered the revised derivation. The present section only prepares the target double-angle object from the primitive half-angle side.
+
+Negative Theorem 2.II.N1 — Half-angle coordinate closure does not create physical dynamics
+
+The monotonicity of srx with phase, the rational form of sin 2x, and the existence of a positive phase coordinate do not establish temporal evolution, an energy law, probability flow, cosmological expansion, or any other dynamics.
+
+Negative Theorem 2.II.N2 — One half-period coordinate does not recover the lifted phase
+
+No function of z=srx alone can distinguish x from x+π. Therefore z cannot reconstruct the full 2π phase branch without an additional discrete label.
+
+Book 2, Section 2.II — Closure ledger
+
+Inherited mathematics used: Book 1 half-angle chart transport, branch signs, quotient hierarchy, range theorems, reciprocal pairing, and standard trigonometric half-angle identities.
+
+Source provenance: historical T0.II supplied the principal-chart half-angle forms and later stereographic recovery formulas. The revised section promotes the half-angle structure to a central atlas, extends the named functions over their maximal channel domains proved in Book 1, explicitly constructs inverse coordinates modulo π, and derives the double-angle rational bridge before any UNA definition is admitted.
+
+New symbols activated: θ_s, θ_c, ξ_k, z=srx, w=cxp, and m_k.
+
+New Projection-specific mathematical axioms: 0.
+
+Physics imports: 0.
+
+Projection contracts: 0.
+
+Empirical calibrations: 0.
+
+Physical dynamics claims: 0.
+
+Proved in 2.II: the principal and maximal-domain half-angle forms; exact positive ranges; inverse phase coordinates modulo π; the two common-domain quadrant chart types; branch-sign recovery from the unit threshold; midpoint and octant ordering; stereographic recovery of ordinary trigonometric data from z; and the exact rational formulas for sin 2x and cos 2x.
+
+Certified handoff: 2.III develops the named primitive symmetry orbit under phase reflection, quarter-turn, half-turn, and complementary reflection. That symmetry layer permits the UNA differences to be introduced with their sign convention fixed before the first double-angle climax.
+
+2.III — THE PRIMITIVE SYMMETRY ORBIT: REFLECTION, QUARTER-TURN, HALF-TURN, AND COMPLEMENT
+
+2.III.A — Why symmetry precedes derived differences
+
+The primitive quartet is now named, and its half-angle atlas has been made explicit. Before any UNA difference is introduced, the transformations of the primitive layer must be frozen independently. This prevents a later sign convention in a derived quantity from being used backward to decide how the primitives transform.
+
+The relevant phase transformations were normalized in Book 1:
+
+ι(x)=−x,
+
+τ_{π/2}(x)=x+π/2,
+
+τ_π(x)=x+π,
+
+ι_d(x)=π/2−x.
+
+On the common domain D, each of these maps sends admissible phase to admissible phase. Reflection preserves the sine and cosine channel domains separately; quarter-turn and complementary reflection exchange the sine and cosine channel domains; the half-turn preserves every primitive domain.
+
+2.III.B — Phase reflection is reciprocal inversion
+
+Theorem 2.III.T1 — Primitive reflection exchange [D]
+
+For every x∈D,
+
+srx(−x)=sxp(x),
+
+sxp(−x)=srx(x),
+
+cxp(−x)=crx(x),
+
+crx(−x)=cxp(x).
+
+Proof.
+
+Absolute cosecant and secant are even, while cotangent and tangent are odd. Therefore
+

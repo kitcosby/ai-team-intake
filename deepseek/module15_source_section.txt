@@ -1,0 +1,82 @@
+1.I — SCOPE, SOURCE BOUNDARY, CANONICAL NOTATION, COLLISION CLEANUP, AND PROOF-STATUS GRAMMAR
+
+1.I.A — Constitutional purpose
+
+Book 0 froze the inherited formal corpus M0–M4. Book 1 does not reopen that audit. It reorganizes the admitted mathematics into a dependency-first constitution from which the later named calculus can be written without hidden assumptions.
+
+The guiding principle is simple: a mathematical statement may depend only on objects that have already been admitted and defined at its layer. A later interpretation may motivate a question, but it may not serve as an unstated premise of an earlier theorem. In particular, no argument in Book 1 may assume that x is physical time, that a seam is a physical event, that a quotient is a physical state space, that a sign is physical chirality, that a normalized positive family is a probability distribution, or that an invertible coordinate change creates a new physical degree of freedom.
+
+Declaration 1.I.D1 — Source boundary
+
+The formal source boundary for Book 1 is the frozen M0–M4 corpus established in Book 0, used only at the level and status certified there. Ordinary real analysis, topology, algebra, and trigonometry required to state or prove those results remain inherited mathematics.
+
+No post-T3 paper, S essay, loose paper, spreadsheet result, or prior conversational conjecture is a premise of Book 1. Such material may later return only through the corpus re-entry gate.
+
+Corollary 1.I.C1 — No backward promotion
+
+A statement proved later in the reconstructed theory may not be backfilled into Book 1 as though it were part of the original foundation. If later work reveals a useful equivalent formulation, Book 1 may be revised only by explicitly proving that formulation from premises already admitted here.
+
+1.I.B — Status grammar
+
+Every major statement in the reconstructed manuscript is assigned a status that describes what kind of support it has. The status vocabulary is logical rather than rhetorical. A familiar or elegant formula does not receive a stronger status because it resembles known physics.
+
+Definition 1.I.D2 — Inherited declaration
+
+An inherited declaration is a datum or convention already admitted by the frozen source audit and required to state later mathematics. It is not claimed to be derivable from weaker premises merely because it is useful.
+
+Definition 1.I.D3 — Definition
+
+A definition introduces notation or fixes the meaning of a mathematical object. Definitions are not empirical discoveries and are not proved true. Their admissibility is judged by consistency, clarity, and dependency discipline.
+
+Definition 1.I.D4 — Lemma
+
+A lemma is a proved mathematical statement used primarily in the proof of a later theorem.
+
+Definition 1.I.D5 — Theorem
+
+A theorem is a mathematical conclusion proved from declared antecedents on a stated domain. The theorem inherits every restriction of its antecedents unless a separate extension theorem proves a larger domain.
+
+Definition 1.I.D6 — Corollary
+
+A corollary is a conclusion following directly from an earlier theorem or small set of earlier results.
+
+Definition 1.I.D7 — Extension theorem
+
+An extension theorem proves that an object or identity defined initially on a restricted domain admits a specified continuation to a larger domain or different space. An extension theorem must distinguish among continuous extension, smooth extension, analytic continuation where applicable, gluing of boundary copies, and passage to a quotient. These are not interchangeable operations.
+
+Definition 1.I.D8 — Obstruction or negative theorem
+
+An obstruction theorem proves that a stated target cannot be achieved within a declared candidate class under declared assumptions. It does not establish impossibility outside that class unless exhaustiveness is separately proved.
+
+Definition 1.I.D9 — Added axiom
+
+An added axiom is a mathematical premise not derivable from the inherited formal spine but intentionally introduced to enlarge the theory. No added R-specific mathematical axiom is introduced in Book 1.
+
+Definition 1.I.D10 — Physics import
+
+A physics import is an external physical law, constitutive relation, action principle, symmetry principle, physical state postulate, or other non-derived physical statement. Physics imports are forbidden in Book 1.
+
+Definition 1.I.D11 — Projection contract
+
+A projection contract is an explicit map or family of maps connecting formal structure to an external observable or operational quantity. Projection contracts are forbidden in Book 1.
+
+Definition 1.I.D12 — Conjecture
+
+A conjecture is a mathematically or physically motivated claim that has not yet been proved or empirically established at the required level.
+
+Definition 1.I.D13 — Empirical fit
+
+An empirical fit is a calibrated relation to data whose evidential status depends on the dataset, fitting protocol, uncertainties, free parameters, and validation procedure. No empirical fit enters Book 1.
+
+Definition 1.I.D14 — Retired or falsified claim
+
+A retired claim is no longer part of the canonical theory because it was contradicted, superseded, shown to depend on an invalid premise, or intentionally replaced by a stronger or cleaner formulation. Historical provenance may be preserved even after canonical authority is removed.
+
+Theorem 1.I.T1 — Status nonpromotion
+
+A statement does not acquire a stronger status merely by being renamed, reparameterized, repeated, normalized, or embedded into a larger notation.
+
+Proof.
+
+A name or coordinate change alters representation, not logical ancestry. A conjecture remains a conjecture until a proof or empirical promotion is supplied. A definition remains a definition even when it produces a useful identity. A fitted relation does not become a theorem of the formal core unless the dependence on data and calibration can be eliminated by proof. Therefore status can change only by adding the evidence or derivation required by the stronger category. ∎
+

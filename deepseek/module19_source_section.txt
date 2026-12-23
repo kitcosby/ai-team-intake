@@ -1,0 +1,96 @@
+1.II.B — The half-period quotient
+
+The later reciprocal-trigonometric calculus will contain objects whose natural static period is π rather than 2π. Book 1 therefore defines the corresponding quotient now, but it does not yet claim that any particular R-operator descends to it. That descent will be proved only after the unnamed reciprocal factors have been established and their period has been derived in 1.V.
+
+Definition 1.II.D4 — Half-turn equivalence
+
+Two real phases x and y are half-turn equivalent when
+
+x−y∈πℤ.
+
+Definition 1.II.D5 — Half-period quotient
+
+Define
+
+𝕋π=ℝ/(πℤ).
+
+The quotient class of x is written [x]π.
+
+Thus
+
+[x]π=[y]π
+
+if and only if
+
+x−y∈πℤ.
+
+No physical state-space interpretation is attached to 𝕋π by this definition.
+
+Definition 1.II.D6 — Natural folding map
+
+Define
+
+κ:𝕋₂π→𝕋π
+
+by
+
+κ([x]₂π)=[x]π.
+
+Theorem 1.II.T3 — Well-defined two-to-one folding [R]
+
+The map κ is well defined and surjective. Every point of 𝕋π has exactly two preimages in 𝕋₂π:
+
+κ^{-1}([x]π)={ [x]₂π, [x+π]₂π }.
+
+Proof.
+
+Suppose [x]₂π=[y]₂π. Then x−y∈2πℤ⊂πℤ, so [x]π=[y]π. Hence κ is well defined.
+
+Surjectivity is immediate because every [x]π is the image of [x]₂π.
+
+If κ([y]₂π)=[x]π, then y−x∈πℤ. Modulo 2π there are exactly two parity classes of integer multiples of π: even multiples give [y]₂π=[x]₂π and odd multiples give [y]₂π=[x+π]₂π. These two classes are distinct on 𝕋₂π because π∉2πℤ. ∎
+
+Corollary 1.II.C2 — Half-turn invisibility after folding
+
+On 𝕋π,
+
+[x]π=[x+π]π.
+
+On 𝕋₂π, however,
+
+[x]₂π≠[x+π]₂π.
+
+Thus the passage from 𝕋₂π to 𝕋π removes one binary half-turn distinction.
+
+Negative Theorem 1.II.N1 — No recovery of the original full-turn class from the π quotient alone
+
+There is no deterministic map
+
+F:𝕋π→𝕋₂π
+
+such that
+
+F([x]π)=[x]₂π
+
+for every real x.
+
+Proof.
+
+The same input satisfies
+
+[x]π=[x+π]π,
+
+but the demanded outputs would be distinct:
+
+[x]₂π≠[x+π]₂π.
+
+A deterministic function cannot assign two different outputs to one input. ∎
+
+Corollary 1.II.C3 — A binary half-turn datum is sufficient pointwise
+
+Because every κ-fiber contains exactly two points, one additional binary choice is sufficient to select a member of the fiber. The quotient class itself does not canonically supply that choice.
+
+Clarification 1.II.CL3 — Selection is not reconstruction from the quotient
+
+One may impose a convention that chooses one representative from each two-point fiber. Such a convention is additional data. It does not show that the discarded half-turn distinction was secretly present in [x]π.
+

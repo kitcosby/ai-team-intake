@@ -1,0 +1,130 @@
+2.III.H — Branch-sign transport under the same symmetries
+
+The inherited product sign
+
+ε=sgn(sin 2x)
+
+has not been defined from any derived R operator. It may therefore be transported independently at the primitive layer.
+
+Theorem 2.III.T8 — ε transformation laws [D]
+
+For every x∈D,
+
+ε(−x)=−ε(x),
+
+ε(x+π/2)=−ε(x),
+
+ε(x+π)=ε(x),
+
+ε(π/2−x)=ε(x).
+
+Proof.
+
+Use ε=sgn(sin 2x). Then
+
+sin(−2x)=−sin 2x,
+
+sin(2x+π)=−sin 2x,
+
+sin(2x+2π)=sin 2x,
+
+sin(π−2x)=sin 2x.
+
+Taking signs on D gives the result. ∎
+
+Corollary 2.III.C12 — Two primitive symmetries reverse the branch sector and two preserve it
+
+Reflection and quarter-turn reverse ε.
+
+Half-turn and complementary reflection preserve ε.
+
+This is a theorem about the inherited sign of sin 2x. It does not yet establish anything about FlatWave, which remains undefined.
+
+2.III.I — Symmetry and the half-angle primary coordinate
+
+Let
+
+z=srx(x),
+
+w=cxp(x)
+
+on D.
+
+The primitive orbit gives a compact transformed-argument picture:
+
+srx(x)=z,
+
+srx(−x)=1/z,
+
+srx(π/2−x)=w,
+
+srx(x+π/2)=1/w.
+
+Theorem 2.III.T9 — Reciprocal rectangle of transformed srx values [D]
+
+The four symmetry-related values of the single master function srx are
+
+{z,1/z,w,1/w},
+
+with reflection pairing z with 1/z, complementary reflection pairing z with w, and quarter-turn pairing z with 1/w.
+
+Proof.
+
+Combine Theorem 2.III.T6 with the reciprocal identities sxp=1/srx and crx=1/cxp. ∎
+
+Clarification 2.III.CL2 — w is not yet eliminated
+
+The notation
+
+{z,1/z,w,1/w}
+
+makes the reciprocal and symmetry architecture transparent, but it still contains two same-phase positive coordinates z and w. Nothing in the present section has yet shown that w is determined algebraically by z at fixed x.
+
+The later FlatWave relation will supply the missing same-phase constraint, and the Möbius theorem will solve it.
+
+2.III.J — Primitive symmetry table
+
+For reference, the exact named action on D is:
+
+identity:
+
+(srx,sxp,cxp,crx; ε)
+
+→
+
+(srx,sxp,cxp,crx; ε),
+
+phase reflection ι:
+
+(srx,sxp,cxp,crx; ε)
+
+→
+
+(sxp,srx,crx,cxp; −ε),
+
+quarter-turn τ_{π/2}:
+
+(srx,sxp,cxp,crx; ε)
+
+→
+
+(crx,cxp,sxp,srx; −ε),
+
+half-turn τ_π:
+
+(srx,sxp,cxp,crx; ε)
+
+→
+
+(srx,sxp,cxp,crx; ε),
+
+complementary reflection ι_d:
+
+(srx,sxp,cxp,crx; ε)
+
+→
+
+(cxp,crx,srx,sxp; ε).
+
+This table is descriptive shorthand for Theorems 2.III.T1–T8. It introduces no new transformation law.
+

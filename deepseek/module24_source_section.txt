@@ -1,0 +1,64 @@
+1.III.B — The common reciprocal-trigonometric domain
+
+Definition 1.III.D5 — Reciprocal-trigonometric domain
+
+Define
+
+D=ℝ\Σ.
+
+Equivalently,
+
+D={x∈ℝ:sin x≠0 and cos x≠0}.
+
+Theorem 1.III.T3 — Common-domain characterization [D]
+
+D is exactly the largest subset of ℝ on which tan x, cot x, sec x, and csc x are all simultaneously defined as ordinary finite real functions.
+
+Proof.
+
+The pair tan x,sec x requires cos x≠0. The pair cot x,csc x requires sin x≠0. Therefore all four are defined precisely when both sine and cosine are nonzero, which is exactly ℝ\(Σ_s∪Σ_c)=D. No larger subset can satisfy this condition because every point of Σ makes one reciprocal pair undefined. ∎
+
+Corollary 1.III.C2 — D is invariant under π/2 translation
+
+Because
+
+τ_{π/2}(Σ)=Σ,
+
+we have
+
+τ_{π/2}(D)=D.
+
+The same is therefore true for every integer multiple τ_{nπ/2}.
+
+Theorem 1.III.T4 — Topological form of D [D]
+
+D is open in ℝ and disconnected. Its connected components are the open intervals between consecutive seam points.
+
+Proof.
+
+Σ is a discrete closed subset of ℝ, so its complement D is open. Removing every b_k divides the line into the intervals (b_k,b_{k+1}), which are mutually disjoint, connected, and maximal connected subsets of D. ∎
+
+Definition 1.III.D6 — Open quadrants
+
+For each k∈ℤ, define
+
+Q_k=(kπ/2,(k+1)π/2)=(b_k,b_{k+1}).
+
+Theorem 1.III.T5 — Quadrant decomposition [D]
+
+D is the disjoint union
+
+D=⨆_{k∈ℤ}Q_k.
+
+Each Q_k is one connected component of D.
+
+Proof.
+
+This is the component decomposition established in Theorem 1.III.T4, written with the indexed seam notation. ∎
+
+Corollary 1.III.C3 — Every admissible lifted phase has a unique quadrant index
+
+For every x∈D, there exists a unique k∈ℤ such that x∈Q_k.
+
+Thus any chart-local statement may carry its quadrant index explicitly rather than relying on an unstated sign convention.
+

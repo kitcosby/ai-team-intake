@@ -1,0 +1,58 @@
+1.III.C — Closed quadrant copies and boundary bookkeeping
+
+Definition 1.III.D7 — Closed quadrant copy
+
+For each k∈ℤ, define
+
+Q̄_k=[kπ/2,(k+1)π/2].
+
+This is an ordinary compact interval when considered by itself. Later, in the split-boundary construction, different copies of a shared numerical endpoint are kept distinct until a gluing rule is explicitly declared.
+
+Clarification 1.III.CL1 — Closed copy does not assign primitive seam values
+
+The notation Q̄_k includes its endpoints as points of a boundary chart. It does not assert that tan, cot, sec, csc, or any later reciprocal factor acquires a finite value there. Boundary inclusion and function extension are separate questions.
+
+Clarification 1.III.CL2 — Shared numerical endpoint versus identified boundary point
+
+The right endpoint of Q̄_{k−1} and the left endpoint of Q̄_k have the same real coordinate b_k. In a split-boundary space they may nevertheless be represented by distinct directional copies. Equality of the numerical coordinate is not, by itself, a gluing instruction.
+
+1.III.D — Octant subdivision
+
+Quadrants are the natural connected components of the common reciprocal domain, but several later comparisons change character at the midpoint of a quadrant. Book 1 therefore introduces octants purely as a finer geometric subdivision. No operator-dominance meaning is attached to them here.
+
+Definition 1.III.D8 — Open octants
+
+For j∈ℤ, define
+
+O_j=(jπ/4,(j+1)π/4).
+
+Theorem 1.III.T6 — Octant subdivision of a quadrant [Q]
+
+For each k∈ℤ,
+
+Q_k=O_{2k} ∪ {(2k+1)π/4} ∪ O_{2k+1},
+
+and this union is disjoint.
+
+Proof.
+
+The point (2k+1)π/4 is the midpoint of the interval
+
+(kπ/2,(k+1)π/2).
+
+The two adjacent open half-intervals are exactly O_{2k} and O_{2k+1}. ∎
+
+Corollary 1.III.C4 — Octant boundaries are not all analytic seams
+
+The points jπ/4 with odd j lie strictly inside D. Therefore the π/4 subdivision introduces chart boundaries that need not be singularities of the reciprocal-trigonometric functions.
+
+This distinction is essential: an analytic seam is a point removed from D because one reciprocal trigonometric channel is undefined, whereas an octant boundary may be introduced solely to organize a finer comparison on an otherwise regular interval.
+
+Negative Theorem 1.III.N1 — No singularity follows from an octant label
+
+Membership in the boundary of an octant does not, by itself, imply singular behavior of any trigonometric quantity.
+
+Proof.
+
+Take x=π/4. It is an octant boundary, yet sin x and cos x are both nonzero, so tan x,cot x,sec x,csc x are all finite. Therefore octant-boundary status alone is insufficient to imply singularity. ∎
+

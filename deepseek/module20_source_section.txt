@@ -1,0 +1,72 @@
+1.II.C — Quotient maps and information hierarchy
+
+Definition 1.II.D7 — Canonical quotient maps
+
+Define
+
+q₂π:ℝ→𝕋₂π,
+
+q₂π(x)=[x]₂π,
+
+and
+
+qπ:ℝ→𝕋π,
+
+qπ(x)=[x]π.
+
+Theorem 1.II.T4 — Quotient factorization [R]
+
+The maps satisfy
+
+qπ=κ∘q₂π.
+
+Proof.
+
+For every x∈ℝ,
+
+(κ∘q₂π)(x)=κ([x]₂π)=[x]π=qπ(x). ∎
+
+Theorem 1.II.T5 — Exact fiber hierarchy [R]
+
+For every x∈ℝ,
+
+q₂π^{-1}([x]₂π)=x+2πℤ,
+
+qπ^{-1}([x]π)=x+πℤ,
+
+and
+
+κ^{-1}([x]π)={ [x]₂π,[x+π]₂π }.
+
+Proof.
+
+Each statement is the corresponding equivalence relation written as a fiber. The third is Theorem 1.II.T3. ∎
+
+Corollary 1.II.C4 — Three static levels of phase information
+
+The three spaces retain different amounts of static translation information:
+
+1. a lifted value x∈ℝ distinguishes all translated real representatives;
+
+2. [x]₂π forgets the integer number of complete 2π translations but retains the distinction between x and x+π;
+
+3. [x]π additionally identifies the two half-turn representatives.
+
+No statement here implies that any of these three packages is physically fundamental.
+
+Negative Theorem 1.II.N2 — No recovery of an original lift from a periodic class alone
+
+No deterministic function of [x]₂π alone can recover the original real number x for every x∈ℝ. Likewise, no deterministic function of [x]π alone can recover the original real number x for every x∈ℝ.
+
+Proof.
+
+For the 2π quotient, x and x+2π have the same class but are distinct real inputs. For the π quotient, x and x+π have the same class but are distinct real inputs. A function of the quotient class must return the same output for all members of one fiber, so it cannot reproduce every original member. ∎
+
+Clarification 1.II.CL4 — Principal representatives are conventions
+
+Choosing a principal interval such as [0,2π) or [0,π) produces a useful representative of a quotient class. It does not recover the original lift. A principal representative answers “which conventional representative shall we use?” rather than “which translated real phase generated this class?”
+
+Clarification 1.II.CL5 — Static lift and history are different questions
+
+Even a real lifted value at one instant is not a complete history. Winding history requires an ordered path or an independently retained lift ledger. The historical T0 carrier analysis makes this distinction explicit: a continuous path plus an initial lift can determine a continuous lifted history, whereas isolated periodic states cannot determine how many intervening windings occurred. Book 1 records that distinction without assigning a physical meaning to the path parameter.
+

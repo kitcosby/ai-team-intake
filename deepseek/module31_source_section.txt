@@ -1,0 +1,80 @@
+1.IV.D — Absolute envelopes and chartwise rationalization
+
+The absolute-valued reciprocal functions admit exact branch-explicit forms once α and β have been declared.
+
+Theorem 1.IV.T8 — Branch-explicit reciprocal envelopes [D]
+
+For every x∈D,
+
+|csc x|=α/sin x,
+
+|sec x|=β/cos x.
+
+Equivalently, on a fixed quadrant Q_k where α and β are constants, the absolute-valued reciprocal envelopes are ordinary rational trigonometric expressions with those fixed signs.
+
+This theorem is global on D because the sign functions remain part of the formula. If α or β is replaced silently by +1, the theorem becomes only a chart statement on the corresponding positive-sign region.
+
+Theorem 1.IV.T9 — Branch-explicit sine-channel pair [D]
+
+For either choice of sign ±,
+
+|csc x| ± cot x
+
+= (α ± cos x)/sin x
+
+= (1 ± ε|cos x|)/|sin x|.
+
+Proof.
+
+Using Corollary 1.IV.C1,
+
+|csc x| ± cot x
+
+= α/sin x ± cos x/sin x
+
+= (α ± cos x)/sin x.
+
+Now substitute sin x=α|sin x| and cos x=β|cos x|:
+
+(α ± β|cos x|)/(α|sin x|)
+
+= (1 ± αβ|cos x|)/|sin x|
+
+= (1 ± ε|cos x|)/|sin x|. ∎
+
+Theorem 1.IV.T10 — Branch-explicit cosine-channel pair [D]
+
+For either choice of sign ±,
+
+|sec x| ± tan x
+
+= (β ± sin x)/cos x
+
+= (1 ± ε|sin x|)/|cos x|.
+
+Proof.
+
+The proof is identical after exchanging sine and cosine:
+
+|sec x| ± tan x
+
+= β/cos x ± sin x/cos x
+
+= (β ± sin x)/cos x,
+
+then substitute cos x=β|cos x| and sin x=α|sin x| to obtain
+
+(1 ± αβ|sin x|)/|cos x|
+
+= (1 ± ε|sin x|)/|cos x|. ∎
+
+Corollary 1.IV.C7 — Two lawful branch descriptions
+
+The same global absolute-valued expression may be written in either of two exact ways:
+
+1. a raw-trigonometric form carrying α or β explicitly; or
+
+2. a magnitude form carrying ε explicitly.
+
+Neither form authorizes removal of the sign data. They merely package the same branch information differently.
+

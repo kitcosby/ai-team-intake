@@ -1,0 +1,58 @@
+0.II — SYMMETRY INVENTORY
+
+The inherited formal corpus contains several distinct transformations that must not be conflated: scalar sign reversal, reciprocal exchange, phase reflection, quarter-turn and half-turn maps, projective sign loss, J ↔ −J under orientation reversal, reflection and Pin representatives, reversal of an oriented Euclidean frame, reversal of cell orientation, and changes of coframe orientation.
+
+Some of these are coordinate or presentation changes; some alter orientation-sensitive quantities; some are invisible after projective or quadratic quotient; and some require additional global gluing data. None, by itself, is a theorem of physical parity violation.
+
+The audit therefore adopts the following rule: an orientation-sensitive sign is structural only when the state space or geometric object retains it; it is a convention when all invariant content is unchanged by simultaneous reorientation; it is physical only after a P0 observable contract and a P1–P3 law/source/calibration record make the two alternatives operationally distinguishable.
+
+0.III — THE ORIENTATION QUESTION
+
+Theorem 0.III.T1 — Representation–Preference Separation
+
+Candidate universe. Consider the mathematical structures admitted by revised M0–M4, with their declared domains, extension statuses, and the orientation-reversing transformations explicitly available in T0–T3.
+
+Within this candidate universe:
+
+1. orientation can be represented internally;
+
+2. mirror-related or oppositely oriented realizations are mathematically admissible;
+
+3. T2 supplies the pair J and −J when the underlying two-plane orientation is reversed;
+
+4. T3 supplies oppositely oriented frames and cell complexes while preserving the metric and incidence identities under consistent sign transport;
+
+5. projective or quadratic quotients may erase a central sign rather than select it;
+
+6. no inherited theorem assigns one member of the orientation-reversed pair a privileged physical status.
+
+Therefore revised M0–M4 represent orientation but do not derive a preferred physical chirality.
+
+Proof sketch
+
+T1 already shows that orientation is representable at a readout boundary when orientation-sensitive information is retained. T2 makes orientation internal: reversing the declared oriented channel plane sends J to −J, while the local/projective seam data do not choose a unique central lift. T3 makes orientation geometric: reversing the ordered frame or cell orientation changes the appropriate orientation-sensitive signs while leaving the defining metric, rank, and boundary-of-boundary identities lawful. The complete T2 and T3 closure ledgers contain no physical selection rule that breaks these paired realizations. Hence representation is present, but preference is not derived.
+
+Corollary 0.III.C1 — No Orientation Axiom Is Required for Representation
+
+No additional mathematical axiom is needed merely to define handedness, mirror reversal, oriented frames, oriented cells, or spinorial/projective lift candidates.
+
+Corollary 0.III.C2 — Physical Chirality Remains a Physics-Interface Problem
+
+A later parity-violating interaction, chirality-sensitive observable, oriented source, boundary condition, or preparation law may lawfully distinguish the two alternatives. Such a selection would enter through the physics interface with its provenance and empirical content visible. The formal no-preference theorem does not forbid parity violation in nature.
+
+Corollary 0.III.C3 — The Candidate-Boundary Warning
+
+The theorem is not a universal claim that no mathematical extension could ever select an orientation. It states only that the inherited T0–T3 framework, as audited and without hidden later premises, does not do so.
+
+Book 0 orientation checkpoint
+
+The original orientation problem has split into two results.
+
+MATHEMATICAL ORIENTATION REPRESENTATION: solved.
+
+PREFERRED PHYSICAL CHIRALITY SELECTION: not derived.
+
+ADDED ORIENTATION AXIOM: none.
+
+The remaining Book 0 task is to state the precise symmetry obstruction and extension ledger without promoting this candidate-bounded result into a universal impossibility claim.
+

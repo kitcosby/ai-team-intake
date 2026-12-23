@@ -1,0 +1,73 @@
+{
+ "verses": [
+  {
+   "verse_key": "117:1",
+   "hebrew_word_count": 5,
+   "kjv_word_count": 12,
+   "alignment_rows": 17,
+   "seq_contiguous_1_to_n": true,
+   "dangling_hebrew_refs": 0,
+   "dangling_kjv_refs": 0,
+   "dangling_ylt_refs": 0,
+   "null_hebrew": 11,
+   "null_kjv": 5,
+   "null_ylt": 9,
+   "hebrew_words_unaligned": [],
+   "kjv_words_unaligned": [
+    414124
+   ],
+   "duplicate_hebrew_alignments": 0,
+   "duplicate_kjv_alignments": 0,
+   "ylt_renderings_in_verse": 8,
+   "ylt_renderings_unreferenced_by_alignment": [
+    234099,
+    234100,
+    234101,
+    234102,
+    234103,
+    234104,
+    234105,
+    234106
+   ]
+  },
+  {
+   "verse_key": "117:2",
+   "hebrew_word_count": 7,
+   "kjv_word_count": 21,
+   "alignment_rows": 23,
+   "seq_contiguous_1_to_n": true,
+   "dangling_hebrew_refs": 0,
+   "dangling_kjv_refs": 0,
+   "dangling_ylt_refs": 0,
+   "null_hebrew": 16,
+   "null_kjv": 2,
+   "null_ylt": 20,
+   "hebrew_words_unaligned": [],
+   "kjv_words_unaligned": [],
+   "duplicate_hebrew_alignments": 0,
+   "duplicate_kjv_alignments": 0,
+   "ylt_renderings_in_verse": 4,
+   "ylt_renderings_unreferenced_by_alignment": [
+    234107,
+    351415,
+    234108,
+    234109
+   ]
+  }
+ ],
+ "findings": [
+  "117:1: seq values are exactly 1..17, contiguous with no gaps or duplicates.",
+  "117:1: no dangling Hebrew or KJV references.",
+  "117:1: no dangling YLT references; the three non-null ylt_rendering_ids (232968, 232971, 232967) are all present in the verse's ylt_renderings list.",
+  "117:1: 11 rows have null hebrew_word_id, 5 rows have null kjv_word_id, and 9 rows have null ylt_rendering_id.",
+  "117:1: all 5 Hebrew words are aligned; KJV word 414124 ('praise') appears in no alignment row.",
+  "117:1: no duplicate Hebrew or KJV alignments.",
+  "117:1: none of the 8 ylt_renderings (234099-234106) are referenced by any alignment row; all 8 are unreferenced.",
+  "117:2: seq values are exactly 1..23, contiguous with no gaps or duplicates.",
+  "117:2: no dangling Hebrew, KJV, or YLT references.",
+  "117:2: 16 rows have null hebrew_word_id, 2 rows have null kjv_word_id, and 20 rows have null ylt_rendering_id.",
+  "117:2: all 7 Hebrew words and all 21 KJV words are aligned.",
+  "117:2: no duplicate Hebrew or KJV alignments.",
+  "117:2: none of the 4 ylt_renderings (234107, 351415, 234108, 234109) are referenced by any alignment row; all 4 are unreferenced."
+ ]
+}

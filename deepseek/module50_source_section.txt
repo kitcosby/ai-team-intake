@@ -1,0 +1,88 @@
+Book 1, Section 1.VII — Closure ledger
+
+Inherited mathematics used: natural domains of reciprocal trigonometric functions; one-sided limits; continuity and smoothness; dense-set uniqueness of continuous extension; disjoint unions; quotient topology; compactness of closed intervals; and the half-angle boundary ranges proved in 1.VI.
+
+Source provenance: T0.IV supplies the central distinction between seam-safe continuation and seam-unsafe raw data, the warning that extension does not commute with inversion at a zero, the split-boundary construction, and the theorem that gluing and split-boundary separation solve different tasks. Book 1 strips those statements back to pre-operator reciprocal-trigonometric mathematics and re-derives the exact four-factor boundary traces before the later carrier is introduced.
+
+New Book 1 notation: D_s, D_c, b̂_k^−, b̂_k^+, p, ℝ̄_+, and ∼_g.
+
+New R-specific mathematical axioms: 0.
+
+Physics imports: 0.
+
+Projection contracts: 0.
+
+Empirical calibrations: 0.
+
+Physical seam laws: 0.
+
+Canonical R-operator names introduced: 0.
+
+Proved in 1.VII: the channel-natural domains and their intersection D; opposite-seam regular values; exact directional zero–pole traces; removable versus nonremovable seam classification by function; uniqueness grammar for continuous extension; failure of inversion through an extended zero; the structure and noncompactness of the split-boundary domain; exact four-factor split traces; the gluing quotient D̂/∼_g≅ℝ; the channelwise gluing criterion; the distinction between split preservation and smooth gluing; and the absence of any canonical raw seam-crossing map.
+
+Certified handoff: 1.VIII separates display minimality, generator minimality, axiomatic minimality, and interpretive minimality, then proves the representation-invariance rules needed to prevent coordinate changes, redundant displays, or quotient reductions from being mistaken for new mathematical or physical degrees of freedom.
+
+1.VIII — FOUR MINIMALITIES, REPRESENTATION DIMENSION, COORDINATE GAUGE, AND INVARIANT CONTENT
+
+1.VIII.A — Four questions hidden inside the word minimal
+
+The word minimal is dangerous unless the object being minimized is stated. A short formula, a one-parameter state space, a small axiom set, and a theory requiring few external assumptions are different achievements. None implies the others.
+
+Definition 1.VIII.D1 — Display minimality
+
+Display minimality concerns the number of named quantities or coordinate slots shown in a formula, theorem, diagram, table, or representation for a declared task.
+
+A display is minimal only relative to that task. A representation that is minimal for numerical evaluation need not be minimal for exposing symmetry, branch structure, reciprocal pairing, or boundary roles.
+
+Definition 1.VIII.D2 — Generator minimality
+
+Generator minimality concerns the smallest number of nonconstant mathematical quantities from which a declared family can be reconstructed using a declared class of operations on a declared domain.
+
+The generator count therefore depends on at least:
+
+• the domain;
+
+• the allowed operations;
+
+• the coefficient field or constant data;
+
+• whether local inverse functions are admitted;
+
+• and which branch, chart, or lift records are supplied separately.
+
+A generator count stated without these conditions is incomplete.
+
+Definition 1.VIII.D3 — Axiomatic minimality
+
+Axiomatic minimality concerns the number of independent propositions admitted without proof inside the current mathematical layer.
+
+Inherited mathematics, definitions, notation choices, and proved consequences are not new Projection-specific axioms merely because they are used repeatedly.
+
+Definition 1.VIII.D4 — Interpretive minimality
+
+Interpretive minimality concerns the number of independent external meaning assignments, projection contracts, physics imports, dimensional scales, calibrations, or empirical assumptions required for a declared application.
+
+No application has yet been instantiated in Book 1. Therefore Book 1 has zero external interpretive commitments, but it does not yet claim to be an interpretively minimal physical theory. There is no physical theory here to minimize.
+
+Theorem 1.VIII.T1 — Non-equivalence of the four minimalities [D]
+
+Display minimality, generator minimality, axiomatic minimality, and interpretive minimality are logically distinct.
+
+Proof.
+
+The four-factor family of 1.V is displayed by four positive scalar functions. Yet every member is a deterministic function of one phase coordinate x, and on each fixed quadrant every one of the four factors is itself a continuous injective local coordinate by Corollary 1.VI.C6. Thus display count is not intrinsic state dimension and need not equal a coordinate-generator count.
+
+At the same time, the entire Book 1 construction through 1.VII has introduced zero R-specific mathematical axioms. Hence a nonconstant state family may have nonzero generator requirements while adding no new axiom.
+
+Finally, exact internal mathematics through 1.VII has acquired no physical meaning because no projection contract or physics import has been supplied. Therefore axiomatic closure does not imply interpretive closure. ∎
+
+Corollary 1.VIII.C1 — Shortest notation is not a theorem of minimality
+
+A shorter expression does not, by itself, establish fewer intrinsic degrees of freedom, fewer generators, fewer axioms, greater global completeness, or greater physical adequacy.
+
+Corollary 1.VIII.C2 — Redundant display can be mathematically useful
+
+A representation may intentionally display more quantities than are intrinsically independent in order to make symmetry, reciprocal pairing, sign, boundary behavior, or reconstruction rules visible.
+
+Redundancy of display is not automatically redundancy of purpose.
+

@@ -1,0 +1,36 @@
+2.IV — UNA DIFFERENCES AND THE CANONICAL SIGN LOCK
+
+2.IV.A — Derived differences enter only after the primitive layer is frozen
+
+The primitive quartet has now been defined, expressed in half-angle coordinates, and assigned its complete symmetry orbit independently of any derived sign convention. We may therefore form the first named differences without allowing those differences to redefine the primitive structure from which they are built.
+
+The UNA layer contains two differences. Their order matters. In particular, the cosine-primary difference is canonically cxp−sxp, not its negative.
+
+Definition 2.IV.D1 — Unainverex difference [D]
+
+Define
+
+urx(x)=srx(x)−crx(x).
+
+Definition 2.IV.D2 — Unaexpon difference and canonical sign lock [D]
+
+Define
+
+uxp(x)=cxp(x)−sxp(x).
+
+This order is canonical.
+
+The reversed historical transcription
+
+sxp(x)−cxp(x)
+
+is exactly −uxp(x). It is retired and is not an alternate convention.
+
+Constitutional Rule 2.IV.R1 — UNA sign lock
+
+Every later theorem, table, graph, symbolic manipulation, spreadsheet, code expression, and historical reconciliation in the revised theory shall use
+
+uxp=cxp−sxp.
+
+If a source displays sxp−cxp under the label uxp, the source is to be marked as carrying the retired sign error unless its expanded formula independently shows the canonical cxp−sxp order.
+

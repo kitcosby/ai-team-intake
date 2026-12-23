@@ -1,0 +1,116 @@
+You are producing a claim-manifest intake for one section of a mathematics manuscript (R Theory — Volume I, Book 2). Produce ONLY a manifest in JSON Lines format (one JSON object per line), plus a brief tally line after it. Do not claim to have run any verification — you are authoring a manifest only.
+
+IDs: vol1-b2-2IVC-c<N>, sequential starting at c1, in source order.
+
+Keys — exactly these, in this order, for every row: id, claim, source_span, scope, rationale, dependencies, verification_job, label
+
+Rules:
+- claim: verbatim text from the source section below (normalized line-joins only; no paraphrase, no truncation). Reproduce math glyphs codepoint-exactly (this section includes: ε (U+03B5), − (minus sign U+2212 where the source has it), ² (U+00B2), ∈ (U+2208), ∎ (U+220E), and the absolute-value bars |...| exactly as in the source). Preserve the two magnitude forms exactly and distinctly: urx has numerator [ε+|cos x|−|sin x|] and uxp has numerator [ε+|sin x|−|cos x|], both over [|sin x||cos x|]; do not swap them.
+- source_span: the heading text of the subsection the row belongs to only — no line numbers.
+- label: one of PROVED / CHECKED / ASSERTED / INCOMPLETE / STANDARD / DEFINITION / null. IMPORTANT lane rule: wording in the source such as "Theorem", "Proof", or "certified" still gets ASSERTED in this manifest — never PROVED or CHECKED. Structural headings are rows with label null (claim = the heading text). Genuine definitional / notation-introducing statements are DEFINITION.
+- scope: state the exact scope stated in the source; do not widen any claim beyond what the source states. Theorems 2.IV.T2 and 2.IV.T3 are stated "For every x∈D" — keep that exact scope. Corollary 2.IV.C2's cancellation is reserved for the double-angle section — do not present the cancellation itself as established in this section.
+- rationale: short; record any source status wording (e.g. "Theorem" / "Proof" / "[D]" in source) here, without upgrading the label.
+- dependencies: a list of row ids from this manifest only (e.g. ["vol1-b2-2IVC-c1"]) — row ids only, no prose references; empty list if none.
+- verification_job: a short proposed check for that row (proposed only; do not claim it ran).
+- Cover the section completely to its boundary: the §2.IV.C opening prose sentence, Theorem 2.IV.T2 with its full proof (Book 1 magnitude forms for srx/crx, the combination over the positive denominator, and the numerator reduction using |sin x|²+|cos x|²=1), Theorem 2.IV.T3 with its full proof (cxp/sxp forms, combining terms, same identity), and Corollary 2.IV.C2 with all of its sentences (both numerators, the opposite-sign / same-sign statement, the future-cancellation statement, and the reservation of the cancellation itself for the double-angle section).
+- Output the JSONL as a downloadable / code block so it can be saved as a file, then one tally line counting rows by label.
+
+SOURCE SECTION (verbatim, Book 2 §2.IV.C, incl. Theorems 2.IV.T2 and 2.IV.T3):
+
+2.IV.C — Exact absolute-magnitude branch forms
+
+The primitive signed-rational formulas can be combined into branch-explicit UNA forms without introducing an auxiliary coordinate.
+
+Theorem 2.IV.T2 — Exact magnitude form of urx [D]
+
+For every x∈D,
+
+urx
+
+=
+
+[ε+|cos x|−|sin x|]
+
+/
+
+[|sin x||cos x|].
+
+Proof.
+
+Book 1 gives the magnitude forms
+
+srx=(1+ε|cos x|)/|sin x|,
+
+crx=(1−ε|sin x|)/|cos x|.
+
+Therefore
+
+urx
+
+=(1+ε|cos x|)/|sin x|
+
+−(1−ε|sin x|)/|cos x|.
+
+Combining over the positive denominator |sin x||cos x| gives numerator
+
+|cos x|+ε|cos x|²−|sin x|+ε|sin x|².
+
+Since
+
+|sin x|²+|cos x|²=1,
+
+the numerator reduces to
+
+ε+|cos x|−|sin x|. ∎
+
+Theorem 2.IV.T3 — Exact magnitude form of uxp [D]
+
+For every x∈D,
+
+uxp
+
+=
+
+[ε+|sin x|−|cos x|]
+
+/
+
+[|sin x||cos x|].
+
+Proof.
+
+Use
+
+cxp=(1+ε|sin x|)/|cos x|,
+
+sxp=(1−ε|cos x|)/|sin x|.
+
+Then
+
+uxp
+
+=(1+ε|sin x|)/|cos x|
+
+−(1−ε|cos x|)/|sin x|.
+
+Combining terms and using
+
+|sin x|²+|cos x|²=1
+
+gives the displayed numerator. ∎
+
+Corollary 2.IV.C2 — UNA numerators are complementary deviations around ε
+
+The two numerators are
+
+ε+(|cos x|−|sin x|)
+
+and
+
+ε−(|cos x|−|sin x|).
+
+Thus the same internal magnitude imbalance enters the two UNA functions with opposite sign, while the common branch sign ε enters both with the same sign.
+
+This complementary structure is exactly what will allow the imbalance to cancel when the two functions are later combined.
+
+The cancellation itself is reserved for the double-angle section.

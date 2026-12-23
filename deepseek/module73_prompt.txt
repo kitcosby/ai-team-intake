@@ -1,0 +1,50 @@
+You are producing a claim-manifest intake for one section of a mathematics manuscript (R Theory — Volume I, Book 2). Produce ONLY a manifest in JSON Lines format (one JSON object per line), plus a brief tally line after it. Do not claim to have run any verification — you are authoring a manifest only.
+
+IDs: vol1-b2-2IIIKled-c<N>, sequential starting at c1, in source order.
+
+Keys — exactly these, in this order, for every row: id, claim, source_span, scope, rationale, dependencies, verification_job, label
+
+Rules:
+- claim: verbatim text from the source section below (normalized line-joins only; no paraphrase, no truncation). Reproduce math glyphs codepoint-exactly (this section includes: V₄, ε, ι, τ_{π/2}, τ_π, ι_d, π, {z,1/z,w,1/w}).
+- source_span: the heading text of the subsection the row belongs to only — no line numbers.
+- label: one of PROVED / CHECKED / ASSERTED / INCOMPLETE / STANDARD / DEFINITION / null. IMPORTANT lane rule: wording in the source such as "proved", "Proved in 2.III:", theorems, or "certified" still gets ASSERTED in this manifest — never PROVED or CHECKED. Structural headings are rows with label null (claim = the heading text). Genuine definitional / notation-introducing statements are DEFINITION. Ledger zero-count lines (e.g. "Physics imports: 0.") and other ledger statements: use ASSERTED unless they are purely a structural heading (null) or a definition (DEFINITION).
+- scope: state the exact scope stated in the source; for non-scope rows, do not widen any claim beyond what the source states. The §2.III.K non-scope limitations must be kept at their exact stated scope.
+- rationale: short; record any source status wording (e.g. "proved" in source) here, without upgrading the label.
+- dependencies: a list of row ids from this manifest only (e.g. ["vol1-b2-2IIIKled-c1"]) — row ids only, no prose references; empty list if none.
+- verification_job: a short proposed check for that row (proposed only; do not claim it ran).
+- Cover the section completely to its boundary: §2.III.K (all four paragraphs) and the full §2.III Closure ledger (inherited mathematics, source provenance, new notation, all zero counts, FlatWave line, and the "Proved in 2.III:" list).
+- Output the JSONL as a downloadable / code block so it can be saved as a file, then one tally line counting rows by label.
+
+SOURCE SECTION (verbatim, Book 2 §2.III.K + §2.III closure ledger):
+
+2.III.K — Non-scope
+
+The primitive V₄ symmetry is a mathematical symmetry of named trigonometric functions. It is not yet a gauge group, internal particle symmetry, parity-violation law, charge-conjugation law, spacetime isometry group, or physical four-state system.
+
+The fact that reflection acts as reciprocal inversion does not by itself identify the reciprocal partner with a physical antiparticle, reverse-time state, decay mode, or mirror universe.
+
+The fact that ε reverses under reflection does not establish a preferred physical chirality. Book 0 already proved that a preferred orientation cannot be extracted canonically from orientation-symmetric data alone.
+
+The fact that the quartet is one symmetry orbit does not prove the one-generator theorem. The latter is a same-phase algebraic statement and remains downstream.
+
+Book 2, Section 2.III — Closure ledger
+
+Inherited mathematics used: canonical primitive definitions from 2.I; half-angle and quotient structure from 2.II; Book 1 phase transformations, π-periodicity, and branch-sign definitions; and standard trigonometric parity and quarter-turn identities.
+
+Source provenance: historical T0.II proved the reflection, quarter-turn, half-turn, and diagonal-reflection primitive actions and observed that the quartet is one symmetry orbit. The revised section replaces historical scalar symbols J_x, R, H, and K with the collision-safe Book 1 notation ι, τ_{π/2}, τ_π, and ι_d; separates transformed-argument orbit equivalence from later same-phase Möbius reduction; and identifies the induced primitive permutation group explicitly as V₄.
+
+New Book 2 group notation: V₄ for the Klein four group describing the induced primitive-label symmetry.
+
+New Projection-specific mathematical axioms: 0.
+
+Physics imports: 0.
+
+Projection contracts: 0.
+
+Empirical calibrations: 0.
+
+Derived UNA operators introduced: 0.
+
+FlatWave introduced: no.
+
+Proved in 2.III: reflection exchange and reciprocal inversion; complete quarter-turn exchange; half-turn invariance; complementary-reflection exchange; the single-function orbit representation of the primitive quartet; the induced V₄ permutation group; branch-sign transport; and the reciprocal rectangle {z,1/z,w,1/w} of symmetry-related srx values.

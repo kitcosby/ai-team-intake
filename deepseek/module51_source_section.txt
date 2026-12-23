@@ -1,0 +1,68 @@
+1.VIII.B — Abstract state and representation language
+
+Definition 1.VIII.D5 — Abstract state set
+
+Let 𝒮 denote a declared mathematical state set for a particular internal task.
+
+The word state is used here in the mathematical sense of an element of the set being represented. It carries no quantum, dynamical, statistical, or physical meaning by itself.
+
+Definition 1.VIII.D6 — Representation map
+
+A representation of 𝒮 is a map
+
+E:𝒮→Z,
+
+where Z is a declared representation space or codomain.
+
+The actual represented image is E(𝒮)⊆Z.
+
+Definition 1.VIII.D7 — Complete representation for static reconstruction
+
+A representation E is statically complete for 𝒮 when E is injective.
+
+Then every represented value in E(𝒮) corresponds to exactly one state in 𝒮, and the inverse
+
+E^{-1}:E(𝒮)→𝒮
+
+is well defined as a set map.
+
+Definition 1.VIII.D8 — Information-equivalent representations
+
+Two representations
+
+E:𝒮→Z,
+
+E':𝒮→Z'
+
+are information-equivalent when there exists a bijection
+
+T:E(𝒮)→E'(𝒮)
+
+such that
+
+E'=T∘E.
+
+The map T is then an invertible change of representation on the realized images.
+
+Theorem 1.VIII.T2 — Reconstruction invariance under bijective reparameterization [D]
+
+If E and E' are information-equivalent, then they retain exactly the same static reconstruction information about 𝒮.
+
+Proof.
+
+Because T is bijective,
+
+E=T^{-1}∘E'.
+
+Therefore E determines E' and E' determines E. Any distinction between two states that is visible in one representation is visible in the other, because equality of one represented value is equivalent to equality of the other. ∎
+
+Corollary 1.VIII.C3 — Invertible relabeling creates no new mathematical distinction
+
+An invertible coordinate change may alter numerical values, formula shape, apparent linearity, coefficient values, sparsity, or the number of ambient coordinate slots used by a chosen embedding. It does not create a state distinction absent from the original representation, nor erase one that was present.
+
+Clarification 1.VIII.CL1 — Information equivalence is weaker than geometric equivalence
+
+A set-theoretic bijection is sufficient for exact reconstruction equivalence. Preservation of continuity, smoothness, metric structure, orientation, symplectic structure, or another geometric invariant requires T and T^{-1} to preserve the corresponding structure.
+
+Therefore “invertible” must not be used as a synonym for “isometric,” “smooth,” “canonical,” or “physically equivalent” without additional hypotheses.
+

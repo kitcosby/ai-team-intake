@@ -1,0 +1,110 @@
+Audit Pass D — Book T3
+
+Purpose of the T3 audit
+
+Book T3 tests whether the rank and orientation questions can be carried from the two-channel algebra into a genuine geometric carrier. Its historical essays mix pure geometry, declared mathematical extensions, and explicit Newtonian, electromagnetic, and gravitational imports. The revised audit keeps only the mathematical carrier and obstruction results in M4. Familiar physical equations remain outside the inherited core unless they are reintroduced later through the P0–P4 interface.
+
+T3 dependency spine — certified form
+
+M3 algebraic/orientation representation
+
+→ inherited three-dimensional Euclidean affine geometry
+
+→ declared regular tetrahedral center basis
+
+→ positive Gram determinant and rank-three spatial carrier
+
+→ continuous oblique coordinate equivalence
+
+→ oriented volume and cross-product structures
+
+→ declared oriented primal/dual complexes and incidence operators
+
+→ boundary-of-boundary closure and discrete-form architecture
+
+→ variable triad and rank-four coframe as mathematical geometric constructions once an independent temporal covector is supplied
+
+→ connection, torsion, curvature, and Hodge structures as standard differential-geometric machinery
+
+→ obstruction ledger separating coordinate equivalence, orientation choice, refinement, finite-lattice structure, and missing dynamics
+
+→ historical physical laws stripped from M4 and deferred to the physics interface.
+
+A. Tetrahedral carrier and spatial rank — certified with a declared geometric extension
+
+T3.I begins from ordinary Euclidean affine three-space. The sphere construction does not prove that metric; it supplies a symmetric equal-distance construction inside it. Choosing three mutually adjacent tetrahedral edge directions gives the Gram matrix
+
+G = ℓ² [[1,1/2,1/2],[1/2,1,1/2],[1/2,1/2,1]],
+
+with
+
+det G = ℓ⁶/2 > 0.
+
+Therefore the three basis vectors are linearly independent and supply rank three. This lawfully resolves the T1 spatial-rank obstruction by adding independent geometric data. It does not extract three dimensions from the scalar phase and does not make the tetrahedral carrier physically fundamental.
+
+The continuous tetrahedral coordinates are related to Cartesian Euclidean coordinates by an invertible linear change of basis. Their continuous predictions are therefore coordinate-equivalent whenever the metric and all fields are transformed consistently. Coordinate choice alone cannot generate empirical novelty.
+
+B. Geometric orientation is representable but not preferred — certified
+
+The continuous carrier possesses the full metric-preserving group O(G), including both orientation-preserving and orientation-reversing transformations. Oriented constructions such as the cross product use a choice of volume form, equivalently the sign of the Levi-Civita symbol relative to an ordered basis. Reversing that orientation reverses the corresponding pseudovector signs while preserving the underlying metric relations.
+
+Thus T3 supplies a higher-rank version of the T2 result. Handed frames exist and can be distinguished once an orientation is declared, but the Euclidean metric and tetrahedral incidence geometry do not privilege one handed frame over its mirror.
+
+C. Oriented complexes and incidence closure — certified
+
+T3.IV declares an oriented simplicial refinement with oriented vertices, edges, triangular faces, and tetrahedral cells, together with a dual complex. A discrete k-form changes sign when the orientation of its supporting k-cell is reversed. The signed incidence maps satisfy
+
+D₁D₀ = 0,
+
+D₂D₁ = 0.
+
+These are orientation-consistent combinatorial theorems. A global or local reorientation changes the affected sign conventions coherently; it does not select one orientation as physically true.
+
+The sphere-center packing also fails to choose a unique tetrahedralization of every octahedral cell. Refinement is declared mathematical data. This nonuniqueness is relevant to any later discrete physical model but is not a defect in the continuous carrier.
+
+D. Coframe, determinant, and Hodge orientation — certified mathematics with physical portions stripped
+
+A variable spatial triad E is nondegenerate exactly when det E ≠ 0. Purely algebraically, once a fourth independent covector is declared, a four-coframe is nondegenerate exactly when its fourfold wedge is nonzero. In the specific T3.V parameterization the displayed criterion is N det E ≠ 0, but physical time, the dimensional factor c, and Lorentzian signature remain imported and are not inherited into M4. The sign of det E distinguishes spatial frame orientation; nondegeneracy itself depends only on its being nonzero.
+
+Connection, torsion, curvature, exterior forms, and the Hodge star are standard mathematical structures once the required manifold, metric, orientation, and bundle data are declared. The Hodge star in particular requires an orientation convention as well as a metric. Changing orientation changes the relevant dualization signs; it does not cause the metric to choose an orientation.
+
+Historical T3 then imports physical time, Lorentzian signature, Maxwell field assignments, constitutive constants, Newtonian dynamics, and the Einstein–Maxwell action. None of those imports is inherited into M4 as an R-Theory theorem. The mathematical coframe and differential-form architecture survives; its physical instantiation is deferred.
+
+E. T3 obstruction ledger retained in M4
+
+The following negative results remain formally important:
+
+one scalar cannot generate a rank-four coframe by multiplying dα by four scalar functions;
+
+continuous tetrahedral coordinates cannot generate new continuous physics merely by a change of basis;
+
+the discrete center lattice has less rotational symmetry than the continuous Euclidean carrier;
+
+no tetrahedral, octahedral, FCC, Voronoi, or simplicial refinement is retained as a preferred physical substrate once the Euclidean completion has been established; any such finite lattice would require a separate explicit extension;
+
+incidence closure alone does not determine a Hodge map; after the Euclidean metric and an orientation are declared, the ordinary continuum spatial Hodge star is fixed, while no finite discrete Hodge is part of the canonical theory unless a separate lattice extension is declared;
+
+a lattice does not determine its own update law, time evolution, boundary conditions, or source transport;
+
+and physical time is not supplied by the spatial carrier.
+
+These are exact boundaries on what can be claimed before a later physical law is added.
+
+F. T3 inheritance disposition
+
+CERTIFIED AS REVISED M4 MATHEMATICS: tetrahedral basis and Gram geometry; rank-three carrier theorem; continuous coordinate equivalence; reciprocal-basis and metric machinery; oriented volume and cross-product representation; primal/dual incidence architecture; D₁D₀ = 0 and D₂D₁ = 0; discrete-form sign discipline; rank and nondegeneracy criteria for triads and coframes; mathematical connection, torsion, curvature, holonomy, and Hodge constructions when their geometric data are declared; and the T3 obstruction/continuum ledgers.
+
+RETAINED AS DECLARED MATHEMATICAL EXTENSIONS OR GEOMETRIC DATA: the tetrahedral center carrier itself; discrete center lattice; chosen simplicial refinement; dual complex; finite Hodge or mass matrices; variable triad; temporal covector when used purely to construct a four-dimensional coframe; edge coframes; and face holonomies.
+
+NOT INHERITED AS R-THEORY PHYSICAL CONTENT: Newtonian time as a physical clock; inertial or gravitational mass laws; Newtonian force or Poisson law; electric charge and current; ε₀, μ₀, c, or G; Maxwell dynamics; Lorentzian signature as a fact about nature; Einstein–Hilbert or Einstein–Maxwell dynamics; electromagnetic stress-energy as an R-derived source law; any claim that the lattice is physical vacuum microstructure; or any empirical deviation.
+
+PHYSICS IMPORT COUNT INTO REVISED M4: 0.
+
+R-SPECIFIC MATHEMATICAL AXIOM COUNT ADDED BY THE T3 AUDIT: 0.
+
+PREFERRED PHYSICAL HANDEDNESS SELECTION: absent.
+
+Fourth audit conclusion
+
+M4 is now frozen as the geometric carrier layer. T3 resolves the representational rank obstruction at the carrier level by explicitly adding independent geometric structure and supplies oriented frame, cell, volume, differential-form, and coframe machinery. It does not select one global orientation as physically preferred. The orientation question therefore survives the complete T0–T3 audit only in the sharply narrowed form of preference rather than representation.
+

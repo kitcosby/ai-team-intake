@@ -1,0 +1,114 @@
+1.VI.B — Principal ranges and monotonicity
+
+Theorem 1.VI.T3 — Principal-chart ranges [Q]
+
+As x increases through Q_0=(0,π/2),
+
+F_s^+ decreases strictly from +∞ toward 1,
+
+F_s^− increases strictly from 0 toward 1,
+
+F_c^+ increases strictly from 1 toward +∞,
+
+F_c^− decreases strictly from 1 toward 0.
+
+The endpoint values are one-sided limits and are not attained inside D.
+
+Proof.
+
+On Q_0, x/2 ranges through (0,π/4). Hence cot(x/2) decreases strictly from +∞ to 1, while tan(x/2) increases strictly from 0 to 1.
+
+Also,
+
+π/4+x/2∈(π/4,π/2),
+
+so its tangent increases strictly from 1 to +∞, while
+
+π/4−x/2∈(0,π/4),
+
+and its tangent decreases strictly from 1 to 0. ∎
+
+Corollary 1.VI.C2 — Principal open ranges [Q]
+
+On Q_0,
+
+F_s^+(Q_0)=F_c^+(Q_0)=(1,+∞),
+
+F_s^−(Q_0)=F_c^−(Q_0)=(0,1).
+
+Clarification 1.VI.CL1 — Monotonicity is coordinate variation, not dynamics
+
+The words increases and decreases in this section refer only to the ordering of function values as the coordinate x varies across a declared chart. They do not imply temporal evolution, growth, decay, energy transfer, causation, or an arrow of time.
+
+1.VI.C — Local quadrant coordinate and transported half-angle charts
+
+A principal-chart identity can be moved to every other quadrant only after the chart transformation is stated explicitly.
+
+Definition 1.VI.D1 — Reduced quadrant coordinate [Q]
+
+For x∈Q_k, define
+
+ξ_k(x)=x−kπ/2.
+
+Then
+
+0<ξ_k<π/2.
+
+The quantity ξ_k is a local coordinate on Q_k. It is determined by x and the quadrant index k and is not an additional degree of freedom.
+
+Theorem 1.VI.T4 — Even-quadrant transport [Q]
+
+If k is even and x∈Q_k, then
+
+F_s^+(x)=cot(ξ_k/2),
+
+F_s^−(x)=tan(ξ_k/2),
+
+F_c^+(x)=tan(π/4+ξ_k/2),
+
+F_c^−(x)=tan(π/4−ξ_k/2).
+
+Proof.
+
+Write k=2m. Then
+
+x=ξ_k+mπ.
+
+All four factors are π-periodic by Theorem 1.V.T8. Hence their values at x equal their values at ξ_k∈Q_0, where Theorems 1.VI.T1–T2 apply. ∎
+
+Theorem 1.VI.T5 — Odd-quadrant transport [Q]
+
+If k is odd and x∈Q_k, then
+
+F_s^+(x)=tan(π/4−ξ_k/2),
+
+F_s^−(x)=tan(π/4+ξ_k/2),
+
+F_c^+(x)=tan(ξ_k/2),
+
+F_c^−(x)=cot(ξ_k/2).
+
+Proof.
+
+Write k=2m+1. Then
+
+x=ξ_k+π/2+mπ.
+
+By π-periodicity, it is enough to transport the principal chart through one quarter-turn. Theorem 1.V.T7 gives
+
+F_s^+(ξ_k+π/2)=F_c^−(ξ_k),
+
+F_s^−(ξ_k+π/2)=F_c^+(ξ_k),
+
+F_c^+(ξ_k+π/2)=F_s^−(ξ_k),
+
+F_c^−(ξ_k+π/2)=F_s^+(ξ_k).
+
+Substituting the principal half-angle forms gives the stated formulas. ∎
+
+Corollary 1.VI.C3 — Only two half-angle chart types occur [Q]
+
+Because the family is π-periodic, the transported half-angle form depends only on the parity of k. Even quadrants share one chart type; odd quadrants share the quarter-turn-exchanged chart type.
+
+Since ε=+1 on even quadrants and ε=−1 on odd quadrants, the two chart types may equivalently be indexed by ε.
+

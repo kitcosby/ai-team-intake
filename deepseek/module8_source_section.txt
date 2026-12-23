@@ -1,0 +1,178 @@
+Audit Pass B — Book T1
+
+Purpose of the T1 audit
+
+Book T1 does not add a second physical layer to T0. Its principal achievement is to formalize the boundary between the inherited structural calculus and any later external interpretation. It specifies how a Projection claim must be factorized, how candidate families must be declared, how observations and dimensional readouts must be recorded, and where rank or information loss forces an explicit extension. Under the revised reconstruction, these are inherited as mathematical and methodological results only. No particular external system, observable, unit, calibration, probability law, dynamics, or physical orientation is inherited.
+
+T1 dependency spine — certified form
+
+M1 / Book T0 structural calculus
+
+→ abstract Projection contract and inference–evaluation–readout factorization
+
+→ candidate-family, admissibility, equivalence, and necessity discipline
+
+→ observation-contract and prediction–observation joining discipline
+
+→ dimensional readout, anchoring, identifiability, gauge, validation, and falsifiability grammar
+
+→ differential rank factorization
+
+→ scalar rank, coframe, metric, curvature, and complex-state obstruction certificates
+
+→ explicit extension boundary: missing intrinsic structure must be added, imported, or left unresolved rather than manufactured by readout complexity.
+
+A. Projection architecture — certified formal methodology
+
+A Projection contract is a typed composite in which the external instance is first mapped into an internal structural state, that state is evaluated by the inherited T0 calculus, and the resulting structural record is then mapped to an external readout. In schematic form,
+
+ŷ = Γ ∘ E ∘ Φ.
+
+Here Φ is the inference or state-assignment map, E is the internal structural evaluation, and Γ is the readout. T0 determines neither Φ nor Γ merely by supplying the structural calculus.
+
+This factorization is inherited because it is a mathematical organization of maps and records. It carries an important negative theorem with it: external declarations do not retroactively become T0 theorems. A fitted or familiar numeral is not thereby derived; a complete formal contract is not thereby empirically adequate; and an internal change of coordinate that is exactly compensated by the readout adds no empirical content.
+
+B. Candidate universes and obstruction discipline — certified
+
+T1 distinguishes a proposed ansatz from an admissible candidate, uniqueness within a declared class from necessity among all admissible classes, and obstruction of a candidate family from impossibility in the unrestricted universe.
+
+Accordingly, every later no-go theorem must declare:
+
+the candidate universe;
+
+the admissibility constraints;
+
+the provenance of each constraint;
+
+the operational-equivalence relation;
+
+the existence question;
+
+the uniqueness question;
+
+and, if global necessity or impossibility is claimed, an exhaustiveness argument for the candidate universe.
+
+This is especially important for the orientation problem. Failure to obtain a preferred sign or handedness from one symmetric family is not a theorem that no orientation-selecting construction exists. Likewise, finding one representative by a coordinate convention, regularizer, canonical form, or aesthetic preference does not make that representative physically necessary. A single lawful counterexample is sufficient to defeat a uniqueness claim, whereas failure to find a counterexample is not itself a proof of uniqueness.
+
+T1 also proves an information-loss principle at the level of the factorized pipeline: information discarded by an upstream map cannot be recreated downstream by a deterministic readout. If branch, orientation, seam side, winding, or history is erased before the final readout and no independent record retains it, increasing output complexity cannot reconstruct that lost distinction.
+
+C. Observation and dimensional interface — certified as grammar, not instantiated physics
+
+T1 formalizes complete observation records, operational measurands, acquisition and reduction pipelines, instrument calibration, uncertainty and failure records, frozen dataset and protocol versions, dimensional readouts, bridge calibration, comparison maps, validation roles, and falsifiability domains.
+
+The central inherited distinction is structural–dimensional nonidentity. A dimensionless T0 output does not become time, distance, energy, entropy, mass, curvature, field strength, probability, or any other physical quantity because it is renamed. Units, scale, origin, orientation, measurand, uncertainty, applicable domain, and failure semantics enter only through an explicitly declared readout contract.
+
+Likewise, instrument calibration and Projection-bridge calibration are different maps. Numerical proximity is not empirical agreement until prediction and observation have been placed into a common commensurable representation. Calibration and validation have different evidential roles, and validation information used to revise a candidate becomes selection information for the revised version. Empirical status therefore attaches to a frozen candidate version, task, dataset role, criterion, and domain rather than permanently to a theory name.
+
+T1 supplies these slots but does not fill them. Under the present source boundary, all concrete measurands, units, anchors, datasets, physical systems, probability models, empirical fits, and external interpretations remain outside M2.
+
+D. Orientation at the readout boundary — certified but limited
+
+T1.IV gives a precise mathematical place where orientation can enter a scalar readout. In the affine candidate family
+
+y = αz + β,
+
+write α = σκ with κ = |α| > 0 and σ = sgn(α) ∈ {−1,+1}. The sign σ records whether increasing internal structural coordinate corresponds to increasing or decreasing external coordinate within that declared readout class.
+
+Magnitude-only anchor information does not determine this orientation in general, because α and −α produce the same absolute differences. An orientation-sensitive constraint can break that degeneracy, and two structurally distinct exact anchors determine the sign of α within the nondegenerate affine class when their ordered external difference is known.
+
+This is not yet a physical chirality theorem. It proves only that orientation is mathematically representable at the interface and that its identifiability depends on what information the external contract preserves. Therefore T1 already rules out one overly strong obstruction claim: the framework cannot be said to be mathematically incapable of carrying an orientation sign. The remaining question is whether the inherited internal structure itself supplies the relevant orientation data, or whether a physically orientation-sensitive observable, source, boundary condition, or law is required. That question passes forward to T2 and the later physics interface.
+
+E. Differential rank firewall — certified
+
+For a differentiable deterministic Projection
+
+ŷ = Γ ∘ E ∘ Φ,
+
+the differential satisfies
+
+dŷ = dΓ ∘ dE ∘ dΦ,
+
+and therefore
+
+rank(dŷ) ≤ min(rank dΦ, rank dE, rank dΓ).
+
+This gives the active-prediction rank bound: the downstream readout cannot manufacture intrinsic differential rank that is absent from the state delivered to it. Displaying many output components does not prove the existence of equally many independent structural degrees of freedom.
+
+A one-parameter structural state mapped into R^n traces, at ordinary regular points, at most a one-dimensional image. The ambient dimension of the display space is not derived by the curve that occupies it. This distinction will govern every later attempt to infer spacetime dimension, field multiplicity, state-space dimension, or particle bookkeeping from a scalar phase coordinate.
+
+F. Coframe and metric obstruction — certified
+
+If all proposed one-forms are generated from one scalar coordinate,
+
+e^a = f^a(x) dx,
+
+then their span has rank at most one. Any wedge of two or more such one-forms vanishes, so in particular a nondegenerate four-coframe cannot be produced from this scalar family alone. A metric assembled solely from these collinear one-forms likewise has rank at most one.
+
+This is a genuine mathematical obstruction, but its conclusion is exact and limited: one scalar differential generator cannot by readout or relabeling manufacture a higher-rank coframe. It does not prove that higher-rank geometry is impossible. It proves that additional independent structure must be supplied if a higher-rank target is actually required.
+
+G. Fixed-generator curvature obstruction — certified
+
+For a connection ansatz of the form
+
+ω = K dη
+
+with one fixed generator K on an ordinary smooth region,
+
+dω + ω∧ω = 0.
+
+The first term vanishes because d²η = 0, while the second vanishes because dη∧dη = 0. Thus scalar variation along a single fixed generator does not by itself create local curvature.
+
+This result is local and candidate-relative. It does not erase possible global holonomy, seam singularities, distributional structure, noncommuting multi-generator connections, or other enlarged constructions. It only prevents us from mistaking variation of a scalar coefficient for curvature without the algebraic and differential structure required to produce it.
+
+H. Complex-state rank obstruction — certified
+
+T1 also separates algebraic complex structure from an independent complex-state coordinate. A real linear operator J satisfying
+
+J² = −I
+
+can define a complex structure on a real vector space, but introducing J does not by itself add a new independent phase variable.
+
+The real transfer-amplitude family
+
+u(λ) = (√λ, √(1−λ))
+
+occupies a one-real-dimensional subset equivalent to RP¹ inside the larger projective complex state space. A one-real-parameter regular state cannot cover CP¹, which is two-real-dimensional. If CP¹ is explicitly selected as the target state space, an additional independent real coordinate is required. The extension
+
+ψ(λ,φ) = (√λ, e^{iφ}√(1−λ))
+
+supplies such a two-parameter mathematical state on the ordinary interior.
+
+This is a rank-completion example, not quantum mechanics. It introduces no Born rule, Hilbert-space physics, measurement postulate, Hamiltonian, gauge field, or empirical quantum interpretation. Those would require separate later imports or derivations.
+
+I. Extension certificates — certified
+
+T1 converts vague statements that “more structure is needed” into auditable extension problems. When a declared target requires greater intrinsic rank than the inherited source supplies, the lawful options are:
+
+restrict the target to what the source can represent;
+
+extend the source by explicitly adding independent structure;
+
+import an ambient structure whose status is recorded;
+
+or move outside the regular differentiable/local framework and audit that alternative separately.
+
+Readout complexity, output multiplicity, normalization, regularization, or nomenclature is not a fifth route. Projection does not manufacture missing intrinsic rank.
+
+J. T1 inheritance ledger
+
+CERTIFIED AS M2 FORMAL FRAMEWORK: Projection factorization; complete contract and provenance grammar; prediction and operational equivalence; candidate-class and necessity discipline; information-loss rules; observation and joining grammar; structural–dimensional nonidentity; units/origin/orientation as readout fields; calibration-versus-validation separation; identifiability and gauge compensation; detectability and falsifiability definitions; differential rank factorization; scalar image-rank bound; coframe and metric rank obstruction; fixed-generator local-flatness result; algebraic-complex-structure versus independent-phase distinction; and extension-certificate logic.
+
+CANDIDATE-CLASS RESULTS, NOT UNIVERSAL LAWS: scalar and vector affine readouts; particular anchor designs; Euclidean conditioning measures; regularization rules; score functions; penalties; adequacy predicates; and any other task-relative candidate family. Their internal theorems are retained conditionally on the stated ansatz, but the ansatz itself is not promoted to necessity.
+
+NOT INHERITED AS PHYSICAL CONTENT: any concrete inference map Φ; any concrete readout Γ; any external system or measurand; any unit or dimensional scale; any numerical anchor; any dataset; any probability law; any physical clock; any spacetime dimension; any physical coframe; any gauge or gravitational field; any quantum state interpretation; any physical handedness; any empirical validation result; and any claim that a structural coordinate is an observable.
+
+PHYSICS IMPORT COUNT FOR T1: 0.
+
+R-SPECIFIC MATHEMATICAL AXIOM COUNT FOR T1: 0.
+
+EXTERNAL DATA COUNT FOR T1: 0.
+
+NUMERICAL BRIDGE CALIBRATION COUNT FOR T1: 0.
+
+Second audit conclusion
+
+M2 should be understood as the Projection, observation, readout, and rank firewall—not as the place where physical orientation or a full internal orientation algebra is already obtained. T1 proves that orientation signs can be represented and, under orientation-sensitive information, identified at a declared readout boundary. It simultaneously proves that scalar rank, readout multiplicity, and algebraic relabeling cannot manufacture missing independent structure.
+
+Accordingly, no Orientation Axiom is warranted at the T1 stage. T1 alone does not prove a global no-preference theorem for physical chirality. Audit Pass C below therefore tests what T2 adds internally: whether its real-linear, complex, Clifford, reflection, tensor, and bilinear constructions provide mathematical orientation structure before any physical handedness is imported.
+

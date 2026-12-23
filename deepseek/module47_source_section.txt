@@ -1,0 +1,82 @@
+1.VII.C — Removable omission versus nonremovable singular behavior
+
+Definition 1.VII.D4 — Removable omission relative to a restricted domain
+
+Let A⊂X and let f:A→ℝ. A point b∈X\A is a removable omission for f relative to A if there exists a finite L such that every approach to b through A has limit L. Defining f(b)=L then gives the unique continuous one-point extension at b.
+
+The word omission is used here because the point may have been excluded only by a common-domain convention rather than by a singularity of the formula itself.
+
+Definition 1.VII.D5 — Nonremovable real singularity relative to a domain
+
+A missing point b is nonremovable as a real-valued point when no finite common limit exists through the declared domain.
+
+Theorem 1.VII.T5 — Channelwise classification of the seams [B]
+
+Relative to the four-factor common domain D:
+
+• every cosine-zero seam is a removable omission for each sine-channel factor, with unique extension value 1;
+
+• every sine-zero seam is a removable omission for each cosine-channel factor, with unique extension value 1;
+
+• every sine-zero seam is nonremovable as a finite real point for each sine-channel factor;
+
+• every cosine-zero seam is nonremovable as a finite real point for each cosine-channel factor.
+
+Proof.
+
+The removable cases follow from the equal finite two-sided limits in Theorems 1.VII.T3–T4 and agree with the direct values of Theorem 1.VII.T2. The nonremovable cases follow from the directional zero–pole exchange. ∎
+
+Corollary 1.VII.C5 — Seam type is function-relative
+
+A point can be a seam of the common four-factor atlas while simultaneously being an ordinary smooth point of one channel and a nonremovable boundary of the other.
+
+Therefore the phrase “the function is singular at the seam” is incomplete unless the function and domain are named.
+
+1.VII.D — Continuous and smooth extension are separate theorems
+
+Definition 1.VII.D6 — Continuous extension
+
+Let A⊂X and f:A→Y. A continuous extension of f to X is a continuous map F:X→Y satisfying F|_A=f.
+
+Definition 1.VII.D7 — Smooth extension
+
+When A lies in a smooth ambient manifold and f is smooth on A, a smooth extension is a smooth map F on the larger declared domain satisfying F|_A=f.
+
+A continuous extension need not automatically be smooth; smoothness requires its own proof or an explicit smooth formula.
+
+Theorem 1.VII.T6 — Uniqueness on a dense source
+
+Let A be dense in X and Y be Hausdorff. If two continuous maps F,G:X→Y agree on A, then F=G on all of X.
+
+Proof.
+
+For any x∈X choose a net or, in the present metric setting, a sequence from A converging to x. Continuity forces both F(x) and G(x) to be the limit of the same values on A. Uniqueness of limits in a Hausdorff space gives F(x)=G(x). ∎
+
+Corollary 1.VII.C6 — Seam values of a genuine continuous extension are not free parameters
+
+If a real-valued function on D has a continuous extension to a larger domain containing a seam, that seam value is fixed uniquely by the common limit. It cannot be chosen independently without destroying continuity.
+
+Example 1.VII.EX1 — Smooth restriction and recovery
+
+The ordinary function
+
+g(x)=sin 2x
+
+is smooth on ℝ. If one temporarily restricts g to D, every seam becomes a removable omission of that restricted presentation, and the unique smooth extension is simply the original function g on ℝ, with g(b_k)=0.
+
+This example illustrates extension grammar only. It does not introduce the later harmonic carrier or assign a physical meaning to sin 2x.
+
+Negative Theorem 1.VII.N1 — Extension does not commute with inversion through a zero
+
+A finite continuous extension of a reciprocal combination does not imply a finite extension of the quantity that was inverted.
+
+Proof.
+
+On ℝ\{0}, let a(x)=1/x. Then 1/a(x)=x extends smoothly through x=0 with value 0, while a itself has no finite extension there. Therefore extending a simplified reciprocal expression and then attempting to invert the seam value is not a valid operation in general. ∎
+
+Corollary 1.VII.C7 — A seam-safe composite does not regularize its singular constituents
+
+If a later composite of reciprocal factors simplifies on D to a function with a smooth extension across Σ, the extended composite value belongs to that composite. It does not assign finite seam values to the raw factors whose formulas remain undefined or divergent there.
+
+This is the exact boundary rule later required by the carrier construction.
+

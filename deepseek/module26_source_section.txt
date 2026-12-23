@@ -1,0 +1,86 @@
+1.III.E — Action of the normalized phase symmetries on the atlas
+
+The normalized transformations introduced in 1.I act exactly on the seam, quadrant, and octant indexing.
+
+Theorem 1.III.T7 — Quarter-turn transport [R]
+
+For every k,j∈ℤ,
+
+τ_{π/2}(b_k)=b_{k+1},
+
+τ_{π/2}(Q_k)=Q_{k+1},
+
+τ_{π/2}(O_j)=O_{j+2}.
+
+Proof.
+
+Add π/2 to each interval endpoint. For example,
+
+τ_{π/2}(Q_k)
+
+=(kπ/2+π/2,(k+1)π/2+π/2)
+
+=((k+1)π/2,(k+2)π/2)
+
+=Q_{k+1}.
+
+The seam and octant formulas are identical index shifts. ∎
+
+Corollary 1.III.C5 — Half-turn transport [R]
+
+τ_π(b_k)=b_{k+2},
+
+τ_π(Q_k)=Q_{k+2},
+
+τ_π(O_j)=O_{j+4}.
+
+Theorem 1.III.T8 — Phase-reflection transport [R]
+
+For ι(x)=−x,
+
+ι(b_k)=b_{−k},
+
+ι(Q_k)=Q_{−k−1},
+
+ι(O_j)=O_{−j−1}.
+
+Proof.
+
+Negation reverses each interval. For example,
+
+ι(Q_k)
+
+=(-(k+1)π/2,−kπ/2)
+
+=Q_{−k−1}.
+
+The seam and octant statements follow similarly. ∎
+
+Theorem 1.III.T9 — Complementary-reflection transport [R]
+
+For ι_d(x)=π/2−x,
+
+ι_d(b_k)=b_{1−k},
+
+ι_d(Q_k)=Q_{−k},
+
+ι_d(O_j)=O_{1−j}.
+
+Proof.
+
+For Q_k,
+
+ι_d(Q_k)
+
+=(π/2−(k+1)π/2, π/2−kπ/2)
+
+=(−kπ/2,(1−k)π/2)
+
+=Q_{−k}.
+
+The other formulas follow by the same endpoint calculation. ∎
+
+Corollary 1.III.C6 — The atlas is symmetry-stable
+
+The maps τ_{π/2}, τ_π, ι, and ι_d preserve D and permute its quadrant and octant charts. Hence these transformations can be analyzed without leaving the common reciprocal-trigonometric domain except at the seam boundaries already removed.
+

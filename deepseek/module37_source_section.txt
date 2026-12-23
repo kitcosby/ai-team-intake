@@ -1,0 +1,72 @@
+1.V.E — Quarter-turn and half-turn transport
+
+Theorem 1.V.T7 — Quarter-turn channel-conjugate exchange [D]
+
+For every x∈D,
+
+F_s^+(x+π/2)=F_c^−(x),
+
+F_s^−(x+π/2)=F_c^+(x),
+
+F_c^+(x+π/2)=F_s^−(x),
+
+F_c^−(x+π/2)=F_s^+(x).
+
+Proof.
+
+Use
+
+sin(x+π/2)=cos x,
+
+cos(x+π/2)=−sin x,
+
+which imply
+
+|csc(x+π/2)|=|sec x|,
+
+cot(x+π/2)=−tan x,
+
+|sec(x+π/2)|=|csc x|,
+
+tan(x+π/2)=−cot x.
+
+Substitution gives all four relations. ∎
+
+Corollary 1.V.C7 — Two quarter-turns return each factor [D]
+
+Applying Theorem 1.V.T7 twice yields
+
+F_s^±(x+π)=F_s^±(x),
+
+F_c^±(x+π)=F_c^±(x).
+
+Thus the four-factor family is π-periodic.
+
+Theorem 1.V.T8 — Direct half-turn periodicity [D]
+
+For every x∈D,
+
+F_s^±(x+π)=F_s^±(x),
+
+F_c^±(x+π)=F_c^±(x).
+
+Proof.
+
+Under x↦x+π, sine and cosine both change sign. Their absolute reciprocals are unchanged, while
+
+tan(x+π)=tan x,
+
+cot(x+π)=cot x.
+
+Therefore each defining expression is unchanged. ∎
+
+Corollary 1.V.C8 — The family cannot distinguish the half-turn branch
+
+The complete ordered quadruple
+
+(F_s^+,F_s^−,F_c^+,F_c^−)
+
+has the same value at x and x+π. Consequently the quadruple, despite containing four displayed components, does not recover phase modulo 2π from static values alone.
+
+This is the first pre-operator instance of the display-dimension firewall: four displayed positive functions can still encode only π-periodic state information.
+

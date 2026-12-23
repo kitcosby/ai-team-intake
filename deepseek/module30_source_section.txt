@@ -1,0 +1,82 @@
+1.IV.C — Exact transport of the branch signs
+
+The normalized phase symmetries of 1.II–1.III transport the sign records by exact algebraic rules.
+
+Theorem 1.IV.T5 — Quarter-turn sign transport [D]
+
+For every x∈D,
+
+α(x+π/2)=β(x),
+
+β(x+π/2)=−α(x),
+
+ε(x+π/2)=−ε(x).
+
+Proof.
+
+Use
+
+sin(x+π/2)=cos x,
+
+cos(x+π/2)=−sin x.
+
+Taking signs gives the first two identities. Their product gives the third. ∎
+
+Corollary 1.IV.C4 — Half-turn sign transport [D]
+
+For every x∈D,
+
+α(x+π)=−α(x),
+
+β(x+π)=−β(x),
+
+ε(x+π)=ε(x).
+
+Thus α and β are half-turn odd, while ε is π-periodic.
+
+Corollary 1.IV.C5 — Full-turn periodicity [D]
+
+α(x+2π)=α(x),
+
+β(x+2π)=β(x),
+
+ε(x+2π)=ε(x).
+
+Theorem 1.IV.T6 — Reflection transport [D]
+
+For ι(x)=−x,
+
+α(−x)=−α(x),
+
+β(−x)=β(x),
+
+ε(−x)=−ε(x).
+
+Proof.
+
+Sine is odd and cosine is even. ∎
+
+Theorem 1.IV.T7 — Complementary-reflection transport [D]
+
+For ι_d(x)=π/2−x,
+
+α(π/2−x)=β(x),
+
+β(π/2−x)=α(x),
+
+ε(π/2−x)=ε(x).
+
+Proof.
+
+Use
+
+sin(π/2−x)=cos x,
+
+cos(π/2−x)=sin x.
+
+Taking signs gives the result. ∎
+
+Corollary 1.IV.C6 — Different symmetries preserve different branch information
+
+The half-turn reverses α and β but preserves ε. The complementary reflection exchanges α and β while preserving ε. Ordinary phase reflection reverses α and ε while preserving β. Thus no one of the three signs should be treated as a universal synonym for “orientation.” Each records a specific algebraic distinction.
+

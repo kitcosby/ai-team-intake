@@ -1,0 +1,102 @@
+srx(−x)
+
+=|csc(−x)|+cot(−x)
+
+=|csc x|−cot x
+
+=sxp(x).
+
+The other three identities follow identically. ∎
+
+Corollary 2.III.C1 — Reflection acts as reciprocal inversion [D]
+
+Because sxp=1/srx and crx=1/cxp,
+
+srx(−x)=1/srx(x),
+
+cxp(−x)=1/cxp(x),
+
+and likewise
+
+sxp(−x)=1/sxp(x),
+
+crx(−x)=1/crx(x).
+
+Thus, within either primitive channel, phase reflection is represented by positive reciprocal inversion.
+
+Corollary 2.III.C2 — Unit threshold is the reflection fixed value
+
+A positive primitive can be fixed under reciprocal inversion only at value 1.
+
+For the sine pair this occurs at the cosine-zero points admitted by D_s but excluded from the common domain D.
+
+For the cosine pair it occurs at the sine-zero points admitted by D_c but excluded from D.
+
+Hence no primitive value on D is fixed by the reflection-induced reciprocal exchange.
+
+2.III.C — Quarter-turn exchange of channel and conjugate role
+
+Theorem 2.III.T2 — Complete quarter-turn action [D]
+
+For every x∈D,
+
+srx(x+π/2)=crx(x),
+
+sxp(x+π/2)=cxp(x),
+
+cxp(x+π/2)=sxp(x),
+
+crx(x+π/2)=srx(x).
+
+Proof.
+
+The ordinary quarter-turn identities give
+
+sin(x+π/2)=cos x,
+
+cos(x+π/2)=−sin x,
+
+cot(x+π/2)=−tan x,
+
+tan(x+π/2)=−cot x.
+
+Therefore
+
+|csc(x+π/2)|=|sec x|,
+
+|sec(x+π/2)|=|csc x|.
+
+Substitution yields
+
+srx(x+π/2)
+
+=|sec x|−tan x
+
+=crx(x),
+
+and similarly for the remaining three identities. ∎
+
+Corollary 2.III.C3 — Quarter-turn swaps both channel and tangential sign
+
+Under τ_{π/2},
+
+srx↔crx,
+
+sxp↔cxp.
+
+Thus a quarter-turn does two things simultaneously at the primitive-label level:
+
+• it exchanges sine and cosine channels;
+
+• and it exchanges positive-tangential with negative-tangential conjugate role.
+
+This is why the quarter-turn is not the same primitive permutation as complementary reflection.
+
+Corollary 2.III.C4 — Quarter-turn preserves reciprocal pairing
+
+The image of the sine reciprocal pair under τ_{π/2} is the cosine reciprocal pair in reversed displayed order:
+
+(srx,sxp)↦(crx,cxp).
+
+Since crx·cxp=1, reciprocal conjugacy is invariant under the quarter-turn.
+

@@ -1,0 +1,52 @@
+1.IV.B — Sign constancy on the quadrant atlas
+
+The branch signs are not continuously variable degrees of freedom. They are locally constant records determined by which connected component of D contains x.
+
+Theorem 1.IV.T3 — Quadrant sign constancy [Q]
+
+On every fixed quadrant Q_k, the functions α, β, and ε are constant.
+
+Proof.
+
+Neither sin x nor cos x vanishes on Q_k. A continuous real function cannot change sign on a connected interval without passing through zero. Hence the signs of sine and cosine are constant on Q_k, and so is their product. ∎
+
+Theorem 1.IV.T4 — Four-quadrant sign cycle [Q]
+
+Modulo four in the quadrant index, the ordered sign pair (α,β) and the product sign ε are:
+
+Q_{4m}:      α=+1, β=+1, ε=+1,
+
+Q_{4m+1}:    α=+1, β=−1, ε=−1,
+
+Q_{4m+2}:    α=−1, β=−1, ε=+1,
+
+Q_{4m+3}:    α=−1, β=+1, ε=−1,
+
+for every m∈ℤ.
+
+Proof.
+
+This is the standard sine/cosine sign pattern on the four quadrants, repeated with period 2π. The product ε is obtained by multiplying the first two signs in each row. ∎
+
+Corollary 1.IV.C3 — ε records quadrant parity but not the full quadrant branch
+
+The sign ε distinguishes even-indexed quadrants from odd-indexed quadrants:
+
+ε=+1 on Q_{2m},
+
+ε=−1 on Q_{2m+1}.
+
+But ε does not distinguish Q_{4m} from Q_{4m+2}, nor Q_{4m+1} from Q_{4m+3}.
+
+Therefore the single sign ε contains less branch information than the ordered pair (α,β).
+
+Negative Theorem 1.IV.N1 — ε alone cannot reconstruct both α and β [D]
+
+There is no single-valued rule depending only on ε that recovers the ordered pair (α,β) throughout D.
+
+Proof.
+
+On Q_0 the pair is (+1,+1), while on Q_2 the pair is (−1,−1). Both have ε=+1. Hence the same ε value corresponds to two distinct ordered pairs. The same failure occurs for ε=−1 on Q_1 and Q_3. ∎
+
+This is a useful model of partial information compression: a derived sign can preserve one distinction while losing another.
+

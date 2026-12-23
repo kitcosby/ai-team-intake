@@ -1,0 +1,150 @@
+2.I — THE CANONICAL PRIMITIVE QUARTET: POSITIVE AND NEGATIVE TANGENTIAL FORMS
+
+2.I.A — The first Projection-specific naming act
+
+Book 1 deliberately withheld the names srx, sxp, cxp, and crx until the underlying reciprocal-conjugate mathematics had been established without them. We may now name the four functions without changing their content.
+
+The sine channel and cosine channel each possess the same architecture: an absolute reciprocal envelope combined once with the positive tangential term and once with the negative tangential term. The two forms are not independent constructions. The negative-tangential member is exactly the reciprocal of the positive-tangential member, and conversely.
+
+This equivalence is the structural fact that should be visible at the moment the quartet is introduced.
+
+Definition 2.I.D1 — Sine reciprocal-conjugate pair
+
+On D_s, define
+
+srx(x)=|csc x|+cot x,
+
+sxp(x)=|csc x|−cot x.
+
+Definition 2.I.D2 — Cosine reciprocal-conjugate pair
+
+On D_c, define
+
+cxp(x)=|sec x|+tan x,
+
+crx(x)=|sec x|−tan x.
+
+Definition 2.I.D3 — Common primitive quartet [D]
+
+On the common domain D, define the ordered primitive quartet
+
+𝒫(x)=(srx(x),sxp(x),cxp(x),crx(x)).
+
+The word primitive means that these operators are named before the later UNA, Saw, FlatWave, harmonic, and generator-reduction layers. It does not mean that the four displayed functions are algebraically independent.
+
+Clarification 2.I.CL1 — Maximal natural domains
+
+Historical presentations often introduced all four functions on D because the quartet was being treated simultaneously. Book 1 proved a sharper domain statement.
+
+The sine pair requires only sin x≠0, so its maximal ordinary real domain is D_s. At cosine-zero points, cot x=0 and |csc x|=1, hence
+
+srx=sxp=1.
+
+The cosine pair requires only cos x≠0, so its maximal ordinary real domain is D_c. At sine-zero points, tan x=0 and |sec x|=1, hence
+
+cxp=crx=1.
+
+Whenever an identity mixes sine and cosine channels, the domain restricts to their intersection D unless a larger domain is proved for that specific composite.
+
+2.I.B — Reciprocal form is the negative-tangential conjugate
+
+Theorem 2.I.T1 — Sine reciprocal–negative-tangential equivalence [D_s]
+
+For every x∈D_s,
+
+1/(|csc x|+cot x)=|csc x|−cot x,
+
+and
+
+1/(|csc x|−cot x)=|csc x|+cot x.
+
+Equivalently,
+
+sxp=1/srx,
+
+srx=1/sxp.
+
+Proof.
+
+The reciprocal Pythagorean identity gives
+
+csc²x−cot²x=1.
+
+Because |csc x|²=csc²x,
+
+(|csc x|+cot x)(|csc x|−cot x)
+
+=|csc x|²−cot²x
+
+=csc²x−cot²x
+
+=1.
+
+Both factors are nonzero. Therefore each is the exact reciprocal of the other. More explicitly, rationalizing the positive-tangential form gives
+
+1/(|csc x|+cot x)
+
+=(|csc x|−cot x)/(|csc x|²−cot²x)
+
+=|csc x|−cot x.
+
+The converse follows identically. ∎
+
+Theorem 2.I.T2 — Cosine reciprocal–negative-tangential equivalence [D_c]
+
+For every x∈D_c,
+
+1/(|sec x|+tan x)=|sec x|−tan x,
+
+and
+
+1/(|sec x|−tan x)=|sec x|+tan x.
+
+Equivalently,
+
+crx=1/cxp,
+
+cxp=1/crx.
+
+Proof.
+
+Use
+
+sec²x−tan²x=1
+
+and |sec x|²=sec²x. Then
+
+(|sec x|+tan x)(|sec x|−tan x)=1,
+
+so rationalization yields
+
+1/(|sec x|+tan x)
+
+=|sec x|−tan x.
+
+The converse is identical. ∎
+
+Corollary 2.I.C1 — Reciprocal-conjugate tautology of form
+
+Within each channel, the following two descriptions denote the same second member:
+
+negative-tangential conjugate
+
+and
+
+reciprocal of the positive-tangential member.
+
+Thus
+
+sxp=|csc x|−cot x=1/(|csc x|+cot x)=1/srx,
+
+crx=|sec x|−tan x=1/(|sec x|+tan x)=1/cxp.
+
+The word tautology here is used in the algebraic sense of exact equivalence after the inherited reciprocal Pythagorean identity is applied. It is not an additional axiom and not a mere naming convention.
+
+Corollary 2.I.C2 — Positive and negative tangential forms are conjugate presentations of one positive coordinate [D_s,D_c]
+
+Once srx is known, sxp contributes no independent continuous value; it is fixed by inversion. Once cxp is known, crx is fixed by inversion.
+
+Therefore the quartet begins as two positive reciprocal coordinates displayed in conjugate form, not as four freely independent primitives.
+

@@ -1,0 +1,174 @@
+2.I.C — Positivity
+
+Theorem 2.I.T3 — Primitive positivity on maximal natural domains
+
+For every x∈D_s,
+
+srx(x)>0,
+
+sxp(x)>0.
+
+For every x∈D_c,
+
+cxp(x)>0,
+
+crx(x)>0.
+
+Proof.
+
+Since
+
+csc²x−cot²x=1,
+
+we have
+
+|csc x|>|cot x|
+
+on D_s. Hence both |csc x|+cot x and |csc x|−cot x are strictly positive.
+
+Likewise,
+
+|sec x|>|tan x|
+
+on D_c, so both cosine-channel factors are strictly positive. ∎
+
+Corollary 2.I.C3 — The primitive codomain is positive
+
+The sine pair maps D_s into ℝ_{>0}² and the cosine pair maps D_c into ℝ_{>0}². On D, the quartet maps into ℝ_{>0}⁴.
+
+No primitive sign change occurs. Later signs appearing in UNA differences, FlatWave, or other derived quantities must arise from relations among positive primitives rather than from a primitive crossing through zero.
+
+2.I.D — Pairwise reconstruction of ordinary trigonometric data
+
+Theorem 2.I.T4 — Conjugate sum and difference recovery
+
+On D_s,
+
+srx+sxp=2|csc x|,
+
+srx−sxp=2cot x.
+
+On D_c,
+
+cxp+crx=2|sec x|,
+
+cxp−crx=2tan x.
+
+Proof.
+
+Add and subtract each reciprocal-conjugate defining pair. ∎
+
+Corollary 2.I.C4 — Envelope and tangential recovery
+
+On D_s,
+
+|csc x|=(srx+sxp)/2,
+
+cot x=(srx−sxp)/2.
+
+On D_c,
+
+|sec x|=(cxp+crx)/2,
+
+tan x=(cxp−crx)/2.
+
+Thus the named primitive pairs reorganize ordinary trigonometric data; they do not erase it.
+
+Corollary 2.I.C5 — Reciprocal form and sign of the tangential coordinate
+
+Because each pair is positive and has product one,
+
+srx>1 ⇔ cot x>0,
+
+srx<1 ⇔ cot x<0,
+
+cxp>1 ⇔ tan x>0,
+
+cxp<1 ⇔ tan x<0,
+
+where equality with 1 occurs only at the opposite-channel regular seams admitted by the maximal natural domain but excluded from D.
+
+On the common domain D, the value 1 is therefore not attained by any primitive whose associated tangential coordinate is nonzero.
+
+2.I.E — Absolute-value preservation
+
+Theorem 2.I.T5 — Canonical global form versus chart form
+
+The formulas
+
+srx=|csc x|+cot x,
+
+sxp=|csc x|−cot x,
+
+cxp=|sec x|+tan x,
+
+crx=|sec x|−tan x
+
+are the canonical maximal-domain definitions.
+
+On D, with
+
+α=sgn(sin x),
+
+β=sgn(cos x),
+
+they may equivalently be written
+
+srx=(α+cos x)/sin x,
+
+sxp=(α−cos x)/sin x,
+
+cxp=(β+sin x)/cos x,
+
+crx=(β−sin x)/cos x.
+
+Proof.
+
+Book 1 proved
+
+|csc x|=α/sin x,
+
+|sec x|=β/cos x
+
+on D. Substitute into the canonical definitions. ∎
+
+Corollary 2.I.C6 — Absolute values are branch data, not decoration
+
+Removing |csc x| or |sec x| without retaining α or β changes the global function. Signless formulas are valid only after a chart or sign condition has been declared.
+
+This rule survives every later reduction in Book 2.
+
+2.I.F — Naming status
+
+Theorem 2.I.T6 — Definitional quartet, theorem-level reciprocity
+
+Relative to Book 1:
+
+1. the symbols srx, sxp, cxp, and crx are canonical definitions;
+
+2. positivity is inherited and re-established here on the sharper maximal natural domains;
+
+3. reciprocal pairing is a theorem;
+
+4. the identity of reciprocal form with negative-tangential conjugate form is a theorem;
+
+5. the quartet introduces no Projection-specific mathematical axiom.
+
+Proof.
+
+The four names are assigned to already-admitted trigonometric expressions. The reciprocal results follow from the inherited Pythagorean reciprocal identities. Positivity follows from their strict difference-of-squares inequalities. No independent proposition has been assumed. ∎
+
+Negative Theorem 2.I.N1 — Four names do not establish four degrees of freedom
+
+The primitive quartet does not represent four independent continuous mathematical degrees of freedom.
+
+Proof.
+
+Theorem 2.I.T1 gives sxp=1/srx and Theorem 2.I.T2 gives crx=1/cxp. Therefore at most two continuous positive values remain before cross-family relations are considered. Later sections will test whether even those two are independent at the same phase. ∎
+
+Negative Theorem 2.I.N2 — Historical names do not establish physical exponentiation
+
+Nothing in the abbreviations srx, sxp, cxp, or crx, nor in the historical verbal names from which they arose, establishes temporal exponential growth, decay, energy flow, probability, quantum amplitude, a spacetime scale factor, causal direction, or any other physical interpretation.
+
+The operators are presently positive real trigonometric functions of a dimensionless phase coordinate.
+

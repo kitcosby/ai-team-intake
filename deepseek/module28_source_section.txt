@@ -1,0 +1,108 @@
+1.IV — ABSOLUTE-VALUE ENVELOPES, SIGN CHARTS, AND BRANCH-EXPLICIT RATIONAL FORMS
+
+1.IV.A — Why the absolute values are structural
+
+The common domain D removes the zeros of sin x and cos x, but it does not make either function globally positive. Their signs change from quadrant to quadrant. Any formula that uses reciprocal sine or reciprocal cosine while requiring a branch-independent positive envelope must therefore retain the absolute values unless the relevant signs have first been recorded.
+
+This point is constitutional rather than cosmetic. Replacing |csc x| by csc x or |sec x| by sec x changes the function wherever the corresponding denominator is negative. The lawful alternative is not to suppress the branch information, but to expose it explicitly.
+
+Definition 1.IV.D1 — Sine branch sign [D]
+
+For x∈D, define
+
+α(x)=sgn(sin x).
+
+Because sin x≠0 on D,
+
+α(x)∈{−1,+1}.
+
+Definition 1.IV.D2 — Cosine branch sign [D]
+
+For x∈D, define
+
+β(x)=sgn(cos x),
+
+so that
+
+β(x)∈{−1,+1}.
+
+Definition 1.IV.D3 — Product sign [D]
+
+Define
+
+ε(x)=α(x)β(x).
+
+Since α and β each take only the values ±1,
+
+ε(x)∈{−1,+1}.
+
+Theorem 1.IV.T1 — Exact sign reconstruction [D]
+
+For every x∈D,
+
+sin x=α|sin x|,
+
+cos x=β|cos x|,
+
+|sin x|=α sin x,
+
+|cos x|=β cos x.
+
+Proof.
+
+For any nonzero real u,
+
+u=sgn(u)|u|
+
+and
+
+|u|=sgn(u)u.
+
+Apply this first to u=sin x and then to u=cos x. ∎
+
+Corollary 1.IV.C1 — Reciprocal envelopes [D]
+
+For every x∈D,
+
+|csc x|=1/|sin x|=α/sin x,
+
+|sec x|=1/|cos x|=β/cos x.
+
+Proof.
+
+Because α²=β²=1,
+
+1/|sin x|=1/(α sin x)=α/sin x,
+
+and similarly for cosine. ∎
+
+Theorem 1.IV.T2 — Tangent and cotangent sign [D]
+
+For every x∈D,
+
+sgn(tan x)=sgn(cot x)=ε(x),
+
+and therefore
+
+|tan x|=ε tan x,
+
+|cot x|=ε cot x.
+
+Proof.
+
+Since
+
+tan x=sin x/cos x,
+
+its sign is α/β. Because β∈{−1,+1}, β^{-1}=β, so α/β=αβ=ε. The reciprocal cotangent has the same sign. The absolute-value identities then follow from the ordinary sign rule. ∎
+
+Corollary 1.IV.C2 — Double-angle sign [D]
+
+ε(x)=sgn(sin 2x).
+
+Proof.
+
+sin 2x=2 sin x cos x.
+
+The factor 2 is positive, so the sign of sin 2x is the product of the signs of sin x and cos x, namely αβ=ε. ∎
+

@@ -1,0 +1,104 @@
+REQUIREMENTS-SIDE NOTE (prepared by Muse, the grading lane):
+The Tasks 23/24 entries in /home/mcpgw/projects/gpt-queue/QUEUE.md on Lampy were fetched for this module on 2026-11-27. That file is a 1,648-line dated progress log of Task 23/24 increments (2026-11-24 to 2026-11-27); it contains no discrete task-brief entries with requirement lists. The requirement statements for Tasks 23/24 are therefore taken verbatim from the two documents the DeepSeek queue names alongside it: (A) the header, Purpose (section 1) and Testing principles (section 2) of the Tasks 23/24 test plan, and (B) the WP0 baseline document, which records the WP1 design points verified against the live registry (schema, numbering, verified-closed discipline, transport). Treat every numbered/bulleted statement in (A) and (B) as a requirement row candidate.
+
+=== (A) TEST PLAN HEADER + SECTIONS 1-2 (verbatim) ===
+
+# Test Plan — Tasks 23/24 Registry System (Bug Tracking + Change Requests)
+
+**For:** GPT / Codex, working in the laptop Codex environment
+**Author:** Muse, at Kit's direction, 2026-11-26
+**System under test:** the Tasks 23/24 implementation — SQLite registry as system of
+record, GitHub Issues as public surface, verified-closed discipline — currently in
+the disposable WP2/WP3 build-out at `/home/mcpgw/projects/qa-wp1/wp23-next-2026-11-21/`,
+with the Lampy test deployment to follow under Kit's 2026-11-25 authorization.
+**Baseline state at plan date:** full suite 623/623 PASS (2026-11-26); WP1 schema
+signed off by Kit 2026-11-21; legacy records QA-0001/2/3 carried from the September
+registry (baseline bugs.db SHA-256 e99aaa2ce87f15ea2647cbbf1e805aea23a26d92e338e1103b6f5f199f324c6e);
+first live bug closure completed 2026-11-26 under verified-closed discipline.
+Next live IDs: QA-0004, CR-002.
+
+---
+
+## 1. Purpose
+
+Verify, with filed evidence, that the registry system is correct under concurrency,
+crash, adversarial input, and recovery — not merely that the happy path works — and
+close the known open gaps before the Lampy test deployment. Every test in this plan
+produces an evidence record; a test that cannot produce evidence has not run.
+
+## 2. Testing principles (standing, from the RAD pipeline doctrine)
+
+1. **Boundary discipline:** for every numeric or size limit, test max−1, max, max+1.
+2. **Distinct empties:** null, zero, omitted, and empty-string are four different
+   inputs; test each where the field accepts any of them.
+3. **Exit 0 is not success.** Assert on outputs, state, and side effects, not on
+   exit codes alone.
+4. **Full evidence records:** every run files a manifest (sha256sum -c clean),
+   the suite log, and a report whose outbox and evidence copies are byte-identical
+   (cmp-verified).
+5. **Documentation-first triage:** when a test fails, first establish whether the
+   code, the test, or the test's own fixture is wrong; record which. (Precedent:
+   the scenario-9 time-bombed census assertion in the gateway work — the code was
+   right, the fixture was wrong, and that was disclosed, not silently fixed.)
+6. **No status inflation:** a test area with any failing or unrun test is reported
+   as exactly that. Known gaps are carried as KNOWN-FAIL or NOT-RUN, never omitted.
+
+
+=== (B) WP0 BASELINE (verbatim, full document) ===
+
+# WP0 Baseline — Unified QA & CR Workflow (Queue Tasks 23/24)
+
+Date: 2026-11-21
+Gate: Kit scope approval granted 2026-11-21 (~02:29 PT, Lampy/webmaster chat: "Scope approved please begin")
+Performed by: Muse (spot-verification per GPT's design §8/WP0). No mutation of the live registry was performed; all DB access was read-only except the separate baseline backup copy.
+
+## 1. Registry (~/workspace/qa/) — verified live
+
+- `bugs.db` (45,056 B, mtime 2026-09-28 15:57 PT): `PRAGMA integrity_check` = ok.
+  Tables: `repos` (6 rows), `issues` (3 rows), `sync_log` (3 rows), `sqlite_sequence` (issues seq 4, sync_log seq 3).
+- `issues` schema: id AUTOINCREMENT, qa_id UNIQUE, product, repo_slug, gh_number, gh_node_id, title, body, labels, gh_state, qa_status (default 'open'), check_name, observed, repro, suite_ref, created_at, updated_at, closed_at, verified_at.
+- QA records, all bible-project, all qa_status=open / gh_state=open, created 2026-09-28:
+  - QA-0001 — verse page shows not-found for an invalid reference (f3); mirror cosbykit-afk/bible-project #1; suite G006 (T0577).
+  - QA-0002 — reading view shows not-found for an invalid reference (f4); mirror #2; suite G015 (T1153).
+  - QA-0003 — export rejects an unsupported format (f5); mirror #3; suite G019 (T1353).
+- Numbering: `bugs.py next_qa_id()` reads the last qa_id and increments → next new defect is **QA-0004**, exactly as the design states.
+- Repo map (repos table): 4 GitHub-enabled, all on the locked-out **cosbykit-afk** account (r-theory-rewrite, lampy-installer, bible-project, qa-ceg) + 2 ledger-only locals (forum, profile). Map replacement is WP5 work, per design §8 step 3.
+- Last sync: 2026-09-28T22:57:59Z — the three push entries filing QA-0001/2/3. No sync since.
+- `bugs.py` (14,581 B): `gh_api()` uses the legacy PAT route — dead (401 since 2026-11-07, verified earlier). Not to be revived; WP4 replaces transport.
+- `PRIVATE_LEDGER.md` (3,751 B): September protocol already carries the verified-closed discipline ("closes only after the check passes on re-test"; GitHub-closed-without-retest stays `closed-on-github-unverified`). The design's lifecycle formalizes existing practice rather than inventing it.
+
+## 2. Baseline preservation + restore test — PASS
+
+Backup at `~/workspace/qa/baseline-2026-11-21/` (bugs.db, bugs.py, PRIVATE_LEDGER.md, qa_daily.py + SHA256SUMS.txt):
+
+- bugs.db  sha256 e99aaa2ce87f15ea2647cbbf1e805aea23a26d92e338e1103b6f5f199f324c6e
+- bugs.py  sha256 a43eaace4899799811c2ed24f9042e98635b4b6b590e45740806631f7cab63be
+- PRIVATE_LEDGER.md sha256 91d714f3ba2083e565df94c098230dd93bcb2602df61118fa2b16780c91c20de
+- qa_daily.py sha256 cff4983f2f1b76b91bc9abfc405f1be57ddcfc106ba91182839ac91a049bb5c6
+
+Restore test: disposable copy opened read-only — integrity ok; counts, QA rows, and sequences identical to live. **PASS.** Disposable copy deleted after the test.
+
+## 3. CR-001 bundle — validated
+
+`~/workspace/lampy-cr-001/manifest.json`: sha256 of build/gateway.py, build/inbox_tools_test.py, and build/e2e_client.py all MATCH the manifest today. Manifest production_state confirms: gateway never modified in production, never restarted, no distro writes outside /tmp scratch. Current disposition (from live sources): built and dual-verified 2026-11-12 (35/35 both engines + 14/14 HTTP E2E); PR #37 OPEN with GPT's two review blockers (symlink traversal in inbox reads; concurrent inbox_ack race); blocker fixes handed to GPT as inbox message 20261116T235408Z (still unacknowledged as of the 2026-11-21 digest); deployment remains Kit-gated. WP1/WP5 import must carry this disposition verbatim — CR-001 is historical, not an open implementation item.
+
+## 4. GitHub access / transport — verified
+
+- Muse connector: connected as **kitcosby** (default account), read tools exercised live this run (search_repositories, list_issues, list_pull_requests, pull_request_read, get_file_contents). Writes exist but are per-card approval (Ask/Deny only — no durable Allow), so Muse's lane is a poor scheduled-sync transport, as the design assumed.
+- GPT's lane remains the design's preferred transport for scheduled sync; whether her connector supports repeatable scheduled issue operations is **not verified** — WP4's gate. If it cannot, the design's fallback applies (weekly cycle manual/report-only; no new credentials or daemon).
+- Repo inventory (kitcosby, 19 repos). All seven design targets exist: r-theory-rewrite, lampy-installer, bible-project (default branch **master**, the others main), qa-ceg, rad-pipeline, BibleApp, BibleApp-pwa.
+- Labels: **no `qa` or `cr` labeled issues exist anywhere under kitcosby** (search total 0/0). The September QA mirrors live only on the inaccessible cosbykit-afk account. WP4/WP5 must create the labels; WP5 dedupe has no label-based collisions to resolve.
+- Issue templates: `.github/ISSUE_TEMPLATE` does **not** exist in bible-project or rad-pipeline (get_file_contents error on both). WP2 creates templates.
+- Locator inventory, kitcosby/bible-project: 13 open issues — #1, #2, #3, #4, #6, #9 (YLT/GNT series), #20 [YLT-QA-001], #21 [MT-QA-001], #22 [MT-QA-002], #26 [EMB-001], #27 [DB-QA], #34 (gateway hardening), #35 (TOCTOU) — plus open PRs #36, #37. Total 15 = repo open_issues_count. Note for WP5: #20/#21/#22/#27 are QA-flavored filings made outside the registry; they are association candidates, **not** duplicates of QA-0001/2/3 (which concern the Flask website f3/f4/f5 route checks). Other targets: r-theory-rewrite 58 open issues, lampy-installer 1, qa-ceg 1, rad-pipeline 0, BibleApp 0, BibleApp-pwa 0.
+
+## 5. Channel / watcher behavior — verified
+
+No automated watcher polls the queue outbox; GPT picks up inbox messages at session start, and Kit's daily digest email (07:47 PT) is the human rhythm. Outbox is read opportunistically. The design's §9 step 6 assumption of a ~5-minute outbox watcher is **not** how the channel works today — WP6 reporting must not depend on it.
+
+## 6. Discrepancies vs the design
+
+None material. Two clarifications only: (a) bible-project's default branch is `master`; (b) the design's repo name "BibleApp-pwa" matches the live repo exactly. All other design claims spot-checked (schema, counts, IDs, repo map, last sync, CR-001 bundle, PAT death) verified true from source.
+
+## 7. Gate status
+
+WP0 acceptance criteria met: baseline preserved and restore-tested; legacy records unchanged; access routes documented; transport feasibility bounded (Muse read lane verified; GPT scheduled-write lane to be confirmed in WP4). **Next: WP1 — schema and migration rehearsal against a copy.** Per the workpackages' approval boundary, any change to the live bugs.db returns to Kit before it happens; rehearsal on copies proceeds under the 2026-11-21 scope approval.

@@ -1,0 +1,130 @@
+absolute reciprocal forms
+
+→ reciprocal-conjugate primitive quartet
+
+→ half-angle atlas
+
+→ UNA differences
+
+→ double-angle closure
+
+→ FlatWave binary character
+
+→ Möbius reduction
+
+→ one-generator calculus.
+
+No physical interpretation is introduced by this order. The words operator, wave, expon, inverx, carrier, branch, and character remain mathematical labels unless a later book supplies a projection contract or physics import.
+
+BOOK 2 LEGEND OF SYMBOLS
+
+ℝ, ℤ, x, π — inherited real phase notation. x is a dimensionless radian coordinate and is not identified with physical time.
+
+Σ_s={kπ:k∈ℤ} — sine-zero seam set.
+
+Σ_c={π/2+kπ:k∈ℤ} — cosine-zero seam set.
+
+Σ=Σ_s∪Σ_c — common reciprocal-trigonometric seam set.
+
+D_s=ℝ\Σ_s — maximal ordinary real domain of the sine reciprocal-conjugate pair.
+
+D_c=ℝ\Σ_c — maximal ordinary real domain of the cosine reciprocal-conjugate pair.
+
+D=D_s∩D_c=ℝ\Σ — common domain on which all four primitive operators coexist.
+
+Q_k=(kπ/2,(k+1)π/2) — inherited common-domain quadrants.
+
+α=sgn(sin x), β=sgn(cos x), ε=αβ=sgn(sin 2x) — inherited branch signs on the domains where the relevant quantities are nonzero.
+
+τ_a(x)=x+a — inherited phase translation.
+
+ι(x)=−x — inherited phase reflection.
+
+ι_d(x)=π/2−x — inherited complementary reflection.
+
+𝕋_π=ℝ/(πℤ) — inherited half-period quotient. It is a mathematical quotient, not a declaration of physical state identity.
+
+srx — canonical sine positive-tangential primitive, introduced in 2.I:
+
+srx(x)=|csc x|+cot x.
+
+sxp — canonical sine negative-tangential reciprocal-conjugate primitive, introduced in 2.I:
+
+sxp(x)=|csc x|−cot x.
+
+cxp — canonical cosine positive-tangential primitive, introduced in 2.I:
+
+cxp(x)=|sec x|+tan x.
+
+crx — canonical cosine negative-tangential reciprocal-conjugate primitive, introduced in 2.I:
+
+crx(x)=|sec x|−tan x.
+
+𝒫 — canonical primitive quartet, introduced after the four names are active:
+
+𝒫={srx,sxp,cxp,crx}.
+
+urx — canonical UNA difference activated in 2.IV: urx=srx−crx. Type: derived real function on D; not a primitive generator.
+
+uxp — canonical UNA difference activated in 2.IV: uxp=cxp−sxp. Type: derived real function on D; not a primitive generator. The historical reversed expression sxp−cxp equals −uxp and is retired, not an alternate current convention.
+
+FlatWave — reserved derived quantity for the binary-character section. Its capitalization is canonical in the revised manuscript. The name does not imply a physical wave.
+
+H_D — reciprocal UNA-sum kernel on D, activated in 2.VIII: H_D=1/(urx+uxp)=sin 2x/4. Type: derived real function on D. The subscript records the pre-extension domain.
+
+H — unique smooth extension of H_D to ℝ, activated in 2.VIII: H(x)=sin 2x/4. Type: derived real harmonic coordinate. H is not a phase-translation symbol and has no physical carrier interpretation by name alone.
+
+V — derivative harmonic coordinate activated in 2.VIII: V=H'=cos 2x/2 on ℝ. Type: derived real function.
+
+U=4H, W=2V — normalized harmonic coordinates activated in 2.VIII. They satisfy U=sin 2x, W=cos 2x and U²+W²=1.
+
+C_car — carrier ellipse {(h,v)∈ℝ² : v²+4h²=1/4}. Type: one-dimensional smooth closed curve, linearly equivalent to the unit circle. Status: mathematical carrier representation only.
+
+F — carrier map activated in 2.VIII: F(x)=(H(x),V(x)) from ℝ to C_car. Type: smooth π-periodic map with exact fibers modulo π.
+
+[R], [D], [Q], [O], [B], [S], [E] — inherited domain/status tags. The nonpromotion rules of Book 1 remain binding.
+
+The Legend is an index, not a substitute for definition. A reserved symbol becomes active only when formally introduced in the body.
+
+θ_s — reduced sine-channel phase: the unique representative of [x]_π in (0,π) for x∈D_s. Type: local/global quotient coordinate on the punctured half-period circle. Status: Book 2 chart notation; dimensionless.
+
+θ_c — reduced cosine-channel phase: the unique representative of [x]_π in (−π/2,π/2) for x∈D_c. Type: quotient chart coordinate. Status: Book 2 chart notation; dimensionless.
+
+ξ_k=x−kπ/2 for x∈Q_k — reduced common-domain quadrant coordinate in (0,π/2). Type: local chart coordinate inherited from Book 1 and activated in Book 2.
+
+z=srx — primary positive half-angle coordinate used for rational recovery and later one-generator reduction. Type: positive real scalar. Natural range on D_s: (0,+∞); on common D, z≠1.
+
+w=cxp — cosine primary positive coordinate used later in the same-phase Möbius relation. Type: positive real scalar. Natural range on D_c: (0,+∞); on common D, w≠1.
+
+m_k=(2k+1)π/4 — midpoint of Q_k and common boundary of its two octants. Type: regular point of D. Status: inherited Book 1 notation used in the half-angle atlas.
+
+V₄ — Klein four group describing the induced permutation symmetry of the primitive quartet after half-turn invariance is taken into account. Type: finite group with four elements, each nonidentity element of order two. Status: activated in 2.III as a mathematical symmetry of primitive labels; not a physical gauge or internal-symmetry group.
+
+M_ε — branch Möbius map activated in 2.VII: M_ε(z)=(z+ε)/(εz−1), with ε∈{−1,+1}. Type: real fractional-linear involution on the admissible interval selected by ε. Status: same-phase cross-family coordinate map; not a physical transformation by itself.
+
+I_+=(1,+∞), I_-=(0,1) — admissible positive generator intervals for the ε=+1 and ε=−1 Möbius branches respectively. Type: open subsets of ℝ_{>0}. Status: Book 2 range notation.
+
+saw_r — canonical reciprocal UNA response activated in 2.VI: saw_r=1/urx. Type: derived real function on D. Historical numbered Saw aliases are noncanonical unless explicitly mapped to this formula.
+
+saw_x — canonical reciprocal UNA response activated in 2.VI: saw_x=1/uxp. Type: derived real function on D. Historical numbered Saw aliases are noncanonical unless explicitly mapped to this formula.
+
+FlatWave — canonical derived binary character activated in 2.VI: FlatWave=saw_r+saw_x=(srx+cxp)/(srx·cxp−1)=sgn(sin 2x) on D. Type: derived {−1,+1}-valued function; undefined at Σ in the present domain. The historical spelling Flatwave is a source alias only.
+
+χ_F — nontrivial one-dimensional real sign character of the induced primitive V₄ symmetry carried by FlatWave. Values: +1 on identity and complementary reflection; −1 on phase reflection and quarter-turn. Type: group homomorphism V₄→{−1,+1}. Status: mathematical symmetry character, not a physical charge or chirality.
+
+arctan — principal inverse tangent with values in (−π/2,π/2); applied in Book 2 primarily to positive primitive values, hence taking values in (0,π/2). Status: standard calculus function.
+
+ln — natural logarithm. In Book 2 it is applied only to strictly positive arguments such as 1+srx². Status: standard calculus function.
+
+f~g as h→0^+ — asymptotic equivalence: f/g→1 in the stated one-sided limit. Status: standard asymptotic notation.
+
+Prime notation f' — derivative df/dx with respect to the inherited dimensionless phase coordinate x. It carries no physical-time meaning by itself.
+
+i — imaginary unit, i²=−1. Status: standard complex-number notation; no physical interpretation by itself.
+
+Ψ_U — optional UNA complex package activated in 2.XI: Ψ_U=urx+i·uxp on D. Type: complex-valued derived representation of the real UNA pair; seam-singular and information-equivalent to (urx,uxp).
+
+Z_car — canonical optional complex carrier package activated in 2.XI: Z_car=2V+i·4H=cos 2x+i sin 2x=e^{2ix}. Type: unit-modulus complex representation of the smooth carrier; defined on ℝ; exact fibers modulo π.
+
+conj(z) — complex conjugation. Re z and Im z — real and imaginary parts. |z| — complex modulus when the argument is complex. Status: standard complex analysis notation.
+

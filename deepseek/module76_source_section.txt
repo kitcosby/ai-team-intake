@@ -1,0 +1,98 @@
+2.IV.C — Exact absolute-magnitude branch forms
+
+The primitive signed-rational formulas can be combined into branch-explicit UNA forms without introducing an auxiliary coordinate.
+
+Theorem 2.IV.T2 — Exact magnitude form of urx [D]
+
+For every x∈D,
+
+urx
+
+=
+
+[ε+|cos x|−|sin x|]
+
+/
+
+[|sin x||cos x|].
+
+Proof.
+
+Book 1 gives the magnitude forms
+
+srx=(1+ε|cos x|)/|sin x|,
+
+crx=(1−ε|sin x|)/|cos x|.
+
+Therefore
+
+urx
+
+=(1+ε|cos x|)/|sin x|
+
+−(1−ε|sin x|)/|cos x|.
+
+Combining over the positive denominator |sin x||cos x| gives numerator
+
+|cos x|+ε|cos x|²−|sin x|+ε|sin x|².
+
+Since
+
+|sin x|²+|cos x|²=1,
+
+the numerator reduces to
+
+ε+|cos x|−|sin x|. ∎
+
+Theorem 2.IV.T3 — Exact magnitude form of uxp [D]
+
+For every x∈D,
+
+uxp
+
+=
+
+[ε+|sin x|−|cos x|]
+
+/
+
+[|sin x||cos x|].
+
+Proof.
+
+Use
+
+cxp=(1+ε|sin x|)/|cos x|,
+
+sxp=(1−ε|cos x|)/|sin x|.
+
+Then
+
+uxp
+
+=(1+ε|sin x|)/|cos x|
+
+−(1−ε|cos x|)/|sin x|.
+
+Combining terms and using
+
+|sin x|²+|cos x|²=1
+
+gives the displayed numerator. ∎
+
+Corollary 2.IV.C2 — UNA numerators are complementary deviations around ε
+
+The two numerators are
+
+ε+(|cos x|−|sin x|)
+
+and
+
+ε−(|cos x|−|sin x|).
+
+Thus the same internal magnitude imbalance enters the two UNA functions with opposite sign, while the common branch sign ε enters both with the same sign.
+
+This complementary structure is exactly what will allow the imbalance to cancel when the two functions are later combined.
+
+The cancellation itself is reserved for the double-angle section.
+

@@ -1,0 +1,106 @@
+0.V — MINIMAL EXTENSION, ONLY IF NECESSARY
+
+No new mathematical axiom is required at Book 0 closure.
+
+For purely mathematical work that needs a definite orientation, the minimal addition is a declared orientation convention or global orientation datum
+
+o ∈ {+1,−1},
+
+together with an explicit statement of how orientation-sensitive objects transform when o is reversed. This datum is not a law selecting nature’s handedness. It is the ordinary choice required to work on an oriented representative of an otherwise orientation-symmetric structure.
+
+For a later physical theory that claims a preferred chirality, a mere sign convention is insufficient. The smallest admissible physical addition must contain an orientation-breaking empirical or dynamical statement whose two mirror alternatives are operationally distinguishable. Depending on the application, that statement belongs in one or more of the following slots:
+
+P0 — a chirality-sensitive observable or preparation/readout contract;
+
+P1 — a parity-violating interaction, action term, constitutive law, or dynamical principle;
+
+P2 — an oriented source, initial condition, boundary condition, or state-preparation datum;
+
+P3 — any dimensional scale, coupling, or calibration required to compare the chirality-sensitive prediction with measurement.
+
+The later theory must then prove which conclusions follow from that smallest added item. It may not relabel the orientation convention o as a physical law.
+
+Minimal-extension verdict
+
+ADDED R-SPECIFIC MATHEMATICAL AXIOM: none.
+
+MATHEMATICAL ORIENTATION DATUM WHEN NEEDED: ordinary convention/structure, not a new law.
+
+PHYSICAL CHIRALITY IMPORT: deferred; none selected in Book 0.
+
+0.VI — FIRST EXTENSION LEDGER
+
+Inherited formal spine now frozen
+
+M0 — ordinary inherited mathematics.
+
+M1 — T0 scalar kernel: absolute-valued reciprocal primitives, canonical UNA signs, one-generator reduction, differential closure, bounded transfer, FlatWave/carrier, seam and topology results, reciprocal-even normalization, and the mathematical projection boundary.
+
+M2 — T1 projection/readout/rank firewall: factorization, candidate and necessity discipline, observation grammar, dimensional and calibration separation, information-loss and differential-rank theorems, coframe/curvature/complex-state obstruction certificates, and extension discipline.
+
+M3 — T2 algebraic/orientation-representation layer: exact real projective lift and complex structure; orientation-relative J structure; Clifford, reflection, bilinear, Pin/central-lift, complex, tensor, and control constructions with each declaration or extension status preserved; no inherited quantum or physical ontology.
+
+M4 — T3 geometric carrier layer: tetrahedral Gram geometry and rank; continuous oblique coordinate equivalence; orientation, volume, cross-product, primal/dual incidence, coframe-rank, connection, curvature, holonomy, and Hodge mathematics with geometric extensions explicit; no inherited Newtonian, Maxwell, Einstein, or other physical law.
+
+M5 — decadic carrier airlock layer: M4 plus Axiom 0, applied to the earned rank-five real carrier U = E ⊕ V. Axiom 0 requires a tagged independent real partner iU with U ∩ iU = {0} and W = U ⊕ iU. For each upstream admissible real-linear operator A on U, the primitive lift is the diagonal same-representation lift A ⊕ ιAι⁻¹; no off-diagonal U↔iU mixing is primitive. The closure operator I(u,v) = (−v,u), the complexification W ≅ U ⊗_R C, and the Decadic Carrier Theorem dim_R W = 10, dim_C W = 5 are derived consequences rather than additional axioms. M5 is the first R-specific mathematical-axiom layer and does not inherit Spin(10), a physical chirality selector, gauge groups, generation or multiplet counts, baryon/lepton identifications, multiplicity or odds rules, confinement or QCD dynamics, Planck-scale discreteness, or empirical calibration. Any such ingredient must enter later as a theorem from prior structure or as an explicit projection/physics import.
+
+Newly proved or resolved in revised Book 0
+
+1. The reversed uxp = sxp − cxp wording is a transcription error; canonical uxp = cxp − sxp is restored without a normalization branch.
+
+2. T1’s orientation result is a readout-identifiability result, not a physical chirality law.
+
+3. T2 supplies genuine internal orientation representation and mirror/lift structure.
+
+4. T2 does not select a unique global seam lift, Clifford signature, physical spin ontology, Hamiltonian, or preferred handedness.
+
+5. T3 supplies independent spatial rank and genuine oriented geometric structures.
+
+6. T3 does not make the tetrahedral carrier physically fundamental and does not select one frame/cell orientation over its mirror.
+
+7. The Representation–Preference Separation Theorem distinguishes the ability to encode orientation from the ability to derive a preferred orientation.
+
+8. The Automorphism Obstruction to Canonical Orientation proves that an orientation-reversing automorphism with no fixed orientation prevents an intrinsic natural selector from choosing one member of the orientation pair without additional asymmetric data.
+
+Added-axiom ledger
+
+R-specific mathematical axioms added in Book 0: 0.
+
+Orientation axioms added in Book 0: 0.
+
+Physics imports from historical T0–T3 admitted into revised M0–M4: 0; historical imports remain recorded as excluded dependencies.
+
+Empirical calibrations admitted into the revised M0–M4 formal spine: 0.
+
+Open physical-debt ledger after Book 0
+
+The following are not defects in the formal mathematics; they are unanswered physical questions that must remain outside the inherited core until explicitly imported or derived:
+
+physical time and clock realization;
+
+physical state ontology and probability law;
+
+physical dynamics and action principles;
+
+physical metric signature and spacetime interpretation;
+
+physical electromagnetic and gravitational laws;
+
+physical spin and fermion interpretation;
+
+physical parity violation and chirality selection;
+
+dimensional constants and calibration;
+
+and any empirical claim distinguishing Projection Craft from a coordinate or representation change.
+
+Theorem 0.VI.T1 — Book 0 Closure
+
+Under the revised source boundary, T0–T3 are sufficient to establish a coherent formal core with scalar, projective, algebraic, orientation, rank, and geometric machinery while maintaining zero inherited physical law.
+
+The inherited core can represent orientation but cannot canonically prefer one orientation wherever orientation reversal remains an automorphism of the admitted structure.
+
+Therefore Book 0 closes with no added Orientation Axiom and no hidden physics import.
+
+The next lawful dependency step is to reconstruct Books 1–3 from frozen M0–M4, normalizing the mathematics and symmetry structure before any physical interface is opened.
+

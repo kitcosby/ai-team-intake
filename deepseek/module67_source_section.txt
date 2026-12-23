@@ -1,0 +1,106 @@
+2.II.I — Rational bridge to the double angle
+
+The double angle is π-periodic. Consequently, unlike the signed unit-circle point, it can be reconstructed from z without the extra half-turn label α.
+
+Theorem 2.II.T13 — Double-angle sine from the half-angle generator [D_s]
+
+For z=srx,
+
+sin 2x=4z(z²−1)/(z²+1)².
+
+Proof.
+
+From Corollary 2.II.C6,
+
+sin x=2αz/(z²+1),
+
+cos x=α(z²−1)/(z²+1).
+
+Therefore
+
+sin 2x
+
+=2 sin x cos x
+
+=2[2αz/(z²+1)][α(z²−1)/(z²+1)]
+
+=4z(z²−1)/(z²+1)²,
+
+since α²=1. The final expression is independent of the half-turn label. ∎
+
+Theorem 2.II.T14 — Double-angle cosine from the half-angle generator [D_s]
+
+For z=srx,
+
+cos 2x=(z⁴−6z²+1)/(z²+1)².
+
+Proof.
+
+Using the signed recovery formulas,
+
+cos 2x
+
+=cos²x−sin²x
+
+=[(z²−1)²−4z²]/(z²+1)²
+
+=(z⁴−6z²+1)/(z²+1)². ∎
+
+Corollary 2.II.C7 — Rational unit-circle closure
+
+The two rational functions
+
+Y(z)=4z(z²−1)/(z²+1)²,
+
+X(z)=(z⁴−6z²+1)/(z²+1)²
+
+satisfy
+
+X(z)²+Y(z)²=1
+
+for every z>0.
+
+They are precisely
+
+X(z)=cos 2x,
+
+Y(z)=sin 2x
+
+under the half-angle coordinate z=srx(x).
+
+Proof.
+
+Direct algebra gives
+
+(z⁴−6z²+1)²
+
+=z⁸−12z⁶+38z⁴−12z²+1,
+
+and
+
+16z²(z²−1)²
+
+=16z⁶−32z⁴+16z².
+
+Adding,
+
+(z⁴−6z²+1)²+16z²(z²−1)²
+
+=z⁸+4z⁶+6z⁴+4z²+1
+
+=(z²+1)⁴.
+
+Dividing by (z²+1)⁴ gives
+
+X(z)²+Y(z)²=1. ∎
+
+Corollary 2.II.C8 — Double-angle branch sign is encoded by the unit threshold
+
+On D,
+
+sgn(sin 2x)=sgn(z²−1)=sgn(z−1)=ε,
+
+because z>0 and z≠1 on D.
+
+This is the exact half-angle-to-double-angle branch bridge that the UNA and FlatWave constructions must later recover independently from the named operator algebra.
+

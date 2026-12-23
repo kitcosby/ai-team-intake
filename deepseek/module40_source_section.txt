@@ -1,0 +1,106 @@
+Book 1, Section 1.V — Closure ledger
+
+Inherited mathematics used: reciprocal Pythagorean identities; absolute value; sign; the domain D and symmetry maps of 1.III; and the branch-sign results of 1.IV.
+
+Neutral notation introduced: F_s^+, F_s^−, F_c^+, F_c^−. These are temporary mathematical labels, not canonical R-operator names.
+
+New R-specific mathematical axioms: 0.
+
+Physics imports: 0.
+
+Projection contracts: 0.
+
+Empirical calibrations: 0.
+
+Canonical R-operator names introduced: 0.
+
+Proved in 1.V: strict positivity of all four factors; exact reciprocal conjugacy; sum/difference reconstruction; unit-threshold classification; threshold encoding of ε; inversion under phase reflection; channel exchange under complementary reflection; channel-and-conjugate exchange under quarter-turn; π-periodicity; descent to the admissible domain of 𝕋π; impossibility of static recovery of the 2π half-turn branch; pairwise algebraic redundancy; one-dimensional common-source status; and naming neutrality.
+
+Certified handoff: 1.VI derives the half-angle forms on declared charts, proves their ranges and monotonicity, and gives explicit transport rules that preserve the absolute-value and branch information established in 1.IV–1.V.
+
+1.VI — HALF-ANGLE FORMS, CHART TRANSPORT, AND RANGE STATEMENTS
+
+1.VI.A — Principal positive chart
+
+The historical source gives the familiar half-angle identities only after declaring the principal positive chart
+
+Q_0=(0,π/2).
+
+On this chart,
+
+α=+1,
+
+β=+1,
+
+ε=+1,
+
+so the absolute-value envelopes reduce lawfully to
+
+|csc x|=csc x,
+
+|sec x|=sec x.
+
+The reduction is valid because the chart has already fixed the signs. It is not a global deletion of the absolute values.
+
+Theorem 1.VI.T1 — Principal sine-channel half-angle forms [Q]
+
+For 0<x<π/2,
+
+F_s^+(x)=cot(x/2),
+
+F_s^−(x)=tan(x/2).
+
+Proof.
+
+On Q_0,
+
+F_s^+=csc x+cot x
+
+=(1+cos x)/sin x
+
+=cot(x/2),
+
+and
+
+F_s^−=csc x−cot x
+
+=(1−cos x)/sin x
+
+=tan(x/2).
+
+These are the ordinary half-angle identities. ∎
+
+Theorem 1.VI.T2 — Principal cosine-channel half-angle forms [Q]
+
+For 0<x<π/2,
+
+F_c^+(x)=tan(π/4+x/2),
+
+F_c^−(x)=tan(π/4−x/2).
+
+Proof.
+
+On Q_0,
+
+F_c^+=sec x+tan x
+
+=(1+sin x)/cos x,
+
+F_c^−=sec x−tan x
+
+=(1−sin x)/cos x.
+
+The standard tangent addition and subtraction identities give the displayed forms. ∎
+
+Corollary 1.VI.C1 — Principal reciprocal pairing is manifest [Q]
+
+The two half-angle pairs satisfy
+
+cot(x/2)tan(x/2)=1,
+
+and
+
+tan(π/4+x/2)tan(π/4−x/2)=1.
+
+Thus the reciprocal-conjugate theorem of 1.V appears directly in half-angle coordinates on the principal chart.
+

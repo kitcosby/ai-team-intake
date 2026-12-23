@@ -1,0 +1,58 @@
+0.IV — OBSTRUCTION THEOREM
+
+Theorem 0.IV.T1 — Automorphism Obstruction to Canonical Orientation
+
+Let U be an unoriented mathematical structure admitted by revised M0–M4, and let Or(U) = {o₊,o₋} be the two-element set of its possible orientations. Suppose there exists an automorphism r ∈ Aut(U) whose induced action exchanges the two orientations and has no fixed orientation:
+
+r·o₊ = o₋,
+
+r·o₋ = o₊.
+
+A canonical orientation selector constructed from U alone would be a rule C assigning C(U) ∈ Or(U) that is natural under automorphisms. For every g ∈ Aut(U), naturality requires
+
+C(U) = g·C(U),
+
+because g maps U to the same underlying structure U.
+
+Taking g = r gives
+
+C(U) = r·C(U).
+
+But r has no fixed point on Or(U), so r·C(U) ≠ C(U). This is a contradiction.
+
+Hence an unoriented structure that admits an orientation-reversing automorphism cannot canonically select one of its two orientations from its orientation-symmetric data alone.
+
+Application to T2
+
+For the underlying unoriented Euclidean two-channel plane, a reflection exchanges the two possible orientations. After one orientation is declared, the compatible orthogonal complex structure is J; reversing that orientation sends
+
+J ↔ −J.
+
+The underlying real linear and projective structure remains lawful. Moreover, the candidate central lifts examined in T2 can share the same projective quotient, so quotient data cannot restore the missing preferred sign.
+
+Application to T3
+
+For the continuous tetrahedral metric carrier, O(G) contains orientation-reversing isometries. Reversing an ordered frame changes the orientation sign while preserving the Gram metric. In the discrete-form layer, consistent reorientation changes incidence/cochain signs but preserves the boundary-of-boundary identities. Thus the geometric carrier likewise possesses lawful mirror realizations with no internally preferred member.
+
+Corollary 0.IV.C1 — Exact Scope of the Obstruction
+
+The obstruction applies only when the proposed selector is required to be intrinsic to the orientation-symmetric inherited structure. It does not apply after additional orientation-breaking data are supplied.
+
+Corollary 0.IV.C2 — Orientation-Sensitive Quantities Do Not Defeat the Theorem
+
+FlatWave signs, pseudoscalars, cross products, oriented volumes, J, axial quantities, and oriented cochains may change sign under reversal and therefore faithfully record relative orientation. Their ability to transform oddly is evidence that orientation is represented. It is not a canonical preference for one sign.
+
+Corollary 0.IV.C3 — No Universal Impossibility Claim
+
+The theorem does not say that mathematics can never select chirality. It says that a symmetric structure cannot canonically break its own exact orientation-reversal symmetry without additional asymmetric structure, a restricted candidate domain, a boundary/source condition, or a physical law that is itself not invariant under the reversal.
+
+Obstruction disposition
+
+The earlier vague “chirality obstruction” is replaced by this narrower theorem:
+
+REPRESENTATION OBSTRUCTION: retired.
+
+CANONICAL-PREFERENCE OBSTRUCTION FOR ORIENTATION-SYMMETRIC M0–M4 STRUCTURES: proved.
+
+PHYSICAL PARITY-VIOLATION QUESTION: deferred to the physics interface.
+

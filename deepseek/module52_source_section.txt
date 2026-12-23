@@ -1,0 +1,90 @@
+1.VIII.C — Coordinate gauge
+
+Definition 1.VIII.D9 — Coordinate-gauge equivalence
+
+Within Book 1, two representations belong to the same coordinate-gauge class when they are related on their realized images by an invertible change of representation preserving every mathematical structure declared relevant to the task.
+
+If only static reconstruction matters, bijectivity is enough.
+
+If topology matters, the coordinate change must be a homeomorphism.
+
+If smooth differential structure matters, it must be a diffeomorphism.
+
+The word gauge in this definition means representational freedom only. It is not a Yang–Mills gauge symmetry, does not introduce a gauge field, and does not imply local physical redundancy.
+
+Theorem 1.VIII.T3 — Coordinate-gauge invariance of intrinsic manifold dimension [Q]
+
+Let E(𝒮) and E'(𝒮) be smooth manifolds related by a diffeomorphism T. Then they have the same intrinsic manifold dimension.
+
+Proof.
+
+A diffeomorphism provides mutually inverse smooth local coordinate maps between neighborhoods. Its derivative is an invertible linear map between tangent spaces at corresponding points. Invertible linear maps preserve vector-space dimension, so corresponding tangent spaces have equal dimension. Therefore the manifolds have equal intrinsic dimension. ∎
+
+Corollary 1.VIII.C4 — Ambient component count is not intrinsic dimension
+
+A one-dimensional state manifold may be embedded in ℝ², ℝ³, ℝ⁴, or a higher-dimensional display space without acquiring additional intrinsic degrees of freedom.
+
+Conversely, reducing the number of displayed components by an invertible reparameterization does not reduce intrinsic dimension.
+
+1.VIII.D — The four-factor curve as the first internal example
+
+Definition 1.VIII.D10 — Four-factor representation on a quadrant [Q]
+
+Fix one open quadrant Q_k and define
+
+E_k:Q_k→ℝ⁴
+
+by
+
+E_k(x)=
+
+(F_s^+(x),F_s^−(x),F_c^+(x),F_c^−(x)).
+
+Theorem 1.VIII.T4 — Four displayed components, one intrinsic local dimension [Q]
+
+The image E_k(Q_k) is a one-dimensional smooth curve. The four displayed components do not represent four independent continuous state coordinates.
+
+Proof.
+
+By Corollary 1.VI.C6, F_s^+ is continuous and strictly monotone on Q_k and is therefore a valid local scalar coordinate there. Hence x can be reconstructed continuously from F_s^+ on that quadrant. Once x is known, all four displayed factors are determined by their definitions.
+
+Thus E_k is injective and its image is parameterized by one scalar. The half-angle formulas show smoothness and nonvanishing local derivative of the chosen scalar coordinate. Therefore the image is a one-dimensional smooth curve in ℝ⁴. ∎
+
+Corollary 1.VIII.C5 — Constraint count is representation-dependent, state dimension is not
+
+One representation may expose the one-dimensional family through one local scalar. Another may display four components together with reciprocal and cross-channel constraints. These presentations differ in visible constraint count and ambient dimension while representing the same one-dimensional local state family.
+
+Clarification 1.VIII.CL2 — One source parameter is not automatically one algebraic generator
+
+Theorem 1.VIII.T4 proves one intrinsic local dimension and one local coordinate. It does not yet prove that all four factors are rational functions of one selected factor under a specified algebraic operation class.
+
+That stronger generator-minimality question belongs to the named operator calculus of Book 2. Book 1 does not smuggle it backward from historical T0 results.
+
+1.VIII.E — Local scalar coordinates and global topology
+
+The existence of one local coordinate on every quadrant does not imply the existence of one globally valid Euclidean scalar coordinate for every complete phase space.
+
+Theorem 1.VIII.T5 — No continuous injective real scalar on a complete phase circle [C]
+
+There is no continuous injective map
+
+f:𝕋₂π→ℝ.
+
+The same statement holds for 𝕋π.
+
+Proof.
+
+Each quotient circle is compact, connected, and homeomorphic to S¹. Suppose a continuous injective f into ℝ existed. A continuous injection from a compact space into the Hausdorff line is a homeomorphism onto its image. The image would be a compact connected subset of ℝ and therefore a closed interval [a,b].
+
+Choose an interior point c∈(a,b) and let p be its unique preimage. Removing p from a circle leaves a connected space homeomorphic to an open interval, while removing c from [a,b] disconnects the interval into two nonempty pieces. A homeomorphism cannot change this connectedness property. Contradiction. ∎
+
+Corollary 1.VIII.C6 — One intrinsic dimension does not guarantee one global Euclidean scalar chart
+
+A complete circle has one continuous intrinsic dimension but requires either a cut, an omitted point, a periodic coordinate, multiple scalar charts, or a higher-dimensional constrained embedding if one demands global continuity and uniqueness.
+
+Corollary 1.VIII.C7 — Local generator and global representation questions are distinct
+
+A single scalar may be sufficient on every local chart while no single globally continuous injective real scalar exists on the complete space.
+
+There is no contradiction because the domains and continuity requirements differ.
+

@@ -1,0 +1,144 @@
+1.VII.G — Gluing as a quotient operation
+
+Definition 1.VII.D13 — Seam-gluing equivalence [S]
+
+On D̂ define an equivalence relation ∼_g by identifying exactly the two copies of each numerical seam:
+
+b̂_k^-∼_g b̂_k^+
+
+for every k∈ℤ,
+
+and making no further identifications.
+
+Theorem 1.VII.T10 — Gluing quotient recovers the lifted line [S]
+
+The quotient space
+
+D̂/∼_g
+
+is naturally homeomorphic to ℝ, with the induced map supplied by p.
+
+Proof.
+
+The projection p is continuous on each disjoint closed interval and is constant exactly on the pairs declared equivalent by ∼_g. It therefore factors through a bijection from D̂/∼_g to ℝ. Locally away from seams this map is the ordinary interval coordinate; at a glued seam it joins the adjacent closed half-neighborhoods into the usual real neighborhood. The induced bijection and its inverse are continuous, giving the natural homeomorphism. ∎
+
+Definition 1.VII.D14 — Continuous gluing criterion for scalar boundary data [S]
+
+A real-valued function given separately on adjacent closed-quadrant components descends continuously through the glued seam only if the two boundary values assigned to b̂_k^- and b̂_k^+ are equal. For a function originally defined only on the interiors, this requires equal finite one-sided limits.
+
+Theorem 1.VII.T11 — Channel gluing criterion [S]
+
+At a sine-zero seam, the cosine-channel factors can be glued continuously with common value 1, while the sine-channel factors cannot be glued as finite real-valued functions.
+
+At a cosine-zero seam, the sine-channel factors can be glued continuously with common value 1, while the cosine-channel factors cannot be glued as finite real-valued functions.
+
+Proof.
+
+Read the two split traces in Theorem 1.VII.T9. The regular channel has the same finite value 1 on both copies; the singular channel has mismatched traces 0 and +∞. ∎
+
+Corollary 1.VII.C10 — Gluing can discard directional information
+
+When b̂_k^- and b̂_k^+ are identified, any distinction carried solely by which split copy was occupied is lost unless it is stored in an additional label.
+
+This loss may be intentional. It is nevertheless a quotient operation and must be recorded as such.
+
+1.VII.H — Split boundary and smooth gluing solve different problems
+
+Theorem 1.VII.T12 — Separation–gluing distinction [S]
+
+The split-boundary construction and a smooth glued continuation are not competing descriptions of the same mathematical task.
+
+The split boundary is designed to retain distinct directional endpoint data.
+
+A glued continuation is designed to identify compatible directional copies so that a selected quantity becomes continuous through one common point.
+
+Therefore:
+
+1. split-boundary separation can preserve a zero-versus-pole role exchange that gluing would erase;
+
+2. gluing can produce a globally continuous representation for a seam-safe quantity whose two directional limits agree;
+
+3. a seam-safe glued composite need not induce a gluing of its singular constituents;
+
+4. neither construction supplies a physical rule mapping an incoming raw state to an outgoing raw state.
+
+Proof.
+
+Items 1–3 follow from the definitions and Theorems 1.VII.T9–T11. Item 4 follows because no physical dynamics, transition map, action, or projection contract has been introduced. ∎
+
+Negative Theorem 1.VII.N2 — No canonical raw crossing map from the boundary algebra
+
+The one-sided limits of the reciprocal factors do not uniquely determine a map from the exiting split state b̂_k^- to the entering split state b̂_k^+.
+
+Proof.
+
+The boundary data specify the two endpoint traces but contain no rule declaring how one endpoint is transformed into the other. Identification, reflection, reset, relabeling, continuation through another coordinate, termination, or any other crossing prescription would be additional structure. The mathematics of the traces alone selects none of them. ∎
+
+Corollary 1.VII.C11 — A reset can be representational without being physical
+
+If a later scalar chart represents one split copy by an endpoint near 1 and the next by an endpoint near 0, the resulting jump may be a consequence of the chosen chart and gluing convention. It is not automatically an event in the represented system.
+
+1.VII.I — Boundary taxonomy for the reconstructed theory
+
+The preceding results justify a precise vocabulary.
+
+Definition 1.VII.D15 — Common-domain seam
+
+A common-domain seam is any b_k∈Σ excluded from D because the complete four-factor family is not simultaneously finite there.
+
+Definition 1.VII.D16 — Channel-regular seam
+
+A seam is channel-regular for a selected factor when that factor extends smoothly through the seam on its own natural channel domain. In the present system, opposite-channel seams are channel-regular with value 1.
+
+Definition 1.VII.D17 — Channel-singular seam
+
+A seam is channel-singular for a selected factor when no finite continuous extension exists there. In the present reciprocal pairs, an own-channel seam exhibits a directional zero–pole exchange.
+
+Definition 1.VII.D18 — Chart boundary
+
+A chart boundary is a point introduced to delimit a chosen coordinate region. It need not be a singularity. The octant midpoints m_k are examples.
+
+Definition 1.VII.D19 — Split boundary
+
+A split boundary retains distinct copies of a common numerical boundary coordinate so that directional endpoint data remain separately represented.
+
+Definition 1.VII.D20 — Glued boundary
+
+A glued boundary identifies selected boundary copies by an explicit equivalence relation. Continuous descent of a selected scalar quantity additionally requires compatible finite boundary values.
+
+Corollary 1.VII.C12 — Boundary words are not interchangeable
+
+A common-domain seam, a singularity of one channel, a removable omission of another channel, an octant chart boundary, a split boundary copy, and a glued boundary point can refer to different mathematical structures even when they share the same numerical coordinate.
+
+Constitutional Rule 1.VII.R1 — State the object before stating the seam behavior
+
+Every later claim about “what happens at the seam” must identify:
+
+• which mathematical object is being discussed;
+
+• its declared domain;
+
+• whether the statement concerns a function value or a one-sided limit;
+
+• whether the boundary copies are split or glued;
+
+• whether any extension is continuous, smooth, or merely conventional;
+
+• and whether a physical crossing law has been separately introduced.
+
+Without those declarations, the phrase “at the seam” is under-specified.
+
+1.VII.J — Non-scope
+
+Nothing in this section derives passage, reflection, reset, collapse, rebirth, termination, finite transition width, hidden content, causal direction, or a physical seam duration.
+
+Nothing in a value +∞ in a boundary trace establishes infinite physical energy or any other physical divergence.
+
+Nothing in a zero boundary trace establishes annihilation, absence, vacuum, or disappearance.
+
+Nothing in gluing establishes that two physically distinct states are identical.
+
+Nothing in split-boundary separation establishes that two physical worlds or sectors exist.
+
+These are mathematical boundary constructions only.
+

@@ -1,0 +1,134 @@
+cxp(x)=tan(π/4+θ_c/2),
+
+crx(x)=tan(π/4−θ_c/2).
+
+Proof.
+
+Write x=nπ+θ_c with −π/2<θ_c<π/2. The cosine pair is π-periodic, and cos θ_c>0 throughout this interval. Therefore |sec θ_c|=sec θ_c, and the principal cosine half-angle identities apply on the entire reduced cosine chart. ∎
+
+Theorem 2.II.T6 — Exact cosine-channel range and inverse
+
+As θ_c increases through (−π/2,π/2),
+
+cxp=tan(π/4+θ_c/2)
+
+increases strictly from 0 to +∞, while
+
+crx=tan(π/4−θ_c/2)
+
+decreases strictly from +∞ to 0.
+
+If
+
+w=cxp(x)>0,
+
+then
+
+θ_c=2 arctan(w)−π/2.
+
+Equivalently,
+
+θ_c=π/2−2 arctan(crx).
+
+The value w=1 occurs exactly at θ_c=0, a sine-zero point regular for the cosine channel.
+
+2.II.E — Common-domain quadrant atlas
+
+The maximal channel charts overlap on D but use different natural cuts. For identities involving all four primitives at the same phase, the common-domain quadrant atlas remains the appropriate local language.
+
+Definition 2.II.D3 — Reduced quadrant coordinate [Q]
+
+For x∈Q_k, define
+
+ξ_k=x−kπ/2,
+
+so that
+
+0<ξ_k<π/2.
+
+Theorem 2.II.T7 — Named half-angle atlas on even quadrants [Q]
+
+If k is even and x∈Q_k, then
+
+srx=cot(ξ_k/2),
+
+sxp=tan(ξ_k/2),
+
+cxp=tan(π/4+ξ_k/2),
+
+crx=tan(π/4−ξ_k/2).
+
+Proof.
+
+Every even quadrant is a half-turn translate of Q_0, and all four primitives are π-periodic. Apply Theorems 2.II.T1–T2 to the reduced coordinate ξ_k. ∎
+
+Theorem 2.II.T8 — Named half-angle atlas on odd quadrants [Q]
+
+If k is odd and x∈Q_k, then
+
+srx=tan(π/4−ξ_k/2),
+
+sxp=tan(π/4+ξ_k/2),
+
+cxp=tan(ξ_k/2),
+
+crx=cot(ξ_k/2).
+
+Proof.
+
+An odd quadrant is obtained from an even quadrant by a quarter-turn. The Book 1 transport theorem sends the sine plus factor to the cosine minus factor, the sine minus factor to the cosine plus factor, the cosine plus factor to the sine minus factor, and the cosine minus factor to the sine plus factor. Substitution of the principal formulas gives the stated atlas. ∎
+
+Corollary 2.II.C3 — Two chart types, selected by ε [Q]
+
+The even-quadrant chart occurs exactly where
+
+ε=+1,
+
+and the odd-quadrant chart occurs exactly where
+
+ε=−1.
+
+Thus the product-sign branch ε selects which of the two transported half-angle packages applies on the common domain.
+
+2.II.F — Exact ranges on the common domain
+
+Theorem 2.II.T9 — Primitive range classification by ε [Q]
+
+On any quadrant with ε=+1,
+
+srx,cxp∈(1,+∞),
+
+sxp,crx∈(0,1).
+
+On any quadrant with ε=−1,
+
+srx,cxp∈(0,1),
+
+sxp,crx∈(1,+∞).
+
+Proof.
+
+Apply the monotonic ranges of the tangent and cotangent functions in Theorems 2.II.T7–T8. ∎
+
+Corollary 2.II.C4 — Branch sign from the primary range [D]
+
+For z=srx on D,
+
+ε=sgn(z−1).
+
+Likewise, for w=cxp on D,
+
+ε=sgn(w−1).
+
+Proof.
+
+Theorem 2.II.T9 gives z>1 and w>1 exactly on ε=+1 quadrants, while 0<z<1 and 0<w<1 exactly on ε=−1 quadrants. ∎
+
+Clarification 2.II.CL2 — This is not yet the FlatWave theorem
+
+The equality
+
+ε=sgn(srx−1)
+
+is a range theorem for the primitive half-angle coordinate. FlatWave has not yet been defined. A later section must independently derive FlatWave from the UNA and Saw layers before it may be identified with ε.
+

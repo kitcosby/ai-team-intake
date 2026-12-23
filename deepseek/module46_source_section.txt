@@ -1,0 +1,86 @@
+1.VII.B — One-sided boundary language
+
+Definition 1.VII.D3 — Left and right seam limits
+
+For a real or extended-real-valued function f defined on D, the symbols
+
+lim_{x→b_k^-} f(x)
+
+and
+
+lim_{x→b_k^+} f(x)
+
+denote approach to b_k from Q_{k−1} and Q_k respectively.
+
+The superscripts − and + record direction of approach on the lifted real line. They do not denote negative and positive function values.
+
+Theorem 1.VII.T3 — Sine-zero boundary profile [B]
+
+Let b_{2n}=nπ∈Σ_s. Then
+
+lim_{x→b_{2n}^-}F_s^+(x)=0,
+
+lim_{x→b_{2n}^-}F_s^−(x)=+∞,
+
+lim_{x→b_{2n}^+}F_s^+(x)=+∞,
+
+lim_{x→b_{2n}^+}F_s^−(x)=0.
+
+For the cosine channel,
+
+lim_{x→b_{2n}^-}F_c^+(x)
+
+=lim_{x→b_{2n}^+}F_c^+(x)=1,
+
+lim_{x→b_{2n}^-}F_c^−(x)
+
+=lim_{x→b_{2n}^+}F_c^−(x)=1.
+
+Proof.
+
+The left quadrant Q_{2n−1} is odd and the right quadrant Q_{2n} is even. Apply the one-sided range table of Corollary 1.VI.C5 to the right endpoint of the odd quadrant and the left endpoint of the even quadrant. ∎
+
+Theorem 1.VII.T4 — Cosine-zero boundary profile [B]
+
+Let b_{2n+1}=π/2+nπ∈Σ_c. Then
+
+lim_{x→b_{2n+1}^-}F_c^+(x)=+∞,
+
+lim_{x→b_{2n+1}^-}F_c^−(x)=0,
+
+lim_{x→b_{2n+1}^+}F_c^+(x)=0,
+
+lim_{x→b_{2n+1}^+}F_c^−(x)=+∞.
+
+For the sine channel,
+
+lim_{x→b_{2n+1}^-}F_s^+(x)
+
+=lim_{x→b_{2n+1}^+}F_s^+(x)=1,
+
+lim_{x→b_{2n+1}^-}F_s^−(x)
+
+=lim_{x→b_{2n+1}^+}F_s^−(x)=1.
+
+Proof.
+
+The left quadrant Q_{2n} is even and the right quadrant Q_{2n+1} is odd. Apply Corollary 1.VI.C5. ∎
+
+Corollary 1.VII.C3 — Own-channel zero–pole exchange [B]
+
+At a sine-zero seam, the sine reciprocal-conjugate pair exchanges the directional roles 0 and +∞.
+
+At a cosine-zero seam, the cosine reciprocal-conjugate pair exchanges the directional roles +∞ and 0.
+
+The reciprocal product remains exactly 1 at every interior point of D, but the seam boundary profile is not an ordinary real product 0·∞. No value of that indeterminate expression is assigned at the seam.
+
+Corollary 1.VII.C4 — No finite own-channel continuous extension
+
+Neither F_s^+ nor F_s^− admits a finite continuous extension across a sine-zero seam.
+
+Neither F_c^+ nor F_c^− admits a finite continuous extension across a cosine-zero seam.
+
+Proof.
+
+For each own-channel factor, one one-sided limit is finite zero and the other is +∞. Hence no common finite two-sided limit exists. ∎
+

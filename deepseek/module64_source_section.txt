@@ -1,0 +1,122 @@
+=(1−sin x)/cos x.
+
+Therefore
+
+cxp=tan(π/4+x/2),
+
+crx=tan(π/4−x/2). ∎
+
+Corollary 2.II.C1 — The primitive quartet is a reciprocal half-angle atlas [Q]
+
+On the principal chart, the four canonical functions are
+
+srx=cot(x/2),
+
+sxp=tan(x/2),
+
+cxp=tan(π/4+x/2),
+
+crx=tan(π/4−x/2).
+
+Thus each primitive is a tangent or cotangent of a half-angle coordinate, and each reciprocal partner is obtained by replacing a positive half-angle tangent by its cotangent complement.
+
+2.II.C — Maximal sine half-angle coordinate
+
+The principal sine formula extends naturally beyond the first quadrant because srx and sxp are π-periodic and remain finite at cosine-zero points.
+
+Definition 2.II.D1 — Reduced sine-channel phase
+
+For x∈D_s, let θ_s(x) be the unique representative of [x]_π lying in
+
+(0,π).
+
+Equivalently, θ_s is obtained from x by subtracting an integer multiple of π until the result lies strictly between 0 and π.
+
+Theorem 2.II.T3 — Global sine-channel half-angle form on D_s
+
+For every x∈D_s,
+
+srx(x)=cot(θ_s/2),
+
+sxp(x)=tan(θ_s/2).
+
+Proof.
+
+Write
+
+x=nπ+θ_s
+
+with n∈ℤ and 0<θ_s<π. Because the sine pair is π-periodic,
+
+srx(x)=srx(θ_s),
+
+sxp(x)=sxp(θ_s).
+
+On 0<θ_s<π, sin θ_s>0, so the absolute cosecant reduces lawfully to csc θ_s. The ordinary half-angle identities then give
+
+srx(θ_s)=cot(θ_s/2),
+
+sxp(θ_s)=tan(θ_s/2). ∎
+
+Theorem 2.II.T4 — Exact sine-channel range and bijection [D_s]
+
+The map
+
+srx:D_s/πℤ→ℝ_{>0}
+
+is bijective when D_s/πℤ is represented by θ_s∈(0,π).
+
+Equivalently, as θ_s increases from 0 to π,
+
+srx=cot(θ_s/2)
+
+decreases strictly from +∞ to 0, while
+
+sxp=tan(θ_s/2)
+
+increases strictly from 0 to +∞.
+
+The value 1 occurs exactly at
+
+θ_s=π/2,
+
+which is a cosine-zero point regular for the sine channel.
+
+Proof.
+
+The half-angle θ_s/2 ranges over (0,π/2). Cotangent is strictly decreasing from +∞ to 0 there, and tangent is its reciprocal, strictly increasing from 0 to +∞. Both equal 1 only at θ_s/2=π/4. ∎
+
+Corollary 2.II.C2 — Exact inverse sine-channel phase coordinate
+
+Let
+
+z=srx(x)>0.
+
+Then the phase modulo π is reconstructed uniquely by
+
+θ_s=2 arctan(1/z).
+
+Equivalently, since sxp=1/z,
+
+θ_s=2 arctan(sxp).
+
+Thus srx is a complete positive scalar coordinate for the punctured half-period phase circle 𝕋_π\{[0]_π}.
+
+Clarification 2.II.CL1 — Complete modulo π is not complete modulo 2π
+
+The coordinate z=srx reconstructs [x]_π, not [x]_{2π}. The two lifted phases x and x+π have the same z. Recovering the signed unit-circle point requires an additional half-turn branch label such as α=sgn(sin x), exactly as established in Book 1.
+
+2.II.D — Maximal cosine half-angle coordinate
+
+The cosine pair has an analogous maximal chart centered on the cosine-positive interval.
+
+Definition 2.II.D2 — Reduced cosine-channel phase
+
+For x∈D_c, let θ_c(x) be the unique representative of [x]_π lying in
+
+(−π/2,π/2).
+
+Theorem 2.II.T5 — Global cosine-channel half-angle form on D_c
+
+For every x∈D_c,
+

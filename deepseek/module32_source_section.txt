@@ -1,0 +1,72 @@
+1.IV.E — Why the absolute values cannot be dropped globally
+
+Theorem 1.IV.T11 — Exact conditions for removing one absolute value [D]
+
+On D,
+
+|csc x|=csc x
+
+if and only if α=+1, and
+
+|csc x|=−csc x
+
+if and only if α=−1.
+
+Likewise,
+
+|sec x|=sec x
+
+if and only if β=+1, and
+
+|sec x|=−sec x
+
+if and only if β=−1.
+
+Proof.
+
+The sign of csc x is the sign of sin x, namely α. Therefore csc x is positive exactly when α=+1. The cosine statement is identical. ∎
+
+Corollary 1.IV.C8 — Simultaneous signless simplification is quadrant-local
+
+The simultaneous replacements
+
+|csc x|→csc x,
+
+|sec x|→sec x
+
+are valid only where α=β=+1, namely on quadrants Q_{4m}.
+
+They are not valid on all of D and not even on every positive-ε quadrant.
+
+Negative Theorem 1.IV.N2 — Dropping the absolute values changes the global function
+
+The expressions
+
+|csc x|±cot x
+
+and
+
+csc x±cot x
+
+are not the same functions on D. Likewise,
+
+|sec x|±tan x
+
+and
+
+sec x±tan x
+
+are not the same functions on D.
+
+Proof.
+
+Choose any x with sin x<0. Then |csc x|=−csc x≠csc x, so the sine-channel expressions differ. Choose any x with cos x<0 for the cosine-channel case. Such points occur in D, for example x=5π/4 for negative sine and x=3π/4 for negative cosine. ∎
+
+Corollary 1.IV.C9 — A chart simplification must carry its chart
+
+Whenever a derivation replaces |csc x| or |sec x| by an unsigned reciprocal function, the theorem must record the sign condition or quadrant on which the replacement is valid. Omitting that condition is not a shorter proof of the global theorem; it is a change of domain.
+
+Constitutional Rule 1.IV.R1 — Absolute-value preservation
+
+The canonical global expressions retain |csc x| and |sec x|. A chartwise derivation may simplify them only after α and β, or an equivalent sign declaration, have been fixed. The global statement is recovered only by restoring the branch data or by supplying an independent branch-invariant proof.
+

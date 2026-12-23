@@ -1,0 +1,72 @@
+1.VI.F — Principal formulas are not global formulas
+
+Negative Theorem 1.VI.N1 — No unqualified global promotion of the principal half-angle package
+
+The four formulas of Theorems 1.VI.T1–T2, written directly in terms of the unreduced x, are not a valid single global chart on all of D.
+
+Proof.
+
+It is enough to exhibit one failure. At x=5π/4,
+
+F_s^+(5π/4)=|csc(5π/4)|+cot(5π/4)=√2+1.
+
+But
+
+cot((5π/4)/2)=cot(5π/8)=1−√2,
+
+which is negative and therefore cannot equal the positive factor F_s^+.
+
+Thus the principal formula F_s^+=cot(x/2) cannot be promoted from Q_0 to all of D without chart transport. ∎
+
+Corollary 1.VI.C8 — Chart transport, not absolute-value deletion, globalizes the half-angle description
+
+The lawful global statement is the atlas formed by Theorems 1.VI.T4–T5 together with the quadrant index or equivalent branch data. The principal formulas themselves remain [Q] statements.
+
+Constitutional Rule 1.VI.R1 — Half-angle chart discipline
+
+Whenever a half-angle identity is used downstream, its chart must be recoverable from the theorem statement or from already-declared branch data. A principal-chart identity may not be cited as a global identity merely because the underlying absolute-valued function is globally defined on D.
+
+1.VI.G — Relation to the π quotient
+
+Because only the parity of k affects the transported half-angle form and the four-factor family is π-periodic, the admissible part of 𝕋π requires exactly two open quadrant-chart types separated by the two seam classes [0]π and [π/2]π.
+
+The even-chart type carries ε=+1 and the odd-chart type carries ε=−1. The quotient therefore preserves the distinction required to choose the correct local half-angle chart even though it has discarded the additional half-turn branch encoded by the simultaneous reversal of α and β.
+
+This is consistent with the information hierarchy established in 1.II and 1.IV: the π quotient loses some branch information, but not the product-sign information needed for the reciprocal-factor ranges.
+
+1.VI.H — Non-scope
+
+Nothing in the half-angle representation establishes that the tangent coordinate is a physical amplitude, rapidity, probability odds, scale factor, or time variable.
+
+Nothing in the monotonicity theorem establishes a physical flow.
+
+Nothing in the octant ordering establishes a preferred physical channel.
+
+Nothing in the exact midpoint values √2±1 establishes a fundamental physical constant or calibration.
+
+The half-angle forms are coordinate identities in ordinary trigonometry. Their value here is structural: they make positivity, reciprocity, ranges, local invertibility, and chart transport transparent.
+
+Book 1, Section 1.VI — Closure ledger
+
+Inherited mathematics used: standard half-angle identities; tangent addition/subtraction identities; monotonicity of tan and cot on their ordinary intervals; π-periodicity; and the reciprocal-factor symmetry proved in 1.V.
+
+Source provenance: the principal positive chart, the four principal half-angle identities, the one-sided ranges, and the explicit warning that coordinate monotonicity is not dynamics are inherited from T0.II. The quadrant transport, parity atlas, exact midpoint theorem, and octant comparison ordering are re-derived here from those inherited results plus the already-proved Book 1 quarter-turn and half-turn symmetries.
+
+New Book 1 notation: ξ_k for the reduced quadrant coordinate and m_k for the quadrant midpoint.
+
+New R-specific mathematical axioms: 0.
+
+Physics imports: 0.
+
+Projection contracts: 0.
+
+Empirical calibrations: 0.
+
+Canonical R-operator names introduced: 0.
+
+Physical dominance or dynamics claims: 0.
+
+Proved in 1.VI: the principal half-angle forms; principal and global quadrant ranges; exact chart transport to every Q_k; the two parity-indexed half-angle chart types; uniform monotonicity on every quadrant; local injectivity of each reciprocal factor; exact midpoint values √2±ε; the octant comparison ordering; failure of unqualified global promotion of the principal chart; and compatibility of the two chart types with the π quotient.
+
+Certified handoff: 1.VII separates interior identities from boundary behavior. It formalizes one-sided limits, removable versus nonremovable singularities, continuous and smooth extension, gluing, and the split-boundary domain D̂ without inventing a physical seam-crossing law.
+

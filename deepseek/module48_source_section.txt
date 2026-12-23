@@ -1,0 +1,110 @@
+1.VII.E — The split-boundary domain
+
+The common domain D omits the seam points entirely. A different mathematical task is to retain the directional endpoint data of every quadrant without forcing the left and right copies of a seam to coincide.
+
+Definition 1.VII.D8 — Split-boundary domain [S]
+
+Define
+
+D̂=⨆_{k∈ℤ} Q̄_k,
+
+where each
+
+Q̄_k=[kπ/2,(k+1)π/2]
+
+is treated as a component disjoint from every other component, even when two components contain endpoints with the same numerical real coordinate.
+
+Definition 1.VII.D9 — Directional seam copies [S]
+
+For each seam coordinate b_k, write
+
+b̂_k^- 
+
+for the copy of b_k occurring as the right endpoint of Q̄_{k−1}, and
+
+b̂_k^+
+
+for the copy of b_k occurring as the left endpoint of Q̄_k.
+
+These are distinct points of D̂.
+
+Definition 1.VII.D10 — Coordinate projection [S]
+
+Define
+
+p:D̂→ℝ
+
+by sending every point in every closed-quadrant copy to its ordinary real coordinate.
+
+In particular,
+
+p(b̂_k^-)=p(b̂_k^+)=b_k.
+
+Theorem 1.VII.T7 — Projection fiber structure [S]
+
+The coordinate projection p is surjective. It is one-to-one over ℝ\Σ and exactly two-to-one over every seam b_k∈Σ:
+
+p^{-1}(b_k)={b̂_k^-,b̂_k^+}.
+
+Proof.
+
+Every nonseam real number lies in exactly one open quadrant and therefore has one copy in D̂. Every seam is the right endpoint of one closed-quadrant copy and the left endpoint of the next, giving exactly two copies. ∎
+
+Theorem 1.VII.T8 — Component compactness does not compactify the lifted line [S]
+
+Each component Q̄_k of D̂ is compact. The full split-boundary space D̂ is not compact.
+
+Proof.
+
+Each Q̄_k is a closed bounded interval and is therefore compact. The family {Q̄_k:k∈ℤ} is an open cover of the disjoint-union topology with no finite subcover, because each component is disjoint and nonempty. Hence D̂ is not compact. ∎
+
+Corollary 1.VII.C8 — Split boundary is bookkeeping, not a global compactification
+
+Adding directional copies of every seam closes each quadrant separately. It does not turn the infinite lifted phase line into one compact object.
+
+1.VII.F — Boundary traces on the split domain
+
+To record the zero–pole exchange without pretending that +∞ is an ordinary real value, it is useful to separate a boundary trace from a function value.
+
+Definition 1.VII.D11 — Extended nonnegative boundary codomain
+
+Write
+
+ℝ̄_+=[0,+∞]
+
+for the nonnegative extended real line used only to record finite nonnegative limits together with the symbol +∞.
+
+Definition 1.VII.D12 — Split boundary trace [S]
+
+For any positive function f on D having one-sided limits in ℝ̄_+ at every seam, define its split boundary trace by assigning to b̂_k^- the left limit at b_k and to b̂_k^+ the right limit at b_k.
+
+A boundary trace equal to +∞ is not a real-valued extension of f.
+
+Theorem 1.VII.T9 — Exact four-factor split traces [S]
+
+At a sine-zero seam b_{2n}, the ordered boundary traces
+
+(F_s^+,F_s^−,F_c^+,F_c^−)
+
+are
+
+at b̂_{2n}^-:  (0,+∞,1,1),
+
+at b̂_{2n}^+:  (+∞,0,1,1).
+
+At a cosine-zero seam b_{2n+1}, they are
+
+at b̂_{2n+1}^-:  (1,1,+∞,0),
+
+at b̂_{2n+1}^+:  (1,1,0,+∞).
+
+Proof.
+
+This is Theorems 1.VII.T3–T4 rewritten on the split-boundary copies. ∎
+
+Corollary 1.VII.C9 — The split boundary preserves directional role information
+
+The numerical seam coordinate b_k alone does not distinguish which member of the singular reciprocal pair tends to zero and which tends to +∞. The split copy b̂_k^- versus b̂_k^+ does.
+
+Thus split-boundary bookkeeping retains information that is lost when the two copies are identified.
+

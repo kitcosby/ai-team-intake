@@ -1,0 +1,94 @@
+1.II — PHASE SPACES: LIFTED LINE, 2π CIRCLE, AND THE π QUOTIENT
+
+1.II.A — The lifted phase line
+
+Book 1 begins phase analysis on the real line rather than on a quotient. This choice is mathematical, not physical. It permits ordinary derivatives, ordered intervals, one-sided limits, explicit seam locations, and translated representatives to be discussed without prematurely identifying distinct real numbers.
+
+Definition 1.II.D1 — Lifted phase
+
+The lifted phase coordinate is a real variable
+
+x ∈ ℝ,
+
+measured in radians whenever it appears as the argument of the ordinary trigonometric functions.
+
+The word “lifted” means only that translated representatives such as x, x+2π, and x−2π remain distinct as real numbers even when a later periodic quotient identifies them.
+
+Clarification 1.II.CL1 — Lifted phase is not physical time
+
+The order relation on ℝ and the availability of the derivative d/dx do not make x a physical clock. A physical traversal law would require a separately declared parameter and map into phase. Book 1 contains no such contract.
+
+Definition 1.II.D2 — Phase translations
+
+For every a∈ℝ, define
+
+τ_a:ℝ→ℝ,
+
+τ_a(x)=x+a.
+
+Theorem 1.II.T1 — Translation group law [R]
+
+For all a,b∈ℝ,
+
+τ_a∘τ_b=τ_{a+b},
+
+τ_0=id_ℝ,
+
+τ_a^{-1}=τ_{−a}.
+
+Proof.
+
+For every x∈ℝ,
+
+(τ_a∘τ_b)(x)=τ_a(x+b)=x+b+a=τ_{a+b}(x).
+
+The identity and inverse statements follow immediately. ∎
+
+Definition 1.II.D3 — Full-turn equivalence
+
+Two real phases x and y are full-turn equivalent when
+
+x−y∈2πℤ.
+
+Equivalently, x=y+2πn for some n∈ℤ.
+
+Theorem 1.II.T2 — Exact full-turn fiber of the ordinary unit-circle phase [R]
+
+For x,y∈ℝ,
+
+(cos x,sin x)=(cos y,sin y)
+
+if and only if
+
+x−y∈2πℤ.
+
+Proof.
+
+If x−y=2πn, ordinary trigonometric periodicity gives equality of both coordinates.
+
+Conversely, equality of both sine and cosine values means that the two angles determine the same point of the ordinary unit circle. Equality of the full ordered pair fixes the angle modulo one complete revolution, hence x≡y mod 2π. Therefore x−y∈2πℤ. ∎
+
+Corollary 1.II.C1 — Full-turn quotient
+
+The ordinary unit-circle phase is represented by the quotient
+
+𝕋₂π=ℝ/(2πℤ).
+
+The quotient class of x is written [x]₂π.
+
+Thus
+
+[x]₂π=[y]₂π
+
+if and only if
+
+x−y∈2πℤ.
+
+Clarification 1.II.CL2 — Quotient equality is not literal equality
+
+The statement
+
+[x]₂π=[x+2π]₂π
+
+does not assert x=x+2π as real numbers. It asserts equality of two equivalence classes after the quotient has intentionally forgotten the integer full-turn translation.
+

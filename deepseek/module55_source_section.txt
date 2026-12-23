@@ -1,0 +1,88 @@
+Physics imports: 0.
+
+Projection contracts: 0.
+
+Empirical calibrations: 0.
+
+Empirical prediction theorems imported from T1: 0.
+
+Proved in 1.VIII: non-equivalence of the four minimalities; exact reconstruction invariance under bijective reparameterization; coordinate-gauge preservation of intrinsic smooth dimension; one-dimensionality of the four-factor quadrant image despite four displayed components; the complete-circle obstruction to one global continuous injective real scalar; the exact task-factorization criterion for lossy compression; invariance of reconstruction fibers under invertible coordinate changes; the distinction between internal coordinate novelty and empirical novelty; the assumptions hidden beneath the phrase axiom-free; and the theorem that no representation is universally minimal across incompatible reconstruction tasks.
+
+Certified handoff: 1.IX freezes the complete Book 1 dependency graph, certifies the no-smuggling and no-domain-widening firewall, records every introduced symbol and status, and defines the exact airlock through which Book 2 may finally assign the canonical R-operator names to the already-proved reciprocal-conjugate factors.
+
+1.IX — DEPENDENCY GRAPH, NO-SMUGGLING RULE, AND BOOK 1 CERTIFICATION
+
+1.IX.A — Purpose of the terminal audit
+
+Book 1 has not attempted to construct the full R calculus. Its task has been narrower and prior: to determine exactly what mathematical structure is available before the canonical operator names, derived operator layers, physical interpretations, projection contracts, or empirical calibrations enter.
+
+The terminal section therefore does not add a new mathematical object. It audits the dependency chain already proved, freezes the domain and status rules that later books must inherit, and states the exact condition under which Book 2 may begin naming and extending the reciprocal-conjugate family.
+
+The audit has four questions:
+
+1. Does every theorem depend only on earlier admitted mathematics?
+
+2. Has any local, quotient, boundary, or split-boundary statement been silently promoted to a broader domain?
+
+3. Has any physical meaning, dimensional scale, empirical claim, or later-source result been used to support the Book 1 mathematics?
+
+4. Is the handoff to Book 2 definitional rather than axiomatic?
+
+The answers will be proved rather than assumed.
+
+1.IX.B — The Book 1 dependency chain
+
+Theorem 1.IX.T1 — Book 1 dependency-order theorem [R]
+
+The logical dependency chain of Book 1 is:
+
+inherited real arithmetic, analysis, topology, and ordinary trigonometry
+
+→ lifted phase and quotient spaces
+
+→ analytic seam set and common reciprocal-trigonometric domain
+
+→ quadrant and octant atlas
+
+→ branch-sign records and absolute-value envelopes
+
+→ positive reciprocal-conjugate factors
+
+→ half-angle charts, ranges, and chart transport
+
+→ one-sided boundary traces and channel-natural domains
+
+→ split-boundary and gluing grammar
+
+→ representation, compression, and minimality theorems
+
+→ terminal status and dependency audit.
+
+Every arrow is dependency-bearing. No later stage is required to prove an earlier stage.
+
+Proof.
+
+Section 1.I establishes the status grammar and domain discipline before any substantive construction.
+
+Section 1.II uses only the inherited real line, ordinary trigonometric periodicity, quotient sets, and normalized phase transformations.
+
+Section 1.III uses 1.II together with the natural domains and zero sets of the ordinary reciprocal trigonometric functions to define Σ, D, Q_k, and O_j.
+
+Section 1.IV uses 1.III and inherited sign/absolute-value mathematics to define α, β, and ε and to derive branch-explicit forms.
+
+Section 1.V uses 1.IV together with the inherited reciprocal Pythagorean identities to prove positivity, reciprocal conjugacy, symmetry transport, and π-periodicity of the unnamed factors.
+
+Section 1.VI uses 1.V plus standard half-angle identities to derive lawful local charts, ranges, monotonicity, midpoint values, and octant comparison ordering.
+
+Section 1.VII uses 1.VI plus inherited limit, continuity, topology, and quotient constructions to classify boundaries and define split and glued domains.
+
+Section 1.VIII uses the already-proved quotient, local-coordinate, boundary, and representation results together with standard topology and smooth-manifold facts to distinguish the four minimalities and prove coordinate/compression invariance results.
+
+No proof in this chain cites a later physical interpretation, calibration, or Book 2 definition. ∎
+
+Corollary 1.IX.C1 — No circular support
+
+No theorem of Book 1 is supported by a result whose validity depends on that theorem.
+
+In particular, no later operator name, derived operator identity, carrier construction, physical interpretation, or empirical application is needed to establish the pre-operator reciprocal mathematics.
+

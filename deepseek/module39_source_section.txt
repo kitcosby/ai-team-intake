@@ -1,0 +1,68 @@
+1.V.G — Internal redundancy of the four-factor display
+
+The reciprocal products show immediately that the four displayed entries are not four independent positive variables.
+
+Theorem 1.V.T10 — Pairwise algebraic dependence [D]
+
+Within each channel, either factor uniquely determines its conjugate by reciprocal inversion.
+
+Therefore the four-factor display contains at most two independent positive scalar values before cross-channel relations are considered.
+
+Proof.
+
+This is Corollary 1.V.C1 applied separately to the two channels. ∎
+
+Theorem 1.V.T11 — Trigonometric common-source constraint [D]
+
+The two positive plus factors are not freely specifiable as arbitrary independent positive numbers. They arise from one common phase x and therefore obey the compatibility conditions inherited from
+
+sin²x+cos²x=1,
+
+tan x·cot x=1,
+
+and the sign chart of 1.IV.
+
+Consequently the four-factor family is the image of a one-real-dimensional domain D under a four-component map. Its displayed dimension is four, but its source dimension is one.
+
+Proof.
+
+Each factor is explicitly a deterministic function of the single real input x on D. Hence the image of the map
+
+x↦(F_s^+,F_s^−,F_c^+,F_c^−)
+
+is parameterized by one real variable on each connected component. The reciprocal identities further constrain the image algebraically. ∎
+
+Clarification 1.V.CL2 — One-dimensional source does not yet prove a globally injective generator
+
+Theorem 1.V.T11 establishes a one-parameter source, not yet a global one-scalar coordinate theorem. Injectivity, chart reconstruction, ranges, and half-angle parameterizations require additional analysis. Those are developed in 1.VI and, with the canonical operator names, in Book 2.
+
+1.V.H — Neutral handoff to Book 2
+
+The mathematics established so far is entirely independent of the historical names assigned to the four factors. We have proved that the family consists of four positive, π-periodic, mutually paired reciprocal-conjugate functions on D with exact reflection, complementary, and quarter-turn exchange laws.
+
+Nothing in these proofs depends on the words Sininverx, Sinexpon, Cosinexpon, or Cosinverx. Those names may therefore be introduced in Book 2 as canonical labels for already-defined mathematical objects rather than as additional axioms.
+
+Theorem 1.V.T12 — Naming neutrality [D]
+
+Assigning distinct labels to F_s^+, F_s^−, F_c^+, and F_c^− does not alter their positivity, reciprocal products, domains, periods, ranges, or transformation laws.
+
+Proof.
+
+The properties proved in 1.V.T1–1.V.T11 depend only on the defining expressions and inherited trigonometric identities. A one-to-one relabeling changes notation, not the objects denoted. ∎
+
+Corollary 1.V.C10 — Exact Book 1 / Book 2 boundary
+
+Book 1 establishes the reciprocal-conjugate mathematics. Book 2 begins by assigning the canonical R-operator names to these four factors and then develops the named operator calculus. No new mathematical axiom is required at the naming step.
+
+1.V.I — Non-scope
+
+The positivity of the four factors does not make them probabilities, amplitudes, energies, populations, concentrations, weights, or physical rates.
+
+Their reciprocal pairing does not by itself imply creation/annihilation, expansion/contraction, supply/demand, forward/backward time, particle/antiparticle duality, or any dynamical reciprocity.
+
+Their π-periodicity does not prove that nature identifies half-turn-separated states.
+
+Their quarter-turn permutation does not prove a physical four-state cycle.
+
+These interpretations remain outside Book 1 unless and until a later projection contract or physical law supplies them.
+

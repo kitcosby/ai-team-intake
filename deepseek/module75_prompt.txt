@@ -1,0 +1,64 @@
+You are producing a claim-manifest intake for one section of a mathematics manuscript (R Theory — Volume I, Book 2). Produce ONLY a manifest in JSON Lines format (one JSON object per line), plus a brief tally line after it. Do not claim to have run any verification — you are authoring a manifest only.
+
+IDs: vol1-b2-2IVB-c<N>, sequential starting at c1, in source order.
+
+Keys — exactly these, in this order, for every row: id, claim, source_span, scope, rationale, dependencies, verification_job, label
+
+Rules:
+- claim: verbatim text from the source section below (normalized line-joins only; no paraphrase, no truncation). Reproduce math glyphs codepoint-exactly (this section includes: ι_d, π, − (minus sign U+2212 where the source has it), ∎). Preserve the canonical UNA order exactly: urx = srx − crx and uxp = cxp − sxp; the reversed order sxp − cxp appears only as the retired reversed difference (equal to the negative), never as the canonical definition.
+- source_span: the heading text of the subsection the row belongs to only — no line numbers.
+- label: one of PROVED / CHECKED / ASSERTED / INCOMPLETE / STANDARD / DEFINITION / null. IMPORTANT lane rule: wording in the source such as "Theorem", "Proof", or "certified" still gets ASSERTED in this manifest — never PROVED or CHECKED. Structural headings are rows with label null (claim = the heading text). Genuine definitional / notation-introducing statements are DEFINITION.
+- scope: state the exact scope stated in the source; do not widen any claim beyond what the source states. Theorem 2.IV.T1 and Corollary 2.IV.C1 must keep their exact stated scope (complementary reflection ι_d(x)=π/2−x).
+- rationale: short; record any source status wording (e.g. "Theorem" / "Proof" in source) here, without upgrading the label.
+- dependencies: a list of row ids from this manifest only (e.g. ["vol1-b2-2IVB-c1"]) — row ids only, no prose references; empty list if none.
+- verification_job: a short proposed check for that row (proposed only; do not claim it ran).
+- Cover the section completely to its boundary: the §2.IV.B opening prose paragraph, Theorem 2.IV.T1 with its full proof (including the Theorem 2.III.T5 premises and both exchange derivations), and Corollary 2.IV.C1 with both of its sentences.
+- Output the JSONL as a downloadable / code block so it can be saved as a file, then one tally line counting rows by label.
+
+SOURCE SECTION (verbatim, Book 2 §2.IV.B, incl. Theorem 2.IV.T1):
+
+2.IV.B — Why the two difference orders are paired
+
+The primitive symmetry orbit already suggests the canonical arrangement. Under complementary reflection, positive-tangential sine and cosine primitives exchange, and their reciprocal partners exchange. The two UNA differences should therefore exchange with each other rather than exchange with one another’s negatives.
+
+Theorem 2.IV.T1 — Complementary exchange fixes the paired UNA order [D]
+
+Under ι_d(x)=π/2−x,
+
+urx(ι_d x)=uxp(x),
+
+uxp(ι_d x)=urx(x).
+
+Proof.
+
+From Theorem 2.III.T5,
+
+srx(ι_d x)=cxp(x),
+
+crx(ι_d x)=sxp(x).
+
+Therefore
+
+urx(ι_d x)
+
+=srx(ι_d x)−crx(ι_d x)
+
+=cxp(x)−sxp(x)
+
+=uxp(x).
+
+Likewise,
+
+uxp(ι_d x)
+
+=cxp(ι_d x)−sxp(ι_d x)
+
+=srx(x)−crx(x)
+
+=urx(x). ∎
+
+Corollary 2.IV.C1 — The retired reversed difference breaks complementary exchange
+
+If one instead defines the second displayed difference by sxp−cxp, then complementary reflection sends urx to the negative of that quantity rather than to the quantity itself.
+
+Thus the reversed sign destroys the direct channel-exchange symmetry of the UNA pair.

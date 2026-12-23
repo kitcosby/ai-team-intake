@@ -1,0 +1,106 @@
+sxp(x)=srx(−x),
+
+cxp(x)=srx(π/2−x),
+
+crx(x)=srx(x+π/2).
+
+Equivalently,
+
+𝒫(x)
+
+=
+
+(srx(x),
+
+srx(−x),
+
+srx(π/2−x),
+
+srx(x+π/2)).
+
+Proof.
+
+The second identity is Theorem 2.III.T1, the third is Theorem 2.III.T5, and the fourth is Theorem 2.III.T2. ∎
+
+Corollary 2.III.C8 — Primitive quartet is a symmetry atlas of one named master function
+
+Every primitive name can be reached from srx by a normalized phase symmetry. Thus the four named primitives are not four unrelated functional species. They are four symmetry-related presentations of one reciprocal half-angle family.
+
+Negative Theorem 2.III.N1 — Orbit equivalence is not same-phase algebraic reduction
+
+The symmetry-orbit theorem does not yet prove that cxp(x) is an algebraic function of srx(x) at the same phase x.
+
+Proof.
+
+The orbit identity gives
+
+cxp(x)=srx(π/2−x),
+
+which relates values at different arguments. A same-phase reduction would require an explicit formula of the form
+
+cxp(x)=F(srx(x), branch data)
+
+with both sides evaluated at x. No such cross-family algebraic formula has yet been derived in the revised Book 2 dependency order. That result is reserved for the Möbius climax. ∎
+
+Corollary 2.III.C9 — Symmetry orbit and generator closure are distinct achievements
+
+The present section proves that one function under transformed arguments generates the primitive labels as an orbit.
+
+The later Möbius section must prove something stronger: one scalar value at one phase determines the other primitive values at that same phase.
+
+2.III.G — Induced permutation group
+
+The three nontrivial primitive permutations established above are
+
+reflection:
+
+(srx sxp)(cxp crx),
+
+quarter-turn:
+
+(srx crx)(sxp cxp),
+
+complementary reflection:
+
+(srx cxp)(sxp crx).
+
+Theorem 2.III.T7 — Klein-four primitive symmetry group [D]
+
+Together with the identity permutation, these three transformations form a four-element group isomorphic to the Klein four group V₄.
+
+Proof.
+
+Each of the three nonidentity permutations is a product of two disjoint transpositions and therefore has order two.
+
+Composing reflection with quarter-turn gives complementary reflection. For example,
+
+srx
+
+→ under reflection sxp
+
+→ under quarter-turn cxp,
+
+which is exactly the complementary-reflection image of srx. The same check holds for the remaining primitive labels.
+
+The three nonidentity permutations commute, and the product of any two distinct nonidentity elements is the third. These are the defining multiplication properties of V₄. ∎
+
+Corollary 2.III.C10 — The V₄ action is transitive on the primitive quartet
+
+Starting from srx, the four group elements reach
+
+srx,
+
+sxp,
+
+cxp,
+
+crx
+
+exactly once. Hence the action on the four primitive labels is transitive and, at the label level, regular.
+
+Corollary 2.III.C11 — The primitive representation factors through half-period symmetry
+
+The V₄ action is the natural finite symmetry seen after half-turn invariance has collapsed the order-four quarter-turn of the 2π circle to an order-two action on the primitive representation.
+
+The primitive symmetry group therefore records the symmetries visible to this representation, not the full transformation group of the lifted phase line.
+

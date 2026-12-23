@@ -1,0 +1,138 @@
+1.IX.H — What Book 1 has not established
+
+Negative Theorem 1.IX.N1 — Book 1 physical nonclosure [E]
+
+Book 1 does not derive or instantiate:
+
+• physical time;
+
+• an equation of motion or action principle;
+
+• probability or the Born rule;
+
+• a quantum state space;
+
+• spin or fermionic statistics;
+
+• electric charge or gauge fields;
+
+• parity violation or preferred physical chirality;
+
+• spacetime dimension, Lorentz signature, or a metric field;
+
+• curvature or gravitation;
+
+• mass, frequency, or dimensional calibration;
+
+• thermodynamic entropy or an arrow of time;
+
+• cosmological dynamics;
+
+• a physical seam-crossing law;
+
+• or an empirical prediction.
+
+Proof.
+
+None of the projection contracts, physical state spaces, actions, dimensional scales, measurement rules, fields, calibrations, uncertainty models, or observation protocols required for those claims has been introduced. ∎
+
+Corollary 1.IX.C12 — Mathematical closure is not physical closure
+
+Book 1 may close mathematically while the physical-debt ledger remains almost entirely open.
+
+The absence of a physical conclusion is not a defect in the proof chain; it is the consequence of enforcing the layer boundary.
+
+1.IX.I — Book 1 axiom and import certification
+
+Theorem 1.IX.T7 — Zero new Projection-specific mathematical axioms in Book 1 [R]
+
+Relative to the inherited mathematical background admitted by the revised constitution, Book 1 introduces zero independent Projection-specific mathematical axioms.
+
+Proof.
+
+The book consists of inherited declarations, definitions, notation conventions, quotient constructions, exact consequences of ordinary trigonometry and analysis, representation theorems, extension theorems, and obstruction theorems. No independent proposition has been admitted as a new mathematical axiom. ∎
+
+Corollary 1.IX.C13 — Axiom-free does not mean assumption-free
+
+Book 1 depends on inherited real mathematics and on the revised project constitution. Its zero count refers only to new Projection-specific mathematical axioms.
+
+Theorem 1.IX.T8 — Zero external imports in Book 1 [R]
+
+Book 1 contains:
+
+zero physics imports;
+
+zero instantiated projection contracts;
+
+zero empirical calibrations;
+
+zero fitted parameters;
+
+zero dimensional constants;
+
+zero physical state-space postulates;
+
+and zero empirical prediction claims.
+
+Proof.
+
+The section closure ledgers record these counts independently, and no later section changes them. ∎
+
+1.IX.J — Exact airlock into Book 2
+
+The first Projection-specific act of Book 2 is permitted to be definitional because the underlying mathematical factors already exist and their core properties have already been proved.
+
+Theorem 1.IX.T9 — Pre-naming sufficiency theorem [D]
+
+Before Book 2 begins, the four neutral functions F_s^+, F_s^−, F_c^+, and F_c^− already possess, as theorems rather than axioms:
+
+• explicit formulas;
+
+• domain declarations;
+
+• strict positivity;
+
+• exact reciprocal products;
+
+• exact reciprocal inversion;
+
+• branch-explicit forms;
+
+• reflection and complementary exchange laws;
+
+• quarter-turn transport;
+
+• π-periodicity;
+
+• half-angle chart formulas;
+
+• range and monotonicity theorems;
+
+• boundary traces;
+
+• and exact representation limits.
+
+Therefore assigning canonical names to these four existing functions adds notation but adds no new mathematical proposition.
+
+Proof.
+
+Each listed property was proved in Sections 1.IV–1.VII before the naming step. A one-to-one assignment of names to already-defined functions changes the vocabulary used to reference them, not their formulas or truth conditions. ∎
+
+Corollary 1.IX.C14 — Reciprocal pairing may not be reintroduced as an axiom
+
+Once Book 2 names the four functions, their reciprocal relations remain inherited theorems from Book 1. They are not independent declarations to be assumed again.
+
+Corollary 1.IX.C15 — Absolute values survive the airlock
+
+The canonical Book 2 definitions must inherit the global absolute-valued formulas proved here. Any signless form remains chart-local unless its branch conditions are explicitly carried.
+
+Corollary 1.IX.C16 — The π quotient survives the airlock as a proved representation fact
+
+Because the four factors are already proved π-periodic, Book 2 may use the half-period quotient as their natural static quotient representation. It may not infer from that fact alone that physical states separated by π are identical.
+
+Corollary 1.IX.C17 — The sign convention of later derived differences is not fixed by the present reciprocal pairs
+
+Book 1 has proved the four primitive reciprocal factors and their transformations. It has not yet defined later differences, sums, saw coordinates, FlatWave, carrier quantities, or derived operator signs. Those definitions must enter Book 2 in dependency order and be audited independently.
+
+This prevents historical sign errors in derived layers from being smuggled backward into the primitive mathematics.
+

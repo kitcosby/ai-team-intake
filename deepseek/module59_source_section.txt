@@ -1,0 +1,80 @@
+1.IX.K — Book 1 closure theorem
+
+Theorem 1.IX.T10 — Foundational closure of Book 1 [R]
+
+Book 1 is closed.
+
+Its mathematical constitution is sufficient for the named reciprocal-operator calculus to begin, and no unresolved Book 1 question prevents the naming step.
+
+The closure is limited to the mathematical tasks actually undertaken. It does not close the later questions of global named-operator generation, derived operator sign conventions, bounded transfer, seam-safe carrier construction, physical interpretation, spacetime, quantum mechanics, field theory, calibration, or empirical adequacy.
+
+Proof.
+
+The dependency graph is acyclic by Theorem 1.IX.T1. Domain promotion is controlled by Theorem 1.IX.T2. The no-smuggling theorem closes the principal category errors. Source provenance is certified by Theorem 1.IX.T4. Symbol usage is certified by Theorem 1.IX.T5. The positive mathematical content is collected in Theorem 1.IX.T6, while the physical nonclosure is explicit in Negative Theorem 1.IX.N1. The axiom and import counts are certified by Theorems 1.IX.T7–T8. Finally, Theorem 1.IX.T9 proves that the next act may be purely definitional. Therefore the Book 1 task is complete. ∎
+
+Book 1 — Final certification ledger
+
+Dependency ledger. Closed and acyclic through 1.IX.
+
+Definition ledger. Every active Book 1 symbol is defined in the Legend of Symbols and in the body before theorem-level use, or explicitly marked reserved.
+
+Domain ledger. [R], [D], [Q], [O], [B], [S], and [E] remain noninterchangeable. No narrower result is silently widened.
+
+Branch ledger. α, β, ε, quadrant indices, quotient fibers, and split-boundary side labels are retained whenever required by the reconstruction task.
+
+Absolute-value ledger. Global reciprocal formulas retain |csc x| and |sec x|. Signless simplifications remain chart-qualified.
+
+Quotient ledger. 𝕋₂π and 𝕋π are mathematically distinct. The π quotient discards the half-turn branch but retains the product-sign distinction needed by the four-factor family.
+
+Boundary ledger. Common-domain seams, channel-regular seams, channel-singular seams, chart boundaries, split copies, and glued points remain distinct categories.
+
+Representation ledger. Display dimension, generator count, intrinsic dimension, global chart count, and task-relative sufficiency are not conflated.
+
+Source ledger. Revised Book 1 depends on the admitted Book 0 framework, standard background mathematics, and claim-level pre-operator re-derivation. No post-T3 source is a premise.
+
+Axiom ledger. Zero new Projection-specific mathematical axioms.
+
+Ansatz ledger. Zero application ansätze.
+
+Projection-contract ledger. None instantiated.
+
+Physics-import ledger. None.
+
+Calibration ledger. None.
+
+Empirical-prediction ledger. None.
+
+Negative-result ledger. The book cannot recover information discarded by quotient or compression; cannot globalize chart formulas without branch transport; cannot regularize singular constituents through a smooth composite; cannot derive a physical seam law; cannot infer intrinsic dimension from displayed component count; cannot obtain one global continuous injective real coordinate on a complete circle; and cannot cross from mathematical structure into physics by resemblance.
+
+Promotion ledger. Positivity, reciprocal pairing, π-periodicity, chart transport, boundary classification, split/gluing grammar, and representation minimality are theorem-level results available before canonical operator naming.
+
+Book 1 status: CLOSED.
+
+Transition to Book 2 — Canonical R-Operator Calculus
+
+Book 2 begins at the exact point where Book 1 stops. It may now assign the canonical R names to the four proved reciprocal-conjugate factors. The naming act will be recorded as a definition, not an axiom. Immediately afterward, Book 2 must restate the inherited global formulas, domains, reciprocal pairing, and absolute-value requirements before constructing any derived differences, partitions, transition functions, or carriers.
+
+The first Book 2 audit question is therefore not whether the four factors exist. That is closed. The question is what follows once those four existing factors are given their canonical Projection names and allowed to generate the named operator calculus.
+
+End of Book 1
+
+BOOK 2 — CANONICAL R-OPERATOR CALCULUS
+
+Purpose
+
+Book 1 established the reciprocal-trigonometric mathematical constitution before any canonical R-operator name was allowed to carry mathematical weight. Book 2 begins at that airlock. Its first act is definitional: it assigns the canonical names srx, sxp, cxp, and crx to four positive reciprocal-conjugate functions whose absolute-value structure, branch behavior, reciprocal products, chart transport, and boundary grammar have already been proved.
+
+The book is organized around three theorem-level climaxes.
+
+First climax — Double-angle closure. The half-angle primitive coordinates are recombined through the UNA differences until the apparently asymmetric reciprocal system collapses to the exact double-angle identity
+
+urx+uxp=4/sin 2x.
+
+Second climax — FlatWave. The reciprocal UNA partition then collapses further to a binary mathematical character,
+
+FlatWave=sgn(sin 2x)∈{−1,+1}.
+
+Third climax — Möbius reduction. The FlatWave sign becomes the discrete branch datum in the same-phase cross-family relation, yielding a Möbius involution between the sine and cosine primary coordinates and, ultimately, an exact one-generator theorem.
+
+The narrative order is therefore deliberate:
+

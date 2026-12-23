@@ -1,0 +1,100 @@
+1.VIII.H — Coordinate change and empirical novelty
+
+Book 1 can prove an internal invariance theorem but cannot yet prove an empirical one, because no external readout or observation protocol has entered.
+
+Theorem 1.VIII.T8 — Internal coordinate-change theorem [D]
+
+Let E and E'=T∘E be information-equivalent internal representations with T invertible on E(𝒮). Then replacing E by E' changes only the internal coordinate description; it creates no new internal state distinction and removes none.
+
+Proof.
+
+This is Theorems 1.VIII.T2 and 1.VIII.T7. ∎
+
+Clarification 1.VIII.CL3 — The empirical corollary is downstream
+
+To conclude that two coordinate descriptions make the same external prediction, one must also transform the external readout consistently. That theorem requires the projection/readout layer and is not a premise of Book 1.
+
+Historical T1 later proves exactly this stronger statement: a structural coordinate isomorphism leaves predictions unchanged when the readout is composed with the inverse coordinate transformation. Book 1 records that result only as provenance for the boundary, not as an imported physical theorem.
+
+Negative Theorem 1.VIII.N2 — Coordinate novelty is not empirical novelty
+
+A new plot shape, linearization, logarithmic form, half-angle form, Möbius form, higher-dimensional embedding, or lower-dimensional coordinate description does not by itself establish a new empirical prediction.
+
+Proof.
+
+Book 1 contains no empirical output map at all. Moreover, when the new form is invertibly related to the old internal representation, Theorem 1.VIII.T8 shows that no new internal state distinction has been created. Any empirical novelty claim therefore requires additional external structure and a non-equivalent prediction after that structure is declared. ∎
+
+1.VIII.I — Axiomatic and interpretive audits
+
+Theorem 1.VIII.T9 — Axiom-free does not mean assumption-free [R]
+
+The absence of new Projection-specific mathematical axioms in Book 1 does not mean that Book 1 is derived from nothing.
+
+Proof.
+
+Every section uses inherited real arithmetic, trigonometry, analysis, topology, and the frozen source declarations established in Book 0. These inherited foundations are assumptions of the mathematical setting even though they are not new Projection-specific axioms. ∎
+
+Theorem 1.VIII.T10 — Mathematical closure does not imply physical closure [E]
+
+Exact identities, coordinate reconstructions, boundary theorems, quotient theorems, and representation invariants do not by themselves establish a physical ontology or empirical model.
+
+Proof.
+
+A physical application requires at minimum a declared connection from external instances to internal states and from internal structure to external observables, together with units or calibrations when dimensional quantities are claimed. No such external record has entered Book 1. Therefore physical closure does not follow from mathematical closure. ∎
+
+Corollary 1.VIII.C12 — Zero interpretation is a boundary condition, not a physical accomplishment
+
+Book 1’s zero physics imports and zero projection contracts certify that its mathematical claims are not being supported by hidden physical assumptions. They do not establish that the mathematics describes nature.
+
+1.VIII.J — Minimality is always relative to a reconstruction task
+
+Theorem 1.VIII.T11 — No universally minimal representation [D]
+
+There need not exist one representation that is simultaneously minimal in display size, globally continuous, globally injective, branch-complete, seam-safe, algebraically simple, numerically well conditioned, and optimal for every task.
+
+Proof.
+
+These requirements can conflict. The circle obstruction of Theorem 1.VIII.T5 shows that one globally continuous injective real scalar is impossible for a complete phase circle even though local scalar charts exist. The quotient results of 1.II show that a smaller π-periodic representation loses the half-turn branch. The split-boundary results of 1.VII preserve directional information by duplicating boundary points, while gluing reduces that display by intentionally identifying them. Thus minimizing one representational burden can increase another or discard information relevant to another task. ∎
+
+Corollary 1.VIII.C13 — Minimal representation package must name the task
+
+Any later statement that a coordinate, generator, pair, quotient, or atlas is “minimal” must state what must be reconstructed and which properties—continuity, injectivity, branch resolution, seam resolution, history, or external readout—are required.
+
+Constitutional Rule 1.VIII.R1 — Minimality qualifier
+
+The reconstructed theory shall not use the unqualified phrase “the minimal representation” when different tasks admit different minimal packages.
+
+Constitutional Rule 1.VIII.R2 — Coordinate-gauge firewall
+
+Invertibly related internal coordinates are to be treated as alternative representations of the same internal mathematical distinctions unless an additional structure makes the coordinate choice itself meaningful.
+
+Constitutional Rule 1.VIII.R3 — Compression ledger
+
+Every noninjective quotient, normalization, projection, or compression must state which distinctions its fibers identify and which declared tasks still factor through the compressed representation.
+
+1.VIII.K — Non-scope
+
+Nothing in coordinate-gauge equivalence establishes gauge theory.
+
+Nothing in one-dimensional intrinsic state structure establishes one-dimensional physical space, one physical field, one quantum degree of freedom, or one dynamical variable.
+
+Nothing in a four-component display establishes four spacetime dimensions or four independent physical channels.
+
+Nothing in a constrained two-component display establishes a qubit.
+
+Nothing in local one-generator reconstruction establishes a globally single-chart topology.
+
+Nothing in invertible coordinate equivalence establishes empirical novelty.
+
+These are precisely the category errors the four-minimality audit is designed to prevent.
+
+Book 1, Section 1.VIII — Closure ledger
+
+Inherited mathematics used: sets and maps; injectivity and bijectivity; quotient fibers; continuity, homeomorphism, and diffeomorphism; tangent-space dimension; compactness and connectedness of the circle; and the Book 1 domain, quotient, local-coordinate, and split-boundary results already proved.
+
+Source provenance: T0.VI supplies the canonical distinction among display, generator, axiomatic, and interpretive minimality and the warning that one local generator does not imply one global seam-safe scalar. T0.IV supplies the historical scalar-obstruction example. T1.I later supplies the stronger external theorem that bijective structural coordinate changes preserve predictions when the readout is transformed consistently. Book 1 re-derives only the internal mathematical invariance and task-factorization results; no T1 projection contract, empirical readout, calibration, or physical conclusion is imported.
+
+New Book 1 symbols: 𝒮 for an abstract state set; E and E' for representation maps; Z and Z' for representation spaces or images; T for an invertible representation change; χ for a compression map; u for a mathematical task map; and ū for its factored downstream form.
+
+New R-specific mathematical axioms: 0.
+

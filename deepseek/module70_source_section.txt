@@ -1,0 +1,98 @@
+2.III.D — Half-turn invariance and the π quotient
+
+Theorem 2.III.T3 — Primitive half-turn invariance [D]
+
+For every primitive f∈𝒫 and every x in its natural domain,
+
+f(x+π)=f(x).
+
+In particular, on D,
+
+𝒫(x+π)=𝒫(x).
+
+Proof.
+
+Tangent and cotangent are π-periodic. Under x↦x+π, secant and cosecant reverse sign, but their absolute values do not. Therefore each canonical primitive definition is unchanged. ∎
+
+Corollary 2.III.C5 — Primitive descent to 𝕋_π
+
+Every primitive factors through the half-period quotient. The full quartet therefore defines a well-defined map on the admissible part of 𝕋_π.
+
+Corollary 2.III.C6 — No primitive recovery of the half-turn branch
+
+The quartet cannot distinguish x from x+π. Hence no deterministic function of
+
+srx,sxp,cxp,crx
+
+alone can recover [x]_{2π} for all x∈D.
+
+This remains true regardless of how many derived quantities are later computed deterministically from the quartet.
+
+Theorem 2.III.T4 — Induced quarter-turn has order two on the primitive representation [D]
+
+Although τ_{π/2} has order four on the 2π phase circle, its action on the primitive quartet has order two:
+
+𝒫(x+π)=𝒫(x).
+
+Equivalently, applying the quarter-turn permutation twice restores every primitive label.
+
+Proof.
+
+Two quarter-turns equal the half-turn τ_π, and Theorem 2.III.T3 shows that τ_π acts trivially on every primitive. ∎
+
+Clarification 2.III.CL1 — Phase-transform order and representation order are different
+
+The phase transformation τ_{π/2} is not itself an involution on 𝕋_{2π}. Only its induced action after the primitive system has forgotten the half-turn branch is involutive.
+
+This is an exact example of Book 1’s representation firewall: a representation may have a smaller effective symmetry order because it has already quotiented away information.
+
+2.III.E — Complementary reflection exchanges channels without conjugation
+
+Theorem 2.III.T5 — Complementary-reflection action [D]
+
+For every x∈D,
+
+srx(π/2−x)=cxp(x),
+
+sxp(π/2−x)=crx(x),
+
+cxp(π/2−x)=srx(x),
+
+crx(π/2−x)=sxp(x).
+
+Proof.
+
+The complementary identities are
+
+sin(π/2−x)=cos x,
+
+cos(π/2−x)=sin x,
+
+cot(π/2−x)=tan x,
+
+tan(π/2−x)=cot x.
+
+Therefore the absolute reciprocal envelopes exchange without changing the tangential sign. Substitution gives the four identities. ∎
+
+Corollary 2.III.C7 — Complementary reflection preserves tangential sign class
+
+Under ι_d,
+
+srx↔cxp,
+
+sxp↔crx.
+
+Thus complementary reflection exchanges sine and cosine channels while preserving positive-tangential versus negative-tangential role.
+
+This distinguishes ι_d sharply from τ_{π/2}, which exchanges both channel and conjugate role.
+
+2.III.F — The quartet is one orbit of a single primitive function
+
+The preceding theorems allow the entire primitive quartet to be generated from srx by evaluating that one function at symmetry-related phases.
+
+Theorem 2.III.T6 — Single-function orbit representation [D]
+
+For every x∈D,
+
+srx(x)=srx(x),
+

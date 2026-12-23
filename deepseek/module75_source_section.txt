@@ -1,0 +1,46 @@
+2.IV.B — Why the two difference orders are paired
+
+The primitive symmetry orbit already suggests the canonical arrangement. Under complementary reflection, positive-tangential sine and cosine primitives exchange, and their reciprocal partners exchange. The two UNA differences should therefore exchange with each other rather than exchange with one another’s negatives.
+
+Theorem 2.IV.T1 — Complementary exchange fixes the paired UNA order [D]
+
+Under ι_d(x)=π/2−x,
+
+urx(ι_d x)=uxp(x),
+
+uxp(ι_d x)=urx(x).
+
+Proof.
+
+From Theorem 2.III.T5,
+
+srx(ι_d x)=cxp(x),
+
+crx(ι_d x)=sxp(x).
+
+Therefore
+
+urx(ι_d x)
+
+=srx(ι_d x)−crx(ι_d x)
+
+=cxp(x)−sxp(x)
+
+=uxp(x).
+
+Likewise,
+
+uxp(ι_d x)
+
+=cxp(ι_d x)−sxp(ι_d x)
+
+=srx(x)−crx(x)
+
+=urx(x). ∎
+
+Corollary 2.IV.C1 — The retired reversed difference breaks complementary exchange
+
+If one instead defines the second displayed difference by sxp−cxp, then complementary reflection sends urx to the negative of that quantity rather than to the quantity itself.
+
+Thus the reversed sign destroys the direct channel-exchange symmetry of the UNA pair.
+

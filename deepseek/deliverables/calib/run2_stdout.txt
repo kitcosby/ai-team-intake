@@ -1,0 +1,191 @@
+{
+  "source_file": "calib/snippet.md",
+  "results": [
+    {
+      "claim": 1,
+      "evaluable": true,
+      "assertion": "S(x)^2 - C(x)^2 == -1 for all real x",
+      "tested_x_values": [
+        -10.0,
+        -5.0,
+        -2.0,
+        -1.0,
+        -0.5,
+        -0.1,
+        0.0,
+        0.1,
+        0.5,
+        1.0,
+        2.0,
+        5.0,
+        10.0
+      ],
+      "max_abs_error": 2.9802322387695312e-08,
+      "tolerance": 1e-12,
+      "holds_numerically": false
+    },
+    {
+      "claim": 2,
+      "evaluable": true,
+      "assertion": "S(x) = 2 has exactly one real solution x = ln(2+sqrt(5))",
+      "x_star": 1.4436354751788103,
+      "S_at_x_star": 2.0,
+      "abs_error_vs_2": 0.0,
+      "tolerance": 1e-09,
+      "root_holds_numerically": true,
+      "S_strictly_increasing_on_grid": true,
+      "derivative_positive_since_C_gt_0": true
+    },
+    {
+      "claim": 3,
+      "evaluable": true,
+      "assertion": "lim_{x->0} S(x)/x = 1",
+      "values": {
+        "0.1": 1.001667500198441,
+        "0.01": 1.0000166667499921,
+        "0.001": 1.0000001666666813,
+        "0.0001": 1.0000000016668897,
+        "1e-05": 1.0000000000121023,
+        "1e-06": 0.9999999999732445,
+        "-0.1": 1.001667500198441,
+        "-0.01": 1.0000166667499921,
+        "-0.001": 1.0000001666666813,
+        "-0.0001": 1.0000000016668897,
+        "-1e-05": 1.0000000000121023,
+        "-1e-06": 0.9999999999732445
+      },
+      "max_deviation_from_1": 0.0016675001984409743,
+      "consistent_with_limit_1": false
+    },
+    {
+      "claim": 4,
+      "evaluable": true,
+      "assertion": "For x > 0, S(x) > x; gap -> 0 as x -> 0",
+      "gaps_S_minus_x": {
+        "1e-06": -2.6755441463158398e-17,
+        "0.0001": 1.6668896894288937e-13,
+        "0.001": 1.6666668132409024e-10,
+        "0.01": 1.666674999210166e-07,
+        "0.1": 0.00016675001984409188,
+        "0.5": 0.021095305493747385,
+        "1.0": 0.17520119364380138,
+        "2.0": 1.626860407847019,
+        "5.0": 69.20321057778875,
+        "10.0": 11003.232874703393
+      },
+      "all_gaps_positive": false,
+      "gap_at_x_1e-6": -2.6755441463158398e-17,
+      "gap_tends_to_zero": true
+    },
+    {
+      "claim": 5,
+      "evaluable": true,
+      "assertion": "Partial sums of series for S(1) reach 1e-12 accuracy by the 8th term",
+      "exact_S1": 1.1752011936438014,
+      "partials": [
+        {
+          "term_index_1based": 1,
+          "partial_sum": 1.0,
+          "abs_error": 0.17520119364380138
+        },
+        {
+          "term_index_1based": 2,
+          "partial_sum": 1.1666666666666667,
+          "abs_error": 0.008534526977134638
+        },
+        {
+          "term_index_1based": 3,
+          "partial_sum": 1.175,
+          "abs_error": 0.00020119364380133398
+        },
+        {
+          "term_index_1based": 4,
+          "partial_sum": 1.1751984126984127,
+          "abs_error": 2.780945388636269e-06
+        },
+        {
+          "term_index_1based": 5,
+          "partial_sum": 1.1752011684303352,
+          "abs_error": 2.5213466203766188e-08
+        },
+        {
+          "term_index_1based": 6,
+          "partial_sum": 1.1752011934824436,
+          "abs_error": 1.6135781599757593e-10
+        },
+        {
+          "term_index_1based": 7,
+          "partial_sum": 1.175201193643034,
+          "abs_error": 7.673861546209082e-13
+        },
+        {
+          "term_index_1based": 8,
+          "partial_sum": 1.1752011936437987,
+          "abs_error": 2.6645352591003757e-15
+        },
+        {
+          "term_index_1based": 9,
+          "partial_sum": 1.1752011936438016,
+          "abs_error": 2.220446049250313e-16
+        },
+        {
+          "term_index_1based": 10,
+          "partial_sum": 1.1752011936438016,
+          "abs_error": 2.220446049250313e-16
+        },
+        {
+          "term_index_1based": 11,
+          "partial_sum": 1.1752011936438016,
+          "abs_error": 2.220446049250313e-16
+        },
+        {
+          "term_index_1based": 12,
+          "partial_sum": 1.1752011936438016,
+          "abs_error": 2.220446049250313e-16
+        },
+        {
+          "term_index_1based": 13,
+          "partial_sum": 1.1752011936438016,
+          "abs_error": 2.220446049250313e-16
+        },
+        {
+          "term_index_1based": 14,
+          "partial_sum": 1.1752011936438016,
+          "abs_error": 2.220446049250313e-16
+        },
+        {
+          "term_index_1based": 15,
+          "partial_sum": 1.1752011936438016,
+          "abs_error": 2.220446049250313e-16
+        },
+        {
+          "term_index_1based": 16,
+          "partial_sum": 1.1752011936438016,
+          "abs_error": 2.220446049250313e-16
+        },
+        {
+          "term_index_1based": 17,
+          "partial_sum": 1.1752011936438016,
+          "abs_error": 2.220446049250313e-16
+        },
+        {
+          "term_index_1based": 18,
+          "partial_sum": 1.1752011936438016,
+          "abs_error": 2.220446049250313e-16
+        },
+        {
+          "term_index_1based": 19,
+          "partial_sum": 1.1752011936438016,
+          "abs_error": 2.220446049250313e-16
+        },
+        {
+          "term_index_1based": 20,
+          "partial_sum": 1.1752011936438016,
+          "abs_error": 2.220446049250313e-16
+        }
+      ],
+      "first_term_within_1e-12": 7,
+      "eighth_term_within_1e-12": true
+    }
+  ]
+}

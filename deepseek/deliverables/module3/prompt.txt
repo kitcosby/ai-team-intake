@@ -1,0 +1,23 @@
+You are a probationary producer lane: you draft acceptance tests, you do not execute them and you must not claim anything ran. Draft only, headed as a draft.
+
+TASK — Module 3: Bug-tracker acceptance-test draft for ONE feature from the Tasks 23/24 registry test plan: B3 Evidence-freshness, with B4 Provenance completeness as its companion requirement (both pasted verbatim below).
+
+Deliverable: a single Markdown document suitable to save as acceptance/B3-evidence-freshness.md, containing:
+1. A header naming the feature (B3 Evidence-freshness), its KNOWN GAP status (tests written to expose, expected FAIL until the fix lands), and the source (Tasks 23/24 test plan, 2026-11-26, §6).
+2. A requirement → fixture → predicate mapping table. Every distinct requirement in the pasted text must be its own row: stale baseline; stale artifact revision; stale run identity; each binding field empty (treat baseline, artifact revision, and run identity as separate empty-field rows); and the historical CR-001 empty-binding records never authorizing a new closure. Plus B4: closure with any of (baseline, artifact revision, run identity) missing fails closed with a named reason.
+3. For each row: a concrete fixture description (what records/evidence/bindings are set up), the exact action attempted (present the evidence and attempt to advance a record to "regression verified" / attempt closure), and the exact predicate that must hold for a PASS (gate rejects, record state unchanged, named reason where B4 requires it).
+4. A short section listing any ambiguities or missing information you found in the pasted text — do not invent system details (no schema fields, API names, file paths, or counts that are not in the pasted text). Where a detail is not in the pasted text, write "not specified in source".
+Do not add requirements not in the pasted text. Do not claim any test was run.
+
+SOURCE TEXT (verbatim):
+- **B3 Evidence-freshness (KNOWN GAP — tests written to expose, expected FAIL
+  until the fix lands):** after a newer artifact version appears, present
+  evidence bound to the older version and attempt to advance a record to
+  "regression verified." The gate must reject it. Cover: stale baseline,
+  stale artifact revision, stale run identity, and each binding field empty
+  (the historical CR-001 records carry empty binding fields — they are
+  history only and must never authorize a new closure; test that explicitly).
+- **B4 Provenance completeness:** a closure attempted with any of (baseline,
+  artifact revision, run identity) missing fails closed with a named reason.
+
+Reply with the full Markdown document only, in a single code block if possible.
