@@ -7,6 +7,7 @@
 | Status | Baseline v1 — written from the build record and schema files; live-database verification completed the same night (see §2, §11) |
 | Owner | Kit Cosby (authority); Muse (operator/author of this document) |
 | Scope of record | The `artifact_ledger` PostgreSQL database on Lampy, its access paths, tooling, and scheduled jobs, as built 2026-12-23 (schema v1.2) |
+| Companions | CEG — Artifact Ledger Registration; CEG — Artifact Ledger Verification Verdict; CEG — Artifact Ledger Checkpoint & Restoration Test; CEG — Artifact Ledger Independent Cross-Check (all 2026-12-23, same directory) |
 
 **Reading convention.** Every factual claim in this document is one of:
 **CHECKED** — read from a file in `~/workspace/ai-team/artifact-ledger/` or from
@@ -638,10 +639,10 @@ own words.
    database named `artifact_catalog` before this build; this build
    did not create it. Flagged for Kit in the build record; still
    unresolved here.
-3. **Restore-test cadence.** The job is titled "quarterly checkpoint
-   restoration test" but its saved schedule is monthly (day 1,
-   11:00 PT); the quarterly cadence presumably self-gates in the job
-   body. Confirm and record which is true at the first restore run.
+3. **Restore-test cadence — RESOLVED** (2026-12-23, from the job
+   body): the job fires monthly and self-gates — it works only in
+   January, April, July, and October and ends silently in other
+   months. The title and the schedule are both accurate.
 4. **DeepSeek's independent seed audit** remains welcome but is no
    longer blocking (Muse's audit: 316/318 exact, 2 explained and
    corrected in-ledger).
@@ -694,5 +695,5 @@ own words.
 
 ### 11.4 Not verified in this run (OPEN)
 
-- The restore-test job's self-gating (§10.3 item 3) was not read from
-  its job body in this run.
+- Nothing outstanding. (The restore-test self-gating question was
+  resolved from the job body the same night — §10.3 item 3.)
