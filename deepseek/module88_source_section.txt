@@ -1,0 +1,80 @@
+2.VI.C — The exact binary collapse
+
+Theorem 2.VI.T2 — FlatWave Binary Character Theorem [D]
+
+For every x∈D,
+
+FlatWave(x)=ε(x)=sgn(sin 2x).
+
+Hence
+
+FlatWave(x)∈{−1,+1}.
+
+Proof.
+
+By Definition 2.VI.D2,
+
+FlatWave
+
+=1/urx+1/uxp
+
+=(urx+uxp)/(urx·uxp).
+
+The double-angle closure theorems of 2.V give
+
+urx+uxp=4/sin 2x,
+
+urx·uxp=4/|sin 2x|.
+
+Therefore
+
+FlatWave
+
+=[4/sin 2x]/[4/|sin 2x|]
+
+=|sin 2x|/sin 2x
+
+=sgn(sin 2x)
+
+=ε.
+
+∎
+
+Corollary 2.VI.C2 — Exact ±1 character
+
+For every x∈D,
+
+FlatWave²=1,
+
+|FlatWave|=1,
+
+1/FlatWave=FlatWave.
+
+Thus FlatWave is exactly self-reciprocal and has no values between −1 and +1 on its domain.
+
+Corollary 2.VI.C3 — Quadrant character
+
+On every open quadrant Q_k,
+
+FlatWave(x)=(-1)^k.
+
+Therefore the quadrant sequence is
+
++1, −1, +1, −1, …
+
+with period π.
+
+Corollary 2.VI.C4 — Flatness on each quadrant [Q]
+
+On every Q_k,
+
+d(FlatWave)/dx=0.
+
+Proof.
+
+FlatWave is constant on each connected quadrant by Corollary 2.VI.C3. ∎
+
+Clarification 2.VI.CL1 — The name FlatWave is mathematically descriptive only in a restricted sense
+
+The function is flat on each quadrant because it is constant there, and its sign alternates from quadrant to quadrant. It is not a smooth oscillatory waveform. Its entire interior value set is the two-point set {−1,+1}.
+

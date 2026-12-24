@@ -1,0 +1,134 @@
+2.IX.E — Exact primitive antiderivatives
+
+Theorem 2.IX.T6 — Logarithmic antiderivative closure [D_s,D_c]
+
+On each connected component of the appropriate natural domain,
+
+∫srx dx=-ln(1+srx²)+C,
+
+∫sxp dx=+ln(1+sxp²)+C,
+
+∫cxp dx=+ln(1+cxp²)+C,
+
+∫crx dx=-ln(1+crx²)+C.
+
+Proof.
+
+For srx,
+
+d/dx[-ln(1+srx²)]
+
+=-2srx·srx'/(1+srx²)
+
+=srx
+
+by Theorem 2.IX.T2.
+
+For sxp,
+
+d/dx[ln(1+sxp²)]
+
+=2sxp·sxp'/(1+sxp²)
+
+=sxp.
+
+The cosine pair follows identically from Theorem 2.IX.T4. ∎
+
+Corollary 2.IX.C5 — Half-angle logarithmic forms
+
+On the sine chart,
+
+∫srx dx=2ln sin(θ_s/2)+C,
+
+∫sxp dx=-2ln cos(θ_s/2)+C.
+
+On the cosine chart,
+
+∫cxp dx=-2ln cos(π/4+θ_c/2)+C,
+
+∫crx dx=2ln cos(π/4−θ_c/2)+C.
+
+Proof.
+
+Use
+
+1+cot²u=csc²u,
+
+1+tan²u=sec²u.
+
+For example,
+
+−ln(1+srx²)
+
+=−ln(csc²(θ_s/2))
+
+=2ln sin(θ_s/2),
+
+and
+
+ln(1+sxp²)
+
+=ln(sec²(θ_s/2))
+
+=−2ln cos(θ_s/2).
+
+The cosine pair follows identically with u=π/4±θ_c/2. Because the chart angles lie where the relevant sine and cosine factors are positive, no absolute-value ambiguity enters the logarithms. ∎
+
+The logarithmic and operator forms differ only by chartwise integration constants.
+
+2.IX.F — Local zero–pole asymptotics at the channel seams
+
+The natural domains make the zero–pole exchange exact. Let h>0 tend to zero.
+
+Theorem 2.IX.T7 — Sine-seam asymptotics [B]
+
+For any sine-zero seam b∈Σ_s,
+
+approaching from the right,
+
+srx(b+h)=cot(h/2) ~ 2/h,
+
+sxp(b+h)=tan(h/2) ~ h/2;
+
+approaching from the left,
+
+srx(b−h)=tan(h/2) ~ h/2,
+
+sxp(b−h)=cot(h/2) ~ 2/h.
+
+Proof.
+
+Use π-periodicity and the maximal sine half-angle form of 2.II. The standard limits
+
+tan(h/2)~h/2,
+
+cot(h/2)~2/h
+
+complete the proof. ∎
+
+Theorem 2.IX.T8 — Cosine-seam asymptotics [B]
+
+For any cosine-zero seam c∈Σ_c,
+
+approaching from the left,
+
+cxp(c−h)=cot(h/2) ~ 2/h,
+
+crx(c−h)=tan(h/2) ~ h/2;
+
+approaching from the right,
+
+cxp(c+h)=tan(h/2) ~ h/2,
+
+crx(c+h)=cot(h/2) ~ 2/h.
+
+Proof.
+
+Use π-periodicity and the maximal cosine half-angle form of 2.II. ∎
+
+Corollary 2.IX.C6 — Reciprocal zero–pole exchange is first-order
+
+At its own channel seam, the diverging primitive has a simple 2/h pole while its reciprocal partner vanishes linearly as h/2.
+
+Their product remains exactly one on either open side.
+

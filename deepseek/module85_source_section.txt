@@ -1,0 +1,54 @@
+2.V.F — Symmetry of the double-angle closures
+
+Theorem 2.V.T5 — Symmetry of the UNA sum [D]
+
+Let
+
+S_U(x)=urx(x)+uxp(x)
+
+as temporary descriptive notation within this proof only. Then
+
+S_U(−x)=−S_U(x),
+
+S_U(x+π/2)=−S_U(x),
+
+S_U(x+π)=S_U(x),
+
+S_U(π/2−x)=S_U(x).
+
+Proof.
+
+By Theorem 2.V.T1,
+
+S_U=4/sin 2x.
+
+Apply the double-angle transformation laws
+
+sin(−2x)=−sin 2x,
+
+sin(2x+π)=−sin 2x,
+
+sin(2x+2π)=sin 2x,
+
+sin(π−2x)=sin 2x. ∎
+
+Theorem 2.V.T6 — Symmetry of the UNA product [D]
+
+The product
+
+urx·uxp
+
+is invariant under phase reflection, quarter-turn, half-turn, and complementary reflection.
+
+Proof.
+
+By Theorem 2.V.T3 it equals 4/|sin 2x|. Every listed transformation changes sin 2x by at most a sign, which disappears under absolute value. ∎
+
+Corollary 2.V.C8 — Signed sum and unsigned product transform differently
+
+The sum carries the nontrivial sign response of ε under reflection and quarter-turn.
+
+The product is invariant under the full primitive V₄ symmetry visible on D.
+
+This signed-versus-invariant contrast is the exact algebraic setting from which the FlatWave binary character will emerge.
+

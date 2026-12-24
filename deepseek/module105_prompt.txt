@@ -1,0 +1,152 @@
+You are producing a claim-manifest intake for one section of a mathematics manuscript (R Theory \u2014 Volume I, Book 2). Produce ONLY a manifest in JSON Lines format (one JSON object per line), plus a brief tally line after it. Do not claim to have run any verification \u2014 you are authoring a manifest only.
+
+IDs: vol1-b2-2IXEF-c<N>, sequential starting at c1, in source order.
+
+Keys \u2014 exactly these, in this order, for every row: id, claim, source_span, scope, rationale, dependencies, verification_job, label
+
+Rules:
+- claim: verbatim text from the source section below (normalized line-joins only; no paraphrase, no truncation). Reproduce math glyphs codepoint-exactly (this section includes: \u2014 (em dash U+2014), \u2013 (en dash U+2013), \u2212 (minus sign U+2212), \u222b (integral U+222B), \u00b2 (superscript two U+00B2), \u03b8 (theta U+03B8), \u03c0 (pi U+03C0), \u220e (end of proof U+220E), \u00b7 (middle dot U+00B7), \u2208 (element of U+2208), \u03a3 (capital sigma U+03A3), \u00b1 (plus-minus U+00B1)).
+- source_span: the heading text of the subsection the row belongs to only \u2014 no line numbers.
+- label: one of PROVED / CHECKED / ASSERTED / INCOMPLETE / STANDARD / DEFINITION / null. IMPORTANT lane rule: wording in the source such as "Theorem", "Lemma", "Corollary", "Definition", "Proof", or "certified" still gets ASSERTED in this manifest \u2014 never PROVED or CHECKED \u2014 except that a genuine definitional / notation-introducing statement itself is DEFINITION. Structural headings are rows with label null (claim = the heading text), and standalone "Proof." markers are also rows with label null.
+- scope: state the exact scope stated in the source; do not widen any claim beyond what the source states. Preserve exactly: Theorem 2.IX.T6's four logarithmic antiderivatives hold on each connected component of the appropriate natural domain [D_s,D_c]; Corollary 2.IX.C5's statement that because the chart angles lie where the relevant sine and cosine factors are positive, no absolute-value ambiguity enters the logarithms; Theorems 2.IX.T7\u2013T8's one-sided seam asymptotics with h>0 tending to zero; and Corollary 2.IX.C6's statement that at its own channel seam the diverging primitive has a simple 2/h pole while its reciprocal partner vanishes linearly as h/2, and their product remains exactly one on either open side.
+- rationale: short; record any source status wording (e.g. "Theorem" / "Corollary" in source) here, without upgrading the label.
+- dependencies: a list of row ids from this manifest only (e.g. ["vol1-b2-2IXEF-c1"]) \u2014 row ids only, no prose references; empty list if none; no self-dependencies.
+- verification_job: a short proposed check for that row (proposed only; do not claim it ran).
+- Cover the section completely to its boundary: \u00a72.IX.E (Theorem 2.IX.T6 with its proof, Corollary 2.IX.C5 with its proof, and the closing sentence "The logarithmic and operator forms differ only by chartwise integration constants.") and \u00a72.IX.F (Theorem 2.IX.T7 with its proof, Theorem 2.IX.T8 with its proof, Corollary 2.IX.C6), ending with Corollary 2.IX.C6's closing sentence "Their product remains exactly one on either open side."
+- Output the JSONL as a downloadable / code block so it can be saved as a file, then one tally line counting rows by label.
+
+SOURCE SECTION (verbatim, Book 2 \u00a72.IX.E\u2013\u00a72.IX.F):
+2.IX.E — Exact primitive antiderivatives
+
+Theorem 2.IX.T6 — Logarithmic antiderivative closure [D_s,D_c]
+
+On each connected component of the appropriate natural domain,
+
+∫srx dx=-ln(1+srx²)+C,
+
+∫sxp dx=+ln(1+sxp²)+C,
+
+∫cxp dx=+ln(1+cxp²)+C,
+
+∫crx dx=-ln(1+crx²)+C.
+
+Proof.
+
+For srx,
+
+d/dx[-ln(1+srx²)]
+
+=-2srx·srx'/(1+srx²)
+
+=srx
+
+by Theorem 2.IX.T2.
+
+For sxp,
+
+d/dx[ln(1+sxp²)]
+
+=2sxp·sxp'/(1+sxp²)
+
+=sxp.
+
+The cosine pair follows identically from Theorem 2.IX.T4. ∎
+
+Corollary 2.IX.C5 — Half-angle logarithmic forms
+
+On the sine chart,
+
+∫srx dx=2ln sin(θ_s/2)+C,
+
+∫sxp dx=-2ln cos(θ_s/2)+C.
+
+On the cosine chart,
+
+∫cxp dx=-2ln cos(π/4+θ_c/2)+C,
+
+∫crx dx=2ln cos(π/4−θ_c/2)+C.
+
+Proof.
+
+Use
+
+1+cot²u=csc²u,
+
+1+tan²u=sec²u.
+
+For example,
+
+−ln(1+srx²)
+
+=−ln(csc²(θ_s/2))
+
+=2ln sin(θ_s/2),
+
+and
+
+ln(1+sxp²)
+
+=ln(sec²(θ_s/2))
+
+=−2ln cos(θ_s/2).
+
+The cosine pair follows identically with u=π/4±θ_c/2. Because the chart angles lie where the relevant sine and cosine factors are positive, no absolute-value ambiguity enters the logarithms. ∎
+
+The logarithmic and operator forms differ only by chartwise integration constants.
+
+2.IX.F — Local zero–pole asymptotics at the channel seams
+
+The natural domains make the zero–pole exchange exact. Let h>0 tend to zero.
+
+Theorem 2.IX.T7 — Sine-seam asymptotics [B]
+
+For any sine-zero seam b∈Σ_s,
+
+approaching from the right,
+
+srx(b+h)=cot(h/2) ~ 2/h,
+
+sxp(b+h)=tan(h/2) ~ h/2;
+
+approaching from the left,
+
+srx(b−h)=tan(h/2) ~ h/2,
+
+sxp(b−h)=cot(h/2) ~ 2/h.
+
+Proof.
+
+Use π-periodicity and the maximal sine half-angle form of 2.II. The standard limits
+
+tan(h/2)~h/2,
+
+cot(h/2)~2/h
+
+complete the proof. ∎
+
+Theorem 2.IX.T8 — Cosine-seam asymptotics [B]
+
+For any cosine-zero seam c∈Σ_c,
+
+approaching from the left,
+
+cxp(c−h)=cot(h/2) ~ 2/h,
+
+crx(c−h)=tan(h/2) ~ h/2;
+
+approaching from the right,
+
+cxp(c+h)=tan(h/2) ~ h/2,
+
+crx(c+h)=cot(h/2) ~ 2/h.
+
+Proof.
+
+Use π-periodicity and the maximal cosine half-angle form of 2.II. ∎
+
+Corollary 2.IX.C6 — Reciprocal zero–pole exchange is first-order
+
+At its own channel seam, the diverging primitive has a simple 2/h pole while its reciprocal partner vanishes linearly as h/2.
+
+Their product remains exactly one on either open side.
+

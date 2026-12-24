@@ -1,0 +1,143 @@
+You are producing a claim-manifest intake for one section of a mathematics manuscript (R Theory — Volume I, Book 2). Produce ONLY a manifest in JSON Lines format (one JSON object per line), plus a brief tally line after it. Do not claim to have run any verification — you are authoring a manifest only.
+
+IDs: vol1-b2-2VIID-c<N>, sequential starting at c1, in source order.
+
+Keys — exactly these, in this order, for every row: id, claim, source_span, scope, rationale, dependencies, verification_job, label
+
+Rules:
+- claim: verbatim text from the source section below (normalized line-joins only; no paraphrase, no truncation). Reproduce math glyphs codepoint-exactly (this section includes: — (em dash U+2014), − (minus sign U+2212), ε (U+03B5), ∎ (U+220E), ∞ (U+221E), ² (superscript two U+00B2), and ö in "Möbius" (U+00F6)).
+- source_span: the heading text of the subsection the row belongs to only — no line numbers.
+- label: one of PROVED / CHECKED / ASSERTED / INCOMPLETE / STANDARD / DEFINITION / null. IMPORTANT lane rule: wording in the source such as "Theorem", "Lemma", "Corollary", "Definition", "Proof", or "certified" still gets ASSERTED in this manifest — never PROVED or CHECKED — except that a genuine definitional / notation-introducing statement itself is DEFINITION. Structural headings are rows with label null (claim = the heading text), and standalone "Proof." markers are also rows with label null.
+- scope: state the exact scope stated in the source; do not widen any claim beyond what the source states. Preserve exactly: Theorem 2.VII.T2's involution M_ε(M_ε(z))=z for fixed ε and every admissible z, with M_ε(z)=(z+ε)/(εz−1); Clarification 2.VII.CL1's projective matrix witness (matrix [[1, ε],[ε, −1]], square = 2I because ε²=1, scalar multiples do not change the projective map, induced action has order two, and it introduces no new dependency); and Theorem 2.VII.T3's branch preservation (M_+ maps (1,+∞) bijectively onto (1,+∞); M_- maps (0,1) bijectively onto (0,1)) with derivative dM_ε/dz=−2/(εz−1)²<0 on either branch, so each branch map is strictly decreasing.
+- rationale: short; record any source status wording (e.g. "Theorem" / "Clarification" in source) here, without upgrading the label.
+- dependencies: a list of row ids from this manifest only (e.g. ["vol1-b2-2VIID-c1"]) — row ids only, no prose references; empty list if none; no self-dependencies.
+- verification_job: a short proposed check for that row (proposed only; do not claim it ran).
+- Cover the section completely to its boundary: §2.VII.D (Theorem 2.VII.T2 with Proof I and Proof II, Clarification 2.VII.CL1, Theorem 2.VII.T3 with its proof), ending with Theorem 2.VII.T3's proof sentence "Because M_ε is an involution, injectivity and surjectivity on each preserved interval follow automatically. ∎"
+- Output the JSONL as a downloadable / code block so it can be saved as a file, then one tally line counting rows by label.
+
+SOURCE SECTION (verbatim, Book 2 §2.VII.D):
+2.VII.D — Why the map is Möbius and why it is an involution
+
+Theorem 2.VII.T2 — Möbius involution [D]
+
+For fixed ε and every admissible z,
+
+M_ε(M_ε(z))=z.
+
+Proof I — Symmetry of the FlatWave equation.
+
+The equation
+
+(z+w)/(zw−1)=ε
+
+is symmetric in z and w. Solving for w gives
+
+w=M_ε(z).
+
+Solving the same equation for z gives
+
+z=M_ε(w).
+
+Therefore
+
+M_ε(M_ε(z))=z. ∎
+
+Proof II — Direct fractional-linear calculation.
+
+Let
+
+y=M_ε(z)=(z+ε)/(εz−1).
+
+Because ε²=1,
+
+y+ε
+
+=[z+ε+ε(εz−1)]/(εz−1)
+
+=2z/(εz−1),
+
+while
+
+εy−1
+
+=[ε(z+ε)−(εz−1)]/(εz−1)
+
+=2/(εz−1).
+
+Therefore
+
+M_ε(y)
+
+=(y+ε)/(εy−1)
+
+=[2z/(εz−1)]/[2/(εz−1)]
+
+=z.
+
+The denominators are nonzero on the admissible branch by Lemma 2.VII.L1 and the branch-preservation theorem below. ∎
+
+Clarification 2.VII.CL1 — Projective matrix witness
+
+The fractional-linear map M_ε is represented, up to nonzero scalar multiple, by the matrix
+
+[ 1   ε ]
+
+[ ε  −1 ].
+
+Its square is 2 times the identity matrix. Explicitly,
+
+[ 1   ε ] [ 1   ε ]
+
+[ ε  −1 ] [ ε  −1 ]
+
+=
+
+[ 1+ε²    ε−ε ]
+
+[ ε−ε      ε²+1 ]
+
+=
+
+[ 2  0 ]
+
+[ 0  2 ]
+
+=2I,
+
+because ε²=1. Multiplication of a Möbius matrix by a nonzero scalar does not change its projective map, so the induced projective action has order two. This is a compact matrix witness of the same involution proved above and introduces no new dependency.
+
+Theorem 2.VII.T3 — Branch preservation and strict reversal of order
+
+M_+ maps (1,+∞) bijectively onto (1,+∞).
+
+M_- maps (0,1) bijectively onto (0,1).
+
+On either branch,
+
+dM_ε/dz=−2/(εz−1)²<0.
+
+Therefore each branch map is strictly decreasing.
+
+Proof.
+
+For ε=+1,
+
+M_+(z)=(z+1)/(z−1)=1+2/(z−1)>1
+
+for z>1.
+
+For ε=−1,
+
+M_-(z)=(1−z)/(1+z),
+
+which lies strictly between 0 and 1 for 0<z<1.
+
+The derivative follows by the quotient rule:
+
+M_ε'(z)
+
+=[(εz−1)−ε(z+ε)]/(εz−1)²
+
+=−2/(εz−1)²<0.
+
+Because M_ε is an involution, injectivity and surjectivity on each preserved interval follow automatically. ∎

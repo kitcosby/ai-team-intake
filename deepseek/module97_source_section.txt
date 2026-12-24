@@ -1,0 +1,96 @@
+2.VII.F — Fixed points and the quadrant midpoint
+
+Theorem 2.VII.T5 — Unique positive fixed point on each branch
+
+The equation
+
+M_ε(z)=z
+
+has exactly one positive admissible solution:
+
+z_*=√2+ε.
+
+Thus
+
+ε=+1:
+
+z_*=1+√2,
+
+ε=−1:
+
+z_*=√2−1.
+
+Proof.
+
+Set
+
+z=(z+ε)/(εz−1).
+
+Then
+
+εz²−2z−ε=0.
+
+Multiplying by ε gives
+
+z²−2εz−1=0.
+
+Hence
+
+z=ε±√2.
+
+Exactly one root is positive on the corresponding admissible interval, namely
+
+z=√2+ε. ∎
+
+Corollary 2.VII.C5 — Möbius fixed point equals the half-angle midpoint value
+
+Section 2.II proved that at the quadrant midpoint
+
+m_k=(2k+1)π/4,
+
+srx(m_k)=cxp(m_k)=√2+ε.
+
+Therefore the unique positive fixed point of M_ε is exactly the point where the two same-phase primary coordinates cross.
+
+This connects three independently established structures:
+
+• half-angle midpoint geometry;
+
+• complementary-reflection fixed phase;
+
+• Möbius fixed-point algebra.
+
+2.VII.G — FlatWave is not an independent Möbius input
+
+The Möbius formula appears to depend on one continuous scalar z and one binary sign ε. But Section 2.II already proved that ε is encoded by the range of z.
+
+Theorem 2.VII.T6 — Internal branch selection from the generator [D]
+
+For every x∈D,
+
+ε=FlatWave=sgn(z−1).
+
+Therefore the applicable Möbius branch is determined by z itself:
+
+z>1 selects M_+,
+
+0<z<1 selects M_-.
+
+Proof.
+
+Section 2.II proved
+
+ε=sgn(z−1).
+
+Section 2.VI independently proved
+
+FlatWave=ε.
+
+Combining them gives the result. ∎
+
+Corollary 2.VII.C6 — FlatWave is a derived branch readout, not a second generator
+
+Once z=srx is known, FlatWave supplies no additional independent information for the reconstruction of the named system through 2.VI.
+
+Its importance is structural rather than dimensional: it exposes which of the two Möbius branch formulas the generator already occupies.
+

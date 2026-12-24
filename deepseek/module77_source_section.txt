@@ -1,0 +1,48 @@
+2.IV.D — Common sign and nonvanishing
+
+Lemma 2.IV.L1 — Strict magnitude-difference bound [D]
+
+For every x∈D,
+
+−1<|cos x|−|sin x|<1.
+
+Proof.
+
+On D, both |sin x| and |cos x| lie strictly between 0 and 1. Hence the difference of the two positive magnitudes lies strictly between −1 and 1. ∎
+
+Theorem 2.IV.T4 — Common UNA sign [D]
+
+For every x∈D,
+
+sgn(urx)=sgn(uxp)=ε=sgn(sin 2x).
+
+Proof.
+
+The denominator |sin x||cos x| in Theorems 2.IV.T2–T3 is strictly positive.
+
+Write conceptually the magnitude imbalance as a number d with −1<d<1. The two numerators are ε+d and ε−d.
+
+If ε=+1, both 1+d and 1−d are strictly positive.
+
+If ε=−1, both −1+d and −1−d are strictly negative.
+
+Therefore both UNA functions have sign ε. ∎
+
+Corollary 2.IV.C3 — UNA nonvanishing [D]
+
+Neither urx nor uxp vanishes anywhere on D.
+
+Consequently their reciprocals may later be defined on the full common domain D without further point deletion.
+
+Corollary 2.IV.C4 — UNA sign alternates by quadrant
+
+On Q_k,
+
+sgn(urx)=sgn(uxp)=(-1)^k.
+
+Both are positive on even quadrants and negative on odd quadrants.
+
+Clarification 2.IV.CL1 — Common sign is not yet FlatWave
+
+The common UNA sign equals the already-inherited branch function ε. FlatWave has still not been defined. A later theorem must derive FlatWave from the reciprocal UNA structure before FlatWave may be identified with this sign.
+

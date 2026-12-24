@@ -1,0 +1,97 @@
+You are producing a claim-manifest intake for one section of a mathematics manuscript (R Theory — Volume I, Book 2). Produce ONLY a manifest in JSON Lines format (one JSON object per line), plus a brief tally line after it. Do not claim to have run any verification — you are authoring a manifest only.
+
+IDs: vol1-b2-2VIC-c<N>, sequential starting at c1, in source order.
+
+Keys — exactly these, in this order, for every row: id, claim, source_span, scope, rationale, dependencies, verification_job, label
+
+Rules:
+- claim: verbatim text from the source section below (normalized line-joins only; no paraphrase, no truncation). Reproduce math glyphs codepoint-exactly (this section includes: — (em dash U+2014), ∈ (U+2208), ε (U+03B5), − (minus sign U+2212), · (U+00B7), ∎ (U+220E), ± (U+00B1), ² (U+00B2), … (U+2026), π (U+03C0)).
+- source_span: the heading text of the subsection the row belongs to only — no line numbers.
+- label: one of PROVED / CHECKED / ASSERTED / INCOMPLETE / STANDARD / DEFINITION / null. IMPORTANT lane rule: wording in the source such as "Theorem", "Corollary", "Proof", or "certified" still gets ASSERTED in this manifest — never PROVED or CHECKED. Structural headings are rows with label null (claim = the heading text), and standalone "Proof." markers are also rows with label null. Genuine definitional / notation-introducing statements are DEFINITION.
+- scope: state the exact scope stated in the source; do not widen any claim beyond what the source states. Preserve exactly: FlatWave(x)=ε(x)=sgn(sin 2x) and FlatWave(x)∈{-1,+1} on D; FlatWave is flat only in the restricted sense that it is constant on each quadrant — it is not a smooth oscillatory waveform.
+- rationale: short; record any source status wording (e.g. "Theorem" / "Corollary" / "Clarification" in source) here, without upgrading the label.
+- dependencies: a list of row ids from this manifest only (e.g. ["vol1-b2-2VIC-c1"]) — row ids only, no prose references; empty list if none; no self-dependencies.
+- verification_job: a short proposed check for that row (proposed only; do not claim it ran).
+- Cover the section completely to its boundary: §2.VI.C with Theorem 2.VI.T2 and its proof, Corollaries 2.VI.C2, 2.VI.C3 and 2.VI.C4 (with its proof), and Clarification 2.VI.CL1, ending with the sentence "The function is flat on each quadrant because it is constant there, and its sign alternates from quadrant to quadrant. It is not a smooth oscillatory waveform. Its entire interior value set is the two-point set {−1,+1}."
+- Output the JSONL as a downloadable / code block so it can be saved as a file, then one tally line counting rows by label.
+
+SOURCE SECTION (verbatim, Book 2 §2.VI.C):
+2.VI.C — The exact binary collapse
+
+Theorem 2.VI.T2 — FlatWave Binary Character Theorem [D]
+
+For every x∈D,
+
+FlatWave(x)=ε(x)=sgn(sin 2x).
+
+Hence
+
+FlatWave(x)∈{−1,+1}.
+
+Proof.
+
+By Definition 2.VI.D2,
+
+FlatWave
+
+=1/urx+1/uxp
+
+=(urx+uxp)/(urx·uxp).
+
+The double-angle closure theorems of 2.V give
+
+urx+uxp=4/sin 2x,
+
+urx·uxp=4/|sin 2x|.
+
+Therefore
+
+FlatWave
+
+=[4/sin 2x]/[4/|sin 2x|]
+
+=|sin 2x|/sin 2x
+
+=sgn(sin 2x)
+
+=ε.
+
+∎
+
+Corollary 2.VI.C2 — Exact ±1 character
+
+For every x∈D,
+
+FlatWave²=1,
+
+|FlatWave|=1,
+
+1/FlatWave=FlatWave.
+
+Thus FlatWave is exactly self-reciprocal and has no values between −1 and +1 on its domain.
+
+Corollary 2.VI.C3 — Quadrant character
+
+On every open quadrant Q_k,
+
+FlatWave(x)=(-1)^k.
+
+Therefore the quadrant sequence is
+
++1, −1, +1, −1, …
+
+with period π.
+
+Corollary 2.VI.C4 — Flatness on each quadrant [Q]
+
+On every Q_k,
+
+d(FlatWave)/dx=0.
+
+Proof.
+
+FlatWave is constant on each connected quadrant by Corollary 2.VI.C3. ∎
+
+Clarification 2.VI.CL1 — The name FlatWave is mathematically descriptive only in a restricted sense
+
+The function is flat on each quadrant because it is constant there, and its sign alternates from quadrant to quadrant. It is not a smooth oscillatory waveform. Its entire interior value set is the two-point set {−1,+1}.

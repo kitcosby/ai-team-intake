@@ -1,0 +1,99 @@
+You are producing a claim-manifest intake for one section of a mathematics manuscript (R Theory — Volume I, Book 2). Produce ONLY a manifest in JSON Lines format (one JSON object per line), plus a brief tally line after it. Do not claim to have run any verification — you are authoring a manifest only.
+
+IDs: vol1-b2-2VIAB-c<N>, sequential starting at c1, in source order.
+
+Keys — exactly these, in this order, for every row: id, claim, source_span, scope, rationale, dependencies, verification_job, label
+
+Rules:
+- claim: verbatim text from the source section below (normalized line-joins only; no paraphrase, no truncation). Reproduce math glyphs codepoint-exactly (this section includes: — (em dash U+2014), − (minus sign U+2212), ∎ (U+220E), ≠ (U+2260), ∈ (U+2208)).
+- source_span: the heading text of the subsection the row belongs to only — no line numbers.
+- label: one of PROVED / CHECKED / ASSERTED / INCOMPLETE / STANDARD / DEFINITION / null. IMPORTANT lane rule: wording in the source such as "Theorem", "Corollary", "Proof", or "certified" still gets ASSERTED in this manifest — never PROVED or CHECKED. Structural headings are rows with label null (claim = the heading text), and standalone "Proof." markers are also rows with label null. Genuine definitional / notation-introducing statements are DEFINITION.
+- scope: state the exact scope stated in the source; do not widen any claim beyond what the source states. Preserve exactly: saw_r=1/urx and saw_x=1/uxp are the canonical Saw labels; historical Saw1/Saw2 are noncanonical aliases; FlatWave capitalization is canonical and "Flatwave" is only a source alias; the name wave implies no continuous amplitude, wave equation, propagation, or physical field.
+- rationale: short; record any source status wording (e.g. "Theorem" / "Corollary" / "Definition" / "[D]" in source) here, without upgrading the label.
+- dependencies: a list of row ids from this manifest only (e.g. ["vol1-b2-2VIAB-c1"]) — row ids only, no prose references; empty list if none; no self-dependencies.
+- verification_job: a short proposed check for that row (proposed only; do not claim it ran).
+- Cover the section completely to its boundary: the §2.VI heading, §2.VI.A with Definitions 2.VI.D1 and 2.VI.D2, and §2.VI.B with Theorem 2.VI.T1 and its proof and Corollary 2.VI.C1 and its proof, ending with the sentence "This is the historical rational form whose apparently nontrivial amplitude will now be tested."
+- Output the JSONL as a downloadable / code block so it can be saved as a file, then one tally line counting rows by label.
+
+SOURCE SECTION (verbatim, Book 2 §2.VI opening + §2.VI.A + §2.VI.B):
+2.VI — SECOND CLIMAX: THE RECIPROCAL UNA PARTITION AND THE FLATWAVE BINARY CHARACTER
+
+2.VI.A — Formula first, label second
+
+The UNA functions are nonzero everywhere on D, so their reciprocals exist on the full common domain. Historical materials used more than one numbering convention for the corresponding Saw expressions. The revised manuscript therefore fixes the formulas before permitting any historical alias to influence the notation.
+
+The source T0.II is explicit:
+
+saw_r=1/urx,
+
+saw_x=1/uxp.
+
+These are the canonical Saw labels in the revised theory. Historical labels Saw1 and Saw2 are noncanonical aliases unless a source explicitly states which reciprocal it means.
+
+Definition 2.VI.D1 — Canonical Saw responses [D]
+
+Define
+
+saw_r(x)=1/urx(x),
+
+saw_x(x)=1/uxp(x).
+
+The subscripts r and x are fixed mathematical labels. They carry no physical direction, channel, or measurement meaning.
+
+Definition 2.VI.D2 — Canonical FlatWave [D]
+
+Define
+
+FlatWave(x)=saw_r(x)+saw_x(x).
+
+The capitalization FlatWave is canonical in the revised manuscript. The historical spelling Flatwave is retained only as a source alias.
+
+The name wave does not imply that the function has a continuous amplitude, satisfies a wave equation, propagates, or represents a physical field.
+
+2.VI.B — Rational Saw forms
+
+Theorem 2.VI.T1 — Rational Saw formulas in the primary coordinates [D]
+
+Let
+
+z=srx(x),
+
+w=cxp(x).
+
+Then
+
+saw_r=w/(zw−1),
+
+saw_x=z/(zw−1).
+
+Proof.
+
+Section 2.IV proved
+
+urx=(zw−1)/w,
+
+uxp=(zw−1)/z,
+
+with zw−1≠0 throughout D. Reciprocation gives the displayed formulas. ∎
+
+Corollary 2.VI.C1 — Primitive rational form of FlatWave [D]
+
+For every x∈D,
+
+FlatWave
+
+=(z+w)/(zw−1).
+
+Equivalently,
+
+FlatWave(x)
+
+=
+
+[srx(x)+cxp(x)]/[srx(x)cxp(x)−1].
+
+Proof.
+
+Add the two rational Saw expressions over their common denominator. ∎
+
+This is the historical rational form whose apparently nontrivial amplitude will now be tested.

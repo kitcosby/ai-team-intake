@@ -1,0 +1,94 @@
+2.VI.E — The signed Saw partition
+
+Theorem 2.VI.T4 — Signed Saw partition of unity [D]
+
+For every x∈D,
+
+saw_r+saw_x=FlatWave=ε.
+
+Because saw_r and saw_x have the same sign ε,
+
+|saw_r|+|saw_x|=1.
+
+Proof.
+
+The signed identity is the definition of FlatWave combined with Theorem 2.VI.T2.
+
+Since urx and uxp have sign ε, their reciprocals saw_r and saw_x also have sign ε. Hence
+
+|saw_r|=ε saw_r,
+
+|saw_x|=ε saw_x.
+
+Adding gives
+
+|saw_r|+|saw_x|
+
+=ε(saw_r+saw_x)
+
+=ε²
+
+=1. ∎
+
+Corollary 2.VI.C7 — Exact boundedness of each Saw response [D]
+
+For every x∈D,
+
+0<|saw_r|<1,
+
+0<|saw_x|<1.
+
+Proof.
+
+Neither Saw response vanishes because neither UNA denominator diverges to an actual infinite value at an interior point. Their positive absolute values sum to 1, so each is strictly between 0 and 1. ∎
+
+Theorem 2.VI.T5 — Saw product [D]
+
+For every x∈D,
+
+saw_r·saw_x=|sin 2x|/4.
+
+Proof.
+
+Reciprocate the UNA product identity
+
+urx·uxp=4/|sin 2x|. ∎
+
+Corollary 2.VI.C8 — Signed sum and positive product determine the unordered Saw pair
+
+The Saw responses are the two real roots of
+
+t²−εt+|sin 2x|/4=0.
+
+Thus the pair has signed sum ε and positive product |sin 2x|/4.
+
+Proof.
+
+For any two numbers a,b,
+
+(t−a)(t−b)=t²−(a+b)t+ab.
+
+Set
+
+a=saw_r,
+
+b=saw_x.
+
+Using
+
+saw_r+saw_x=ε
+
+and
+
+saw_r·saw_x=|sin 2x|/4,
+
+we obtain
+
+(t−saw_r)(t−saw_x)
+
+=t²−εt+|sin 2x|/4.
+
+Hence saw_r and saw_x are exactly the two real roots. ∎
+
+This is an algebraic statement only. No probability or conservation interpretation is assigned.
+

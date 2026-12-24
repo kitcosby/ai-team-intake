@@ -1,0 +1,36 @@
+2.VII.E — Möbius realization of complementary reflection
+
+Theorem 2.VII.T4 — Complementary reflection in the z coordinate [D]
+
+Let
+
+z(x)=srx(x).
+
+Then
+
+z(π/2−x)=M_ε(z(x)),
+
+where ε is unchanged by complementary reflection.
+
+Proof.
+
+Section 2.III proved
+
+srx(π/2−x)=cxp(x).
+
+Theorem 2.VII.T1 gives
+
+cxp(x)=M_ε(srx(x)).
+
+Combining the two identities gives the result. ∎
+
+Corollary 2.VII.C4 — The Möbius involution is the coordinate image of an involutive phase symmetry
+
+Complementary reflection satisfies
+
+ι_d²=id
+
+and preserves ε. In the positive half-angle coordinate z, this same involution is represented by M_ε.
+
+Thus the third climax does not invent an unrelated algebraic transformation: it identifies the exact fractional-linear coordinate form of a symmetry already present at the primitive layer.
+

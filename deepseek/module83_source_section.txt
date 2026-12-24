@@ -1,0 +1,56 @@
+2.V.D — Signed versus unsigned double-angle closure
+
+The sum and product now stand side by side:
+
+urx+uxp=4/sin 2x,
+
+urx·uxp=4/|sin 2x|.
+
+The first retains the quadrant sign.
+
+The second discards that sign while retaining the same magnitude.
+
+Theorem 2.V.T4 — Exact sign–magnitude relation [D]
+
+For every x∈D,
+
+urx+uxp
+
+=ε·urx·uxp.
+
+Equivalently,
+
+|urx+uxp|=urx·uxp.
+
+Proof.
+
+From Theorems 2.V.T1 and 2.V.T3,
+
+urx+uxp=4/sin 2x,
+
+urx·uxp=4/|sin 2x|.
+
+Since
+
+1/sin 2x
+
+=ε/|sin 2x|,
+
+the signed relation follows. Taking absolute values gives the second identity. ∎
+
+Corollary 2.V.C5 — UNA closure separates magnitude from binary branch sign
+
+The product determines the positive magnitude
+
+4/|sin 2x|,
+
+while the sum is obtained from that magnitude by multiplication by ε∈{−1,+1}.
+
+Thus the entire sign difference between the two closures is one binary branch character already present in the primitive phase atlas.
+
+Clarification 2.V.CL1 — FlatWave is still not defined
+
+Theorem 2.V.T4 makes the forthcoming binary collapse mathematically unavoidable, but the name FlatWave has not yet been assigned to any expression in the revised dependency chain.
+
+The next section must first introduce the reciprocal UNA partition from the nonvanishing theorem and identify the historical FlatWave expression with that partition. Only then may the resulting quotient be named and proved equal to ε.
+

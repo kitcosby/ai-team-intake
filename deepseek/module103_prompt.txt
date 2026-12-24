@@ -1,0 +1,104 @@
+You are producing a claim-manifest intake for one section of a mathematics manuscript (R Theory — Volume I, Book 2). Produce ONLY a manifest in JSON Lines format (one JSON object per line), plus a brief tally line after it. Do not claim to have run any verification — you are authoring a manifest only.
+
+IDs: vol1-b2-2IXAB-c<N>, sequential starting at c1, in source order.
+
+Keys — exactly these, in this order, for every row: id, claim, source_span, scope, rationale, dependencies, verification_job, label
+
+Rules:
+- claim: verbatim text from the source section below (normalized line-joins only; no paraphrase, no truncation). Reproduce math glyphs codepoint-exactly (this section includes: — (em dash U+2014), α (Greek alpha U+03B1), ² (superscript two U+00B2), ∈ (U+2208), ∎ (U+220E), π (U+03C0), ± (U+00B1), and ö in "Möbius" (U+00F6)).
+- source_span: the heading text of the subsection the row belongs to only — no line numbers.
+- label: one of PROVED / CHECKED / ASSERTED / INCOMPLETE / STANDARD / DEFINITION / null. IMPORTANT lane rule: wording in the source such as "Theorem", "Lemma", "Corollary", "Definition", "Proof", or "certified" still gets ASSERTED in this manifest — never PROVED or CHECKED — except that a genuine definitional / notation-introducing statement itself is DEFINITION. Structural headings are rows with label null (claim = the heading text), and standalone "Proof." markers are also rows with label null.
+- scope: state the exact scope stated in the source; do not widen any claim beyond what the source states. Preserve exactly: no physical time variable or dynamical law is introduced and derivatives are with respect to the inherited dimensionless phase coordinate x; Theorem 2.IX.T1's envelope forms srx'=-srx|csc x| and sxp'=+sxp|csc x| for every x in D_s; Theorem 2.IX.T2's autonomous Riccati pair srx'=-(1+srx²)/2 and sxp'=+(1+sxp²)/2 for every x in D_s; and Corollary 2.IX.C1's exact monotonicity on every connected component (nπ,(n+1)π) of D_s.
+- rationale: short; record any source status wording (e.g. "Theorem" / "Corollary" in source) here, without upgrading the label.
+- dependencies: a list of row ids from this manifest only (e.g. ["vol1-b2-2IXAB-c1"]) — row ids only, no prose references; empty list if none; no self-dependencies.
+- verification_job: a short proposed check for that row (proposed only; do not claim it ran).
+- Cover the section completely to its boundary: §2.IX opening + §2.IX.A + §2.IX.B (Theorem 2.IX.T1 with its proof, Theorem 2.IX.T2 with its proof, Corollary 2.IX.C1), ending with Corollary 2.IX.C1's closing sentence "This strengthens the earlier quadrant-wise monotonicity: no loss of smoothness occurs when the sine pair crosses a cosine-zero point."
+- Output the JSONL as a downloadable / code block so it can be saved as a file, then one tally line counting rows by label.
+
+SOURCE SECTION (verbatim, Book 2 §2.IX opening + §2.IX.A + §2.IX.B):
+2.IX — DIFFERENTIAL, INTEGRAL, AND ASYMPTOTIC CLOSURE OF THE PRIMITIVE QUARTET
+
+2.IX.A — Scope of the calculus layer
+
+The preceding sections established the primitive quartet algebraically, exposed its half-angle charts, derived the UNA and FlatWave closures, reduced the same-phase system by Möbius transformation, and extracted a smooth harmonic carrier. The present section returns to the four primitive functions themselves and asks what differential and integral structure follows from their canonical definitions.
+
+The answer is unusually compact. Each reciprocal-conjugate primitive satisfies an autonomous Riccati equation on its maximal natural channel domain. The reciprocal partner carries the opposite sign. Applying arctan linearizes every equation to constant slope ±1/2, reproducing the half-angle atlas from calculus alone.
+
+No physical time variable or dynamical law is introduced. Derivatives are with respect to the inherited dimensionless phase coordinate x.
+
+2.IX.B — Sine-channel differential closure
+
+Theorem 2.IX.T1 — Envelope derivative form for the sine pair [D_s]
+
+For every x∈D_s,
+
+srx'=-srx|csc x|,
+
+sxp'=+sxp|csc x|.
+
+Proof.
+
+On any connected component of D_s, the sign α=sgn(sin x) is constant and
+
+srx=(α+cos x)/sin x.
+
+Differentiation gives
+
+srx'
+
+=[-sin²x-(α+cos x)cos x]/sin²x
+
+=-(1+α cos x)/sin²x.
+
+Since
+
+1+α cos x=α(α+cos x)
+
+and
+
+α/sin x=|csc x|,
+
+we obtain
+
+srx'=-srx|csc x|.
+
+Because sxp=1/srx,
+
+sxp'=-srx'/srx²
+
+=sxp|csc x|. ∎
+
+Theorem 2.IX.T2 — Autonomous sine Riccati pair [D_s]
+
+For every x∈D_s,
+
+srx'=-(1+srx²)/2,
+
+sxp'=+(1+sxp²)/2.
+
+Proof.
+
+Section 2.I gives
+
+|csc x|=(srx+sxp)/2.
+
+Using sxp=1/srx,
+
+srx|csc x|
+
+=srx(srx+1/srx)/2
+
+=(srx²+1)/2.
+
+Substitute into Theorem 2.IX.T1. The sxp equation follows identically or by reciprocal differentiation. ∎
+
+Corollary 2.IX.C1 — Exact monotonicity on maximal sine components
+
+On every connected component (nπ,(n+1)π) of D_s,
+
+srx is strictly decreasing,
+
+sxp is strictly increasing.
+
+This strengthens the earlier quadrant-wise monotonicity: no loss of smoothness occurs when the sine pair crosses a cosine-zero point.
+

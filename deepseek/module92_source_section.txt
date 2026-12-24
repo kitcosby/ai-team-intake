@@ -1,0 +1,34 @@
+2.VI.G — Seam behavior: sign reversal without a seam value
+
+Theorem 2.VI.T8 — Opposite one-sided FlatWave limits at every common seam [B]
+
+For every seam b_k∈Σ,
+
+lim_{x→b_k^-}FlatWave(x)
+
+=−lim_{x→b_k^+}FlatWave(x),
+
+and each one-sided limit belongs to {−1,+1}.
+
+More explicitly,
+
+lim_{x→b_k^-}FlatWave(x)=(-1)^{k-1},
+
+lim_{x→b_k^+}FlatWave(x)=(-1)^k.
+
+Proof.
+
+The left side lies in Q_{k-1} and the right side in Q_k. Apply the quadrant character. ∎
+
+Negative Theorem 2.VI.N1 — No continuous real extension of FlatWave through a seam
+
+FlatWave has no continuous real-valued extension to any b_k∈Σ.
+
+Proof.
+
+The two one-sided limits exist but are opposite. Therefore no single seam value can equal both limits. ∎
+
+Clarification 2.VI.CL2 — Defining sgn(0)=0 would be a convention, not a continuous extension
+
+One may define the standard signum function at zero by assigning 0, but that assignment is not continuous at the seam and is not forced by the present FlatWave domain. The revised operator remains defined on D unless a later construction explicitly chooses another codomain or boundary convention.
+

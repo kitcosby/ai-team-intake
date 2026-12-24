@@ -1,0 +1,56 @@
+2.VI.F — Exact symmetry character
+
+Theorem 2.VI.T6 — FlatWave transformation laws [D]
+
+For every x∈D,
+
+FlatWave(−x)=−FlatWave(x),
+
+FlatWave(x+π/2)=−FlatWave(x),
+
+FlatWave(x+π)=FlatWave(x),
+
+FlatWave(π/2−x)=FlatWave(x).
+
+Proof.
+
+Use
+
+FlatWave=sgn(sin 2x)
+
+and the double-angle transformation laws already established for ε. ∎
+
+Theorem 2.VI.T7 — Nontrivial one-dimensional sign character of the primitive V₄ symmetry [D]
+
+The multiplier attached to the induced primitive symmetries is
+
+identity → +1,
+
+phase reflection ι → −1,
+
+quarter-turn τ_{π/2} → −1,
+
+complementary reflection ι_d → +1.
+
+This multiplier map is a group homomorphism
+
+V₄→{−1,+1}
+
+under multiplication. FlatWave transforms by this nontrivial one-dimensional real character:
+
+FlatWave(gx)=χ_F(g)FlatWave(x).
+
+Proof.
+
+Each nonidentity primitive symmetry has order two. The complementary reflection is the product of phase reflection and quarter-turn at the induced V₄ level. Their multipliers satisfy
+
+(−1)(−1)=+1,
+
+which is the multiplier of ι_d. Multiplication by the identity leaves the multiplier unchanged, and squaring any multiplier gives +1. Therefore the assignment is a homomorphism. The covariance equation is exactly Theorem 2.VI.T6 written in group form. ∎
+
+Corollary 2.VI.C9 — The word character is now exact
+
+FlatWave is not itself a group homomorphism from phase space. Rather, its transformation law carries the nontrivial sign character χ_F of the induced primitive V₄ symmetry.
+
+This is the precise mathematical sense in which FlatWave has a ±1 character.
+

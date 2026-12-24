@@ -69,3 +69,72 @@ No grading verdict or per-module count changes; only the two cumulative lines we
 
 ## Addendum 2026-12-23 (loop sync of Modules 55–63)
 Recomputed from deliverables/module<N>/manifest.jsonl on disk: through M59 = 1,912 (Module 59 grading says 1,943 — carries the +31 Module 40 double-count); through M60 = 1,974 (grading says 2,005, same +31); through M63 = 2,088. Module 63 grading's section sum "Modules 60–63 = 172" is 176 by file (62+46+36+32). File counts govern.
+
+## Addendum 2026-12-23 11:00 PT (self-directed hourly — extension through Module 80)
+Recomputed row-by-row from deliverables/module<N>/manifest.jsonl on disk (Modules 1 and 8–80 in scope; Modules 4–7 are other tasks and excluded, Module 2 has no manifest):
+
+| Module | Rows (file) | Cumulative |
+|---|---|---|
+| 64 | 55 | 2143 |
+| 65 | 80 | 2223 |
+| 66 | 22 | 2245 |
+| 67 | 18 | 2263 |
+| 68 | 45 | 2308 |
+| 69 | 25 | 2333 |
+| 70 | 25 | 2358 |
+| 71 | 22 | 2380 |
+| 72 | 20 | 2400 |
+| 73 | 16 | 2416 |
+| 74 | 17 | 2433 |
+| 75 | 25 | 2458 |
+| 76 | 20 | 2478 |
+| 77 | 25 | 2503 |
+| 78 | 19 | 2522 |
+| 79 | 22 | 2544 |
+| 80 | 46 | 2590 |
+
+**Correct cumulative through Module 80: 2,590 rows.** This matches state.json's current_status and QUEUE.md's Module 80 cumulative line exactly, and the intermediate checkpoints match QUEUE.md (through M71 = 2,380; Modules 72–75 = 78 rows, through M75 = 2,458 — the figure in the published ai-team-intake commit 462003e, verified at origin HEAD this run). No discrepancy found in Modules 64–80; this addendum only extends the dossier past M63.
+
+## Addendum 2026-12-23 12:00 PT (self-directed hourly — extension through Module 82)
+Recomputed row-by-row from deliverables/module<N>/manifest.jsonl on disk (same scope: Modules 1 and 8–82):
+
+| Module | Rows (file) | Cumulative |
+|---|---|---|
+| 81 | 42 | 2632 |
+| 82 | 27 | 2659 |
+
+**Correct cumulative through Module 82: 2,659 rows.** Matches state.json (current_module 82, current_status) and QUEUE.md's Module 82 cumulative line exactly. Module 83 (§2.V.D, source line 7349 onward) not yet prepared. No discrepancy in Modules 81–82; this addendum only extends the dossier past M80.
+
+## Addendum 2026-12-23 15:00 PT (self-directed hourly — extension through Module 88)
+Recomputed row-by-row from deliverables/module<N>/manifest.jsonl on disk (same scope: Modules 1 and 8–88; Modules 4–7 are other tasks and excluded, Modules 2–3 have no manifest):
+
+| Module | Rows (file) | Cumulative |
+|---|---|---|
+| 83 | 22 | 2681 |
+| 84 | 13 | 2694 |
+| 85 | 23 | 2717 |
+| 86 | 39 | 2756 |
+| 87 | 45 | 2801 |
+| 88 | 24 | 2825 |
+
+**Correct cumulative through Module 88: 2,825 rows.** Matches state.json current_status and QUEUE.md's Module 88 cumulative line exactly; all six modules (83–88) carry grading.md files with GRADED-PASS verdicts (85–87 as corrected). Raw sum of every manifest.jsonl in Modules 1–88 is 2,999; the 174-row difference is exactly Modules 4–7 (36+56+33+49), which are out of intake scope. No discrepancy in Modules 83–88; this addendum only extends the dossier past M82. Module 89 not yet prepared per state.json.
+
+## Addendum 2026-12-23 21:00 PT (self-directed hourly — extension through Module 100)
+Recomputed row-by-row from deliverables/module<N>/manifest.jsonl on disk (same scope: Modules 1 and 8–100; Modules 4–7 are other tasks and excluded, Modules 2–3 have no manifest):
+
+| Module | Rows (file) | Cumulative |
+|---|---|---|
+| 89 | 11 | 2836 |
+| 90 | 27 | 2863 |
+| 91 | 13 | 2876 |
+| 92 | 19 | 2895 |
+| 93 | 53 | 2948 |
+| 94 | 61 | 3009 |
+| 95 | 15 | 3024 |
+| 96 | 11 | 3035 |
+| 97 | 49 | 3084 |
+| 98 | 64 | 3148 |
+| 99 | 47 | 3195 |
+| 100 | 44 | 3239 |
+
+**Correct cumulative through Module 100: 3,239 rows.** Matches state.json (current_module 100, current_status) and QUEUE.md's cumulative line for every module 89–100 exactly; all twelve modules (89–100) carry grading.md files containing GRADED-PASS and no GRADED-FAIL. Module 100's grading notes DeepSeek's stated label tally (23/3/18) was a report-line slip only — the file itself is ASSERTED 22 / DEFINITION 3 / null 19, verbatim 44/44. No discrepancy in Modules 89–100; this addendum only extends the dossier past M88. Module 101 (Book 2 §2.VIII.G, source lines 9077+) not yet prepared or sent per state.json.

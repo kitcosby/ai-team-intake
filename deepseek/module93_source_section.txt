@@ -1,0 +1,154 @@
+2.VI.H — Saw symmetry
+
+Theorem 2.VI.T9 — Saw transformation laws [D]
+
+Under phase reflection,
+
+saw_r(−x)=−saw_x(x),
+
+saw_x(−x)=−saw_r(x).
+
+Under quarter-turn,
+
+saw_r(x+π/2)=−saw_r(x),
+
+saw_x(x+π/2)=−saw_x(x).
+
+Under half-turn,
+
+saw_r(x+π)=saw_r(x),
+
+saw_x(x+π)=saw_x(x).
+
+Under complementary reflection,
+
+saw_r(π/2−x)=saw_x(x),
+
+saw_x(π/2−x)=saw_r(x).
+
+Proof.
+
+Reciprocate the UNA transformation laws of Section 2.IV. ∎
+
+Corollary 2.VI.C10 — FlatWave symmetry follows from the Saw partition as well as from sin 2x
+
+Adding the transformed Saw responses reproduces Theorem 2.VI.T6 directly from the named R calculus, independently of substituting the final trigonometric form.
+
+2.VI.I — The same-phase cross-family constraint
+
+The FlatWave theorem now converts the primitive rational expression into an exact algebraic relation between the two positive same-phase primary coordinates.
+
+Theorem 2.VI.T10 — FlatWave cross-family equation [D]
+
+For
+
+z=srx(x),
+
+w=cxp(x),
+
+we have
+
+(z+w)/(zw−1)=ε.
+
+Equivalently,
+
+z+w=ε(zw−1).
+
+Proof.
+
+Corollary 2.VI.C1 gives
+
+FlatWave=(z+w)/(zw−1),
+
+while Theorem 2.VI.T2 gives
+
+FlatWave=ε. ∎
+
+Corollary 2.VI.C11 — This is a same-phase relation
+
+Unlike the symmetry-orbit identity
+
+cxp(x)=srx(π/2−x),
+
+the FlatWave equation relates z=srx(x) and w=cxp(x) evaluated at the same phase x.
+
+It is therefore the first equation in the revised dependency chain capable of eliminating one primary value algebraically in favor of the other.
+
+Clarification 2.VI.CL3 — The Möbius solution is deliberately deferred
+
+The present section establishes the exact equation
+
+z+w=ε(zw−1)
+
+but does not solve it for w. That algebraic solution is the third climax of Book 2 and deserves its own section because it converts the FlatWave binary character into the branch datum of a Möbius involution.
+
+2.VI.J — What FlatWave proves and what it does not
+
+The second climax proves something simultaneously strong and limited.
+
+Strong:
+
+• the historical rational FlatWave expression collapses exactly;
+
+• its only values on D are −1 and +1;
+
+• it is constant on every quadrant;
+
+• its sign alternates at every seam;
+
+• it transforms by a nontrivial sign character of the induced V₄ symmetry;
+
+• and it supplies the same-phase algebraic constraint needed for Möbius reduction.
+
+Limited:
+
+• FlatWave does not encode position within a quadrant;
+
+• it does not recover |sin 2x|;
+
+• it does not recover the half-turn branch;
+
+• it does not define a seam-crossing rule;
+
+• and it is not an independent binary datum once z=srx is known, because FlatWave=sgn(z−1).
+
+Negative Theorem 2.VI.N2 — Binary character does not imply binary physical state
+
+The theorem
+
+FlatWave∈{−1,+1}
+
+does not establish a qubit, spin-1/2 state, particle/antiparticle pair, parity-violating sector, physical chirality, Boolean ontology, or two-world interpretation.
+
+Those would require additional mathematical structures and projection contracts not present in Book 2.
+
+Book 2, Section 2.VI — Closure ledger
+
+Inherited mathematics used: UNA nonvanishing and symmetry from 2.IV; signed and unsigned double-angle closure from 2.V; primitive rational coordinates z,w from 2.II–2.IV; and the induced V₄ symmetry from 2.III.
+
+Source provenance: T0.II fixes the historical formulas saw_r=1/urx and saw_x=1/uxp, defines Flatwave as their sum, proves Flatwave=ε, and derives the rational form (z+w)/(zw−1). The revised section preserves those supported formulas, adopts FlatWave as the canonical capitalization, explicitly rejects ambiguous Saw1/Saw2 numbering as canonical notation, and expands the result into the exact binary, flatness, symmetry-character, boundary, information-loss, and same-phase-constraint theorems justified by the already-proved revised framework.
+
+New Projection-specific names activated: saw_r, saw_x, FlatWave.
+
+New group symbol activated: χ_F for the nontrivial one-dimensional sign character carried by FlatWave under the induced V₄ action.
+
+New Projection-specific mathematical axioms: 0.
+
+Physics imports: 0.
+
+Projection contracts: 0.
+
+Empirical calibrations: 0.
+
+Physical wave claims: 0.
+
+Proved in 2.VI: the canonical Saw formulas; the primitive rational FlatWave form; FlatWave=ε=sgn(sin 2x); exact ±1 range, self-reciprocity, and quadrant flatness; the signed and unsigned Saw partitions; the Saw product; the complete FlatWave and Saw symmetry laws; the nontrivial V₄ sign character; impossibility of continuous real seam extension; and the exact same-phase cross-family equation
+
+(z+w)/(zw−1)=ε.
+
+Certified handoff: 2.VII is the third climax. It will solve the FlatWave cross-family equation, prove
+
+w=(z+ε)/(εz−1),
+
+show that the branch map is a Möbius involution, and then determine whether the apparent two-primary description really reduces to one continuous generator at a fixed phase.
+

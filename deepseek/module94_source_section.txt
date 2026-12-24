@@ -1,0 +1,128 @@
+2.VII — THIRD CLIMAX: FLATWAVE-CONTROLLED MÖBIUS REDUCTION AND ONE-GENERATOR CLOSURE
+
+2.VII.A — From binary character to same-phase reduction
+
+The first climax exposed the double angle. The second showed that FlatWave retains only its binary sign sector. The third now uses that sign as the branch datum in the exact same-phase relation
+
+z+w=ε(zw−1),
+
+where
+
+z=srx(x)>0,
+
+w=cxp(x)>0,
+
+ε=FlatWave(x)∈{−1,+1}.
+
+Unlike the earlier symmetry-orbit identity cxp(x)=srx(π/2−x), this equation contains both primary values at the same phase. It can therefore be solved algebraically to determine whether the apparent two-primary representation is genuinely two-dimensional or reducible.
+
+2.VII.B — Möbius denominator and branch ranges
+
+Lemma 2.VII.L1 — Möbius denominator nonvanishing [D]
+
+For every x∈D,
+
+εz−1≠0.
+
+Proof.
+
+Section 2.II proved that
+
+ε=+1 ⇔ z∈(1,+∞),
+
+ε=−1 ⇔ z∈(0,1).
+
+If ε=+1, then εz−1=z−1>0.
+
+If ε=−1, then εz−1=−z−1<0.
+
+Thus the denominator cannot vanish on either admissible branch. ∎
+
+Corollary 2.VII.C1 — Companion denominator nonvanishing [D]
+
+For every x∈D,
+
+z+ε≠0.
+
+Proof.
+
+If ε=+1, z+1>0. If ε=−1, z−1<0 because 0<z<1. ∎
+
+2.VII.C — The Möbius cross-family theorem
+
+Definition 2.VII.D1 — Branch Möbius map
+
+For fixed ε∈{−1,+1}, define
+
+M_ε(z)=(z+ε)/(εz−1)
+
+on the corresponding admissible interval
+
+I_+=(1,+∞),
+
+I_-=(0,1).
+
+Theorem 2.VII.T1 — Exact same-phase Möbius reduction [D]
+
+For every x∈D,
+
+w=M_ε(z),
+
+that is,
+
+cxp(x)=
+
+[srx(x)+FlatWave(x)]
+
+/
+
+[FlatWave(x)srx(x)−1].
+
+Equivalently, using ε,
+
+cxp=(srx+ε)/(ε·srx−1).
+
+Proof.
+
+Start from the FlatWave cross-family equation
+
+z+w=ε(zw−1).
+
+Expand:
+
+z+w=εzw−ε.
+
+Collect the terms containing w:
+
+w(εz−1)=z+ε.
+
+Division is valid by Lemma 2.VII.L1, giving
+
+w=(z+ε)/(εz−1)=M_ε(z). ∎
+
+Corollary 2.VII.C2 — Explicit two-branch forms
+
+On ε=+1 quadrants,
+
+cxp=(srx+1)/(srx−1),
+
+with srx>1.
+
+On ε=−1 quadrants,
+
+cxp=(1−srx)/(1+srx),
+
+with 0<srx<1.
+
+Both formulas return a positive cxp in the same primary range as srx on the corresponding branch.
+
+Corollary 2.VII.C3 — Reciprocal companion
+
+For every x∈D,
+
+crx=(εz−1)/(z+ε).
+
+Proof.
+
+Use crx=1/cxp and Theorem 2.VII.T1. ∎
+

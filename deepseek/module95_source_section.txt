@@ -1,0 +1,126 @@
+2.VII.D — Why the map is Möbius and why it is an involution
+
+Theorem 2.VII.T2 — Möbius involution [D]
+
+For fixed ε and every admissible z,
+
+M_ε(M_ε(z))=z.
+
+Proof I — Symmetry of the FlatWave equation.
+
+The equation
+
+(z+w)/(zw−1)=ε
+
+is symmetric in z and w. Solving for w gives
+
+w=M_ε(z).
+
+Solving the same equation for z gives
+
+z=M_ε(w).
+
+Therefore
+
+M_ε(M_ε(z))=z. ∎
+
+Proof II — Direct fractional-linear calculation.
+
+Let
+
+y=M_ε(z)=(z+ε)/(εz−1).
+
+Because ε²=1,
+
+y+ε
+
+=[z+ε+ε(εz−1)]/(εz−1)
+
+=2z/(εz−1),
+
+while
+
+εy−1
+
+=[ε(z+ε)−(εz−1)]/(εz−1)
+
+=2/(εz−1).
+
+Therefore
+
+M_ε(y)
+
+=(y+ε)/(εy−1)
+
+=[2z/(εz−1)]/[2/(εz−1)]
+
+=z.
+
+The denominators are nonzero on the admissible branch by Lemma 2.VII.L1 and the branch-preservation theorem below. ∎
+
+Clarification 2.VII.CL1 — Projective matrix witness
+
+The fractional-linear map M_ε is represented, up to nonzero scalar multiple, by the matrix
+
+[ 1   ε ]
+
+[ ε  −1 ].
+
+Its square is 2 times the identity matrix. Explicitly,
+
+[ 1   ε ] [ 1   ε ]
+
+[ ε  −1 ] [ ε  −1 ]
+
+=
+
+[ 1+ε²    ε−ε ]
+
+[ ε−ε      ε²+1 ]
+
+=
+
+[ 2  0 ]
+
+[ 0  2 ]
+
+=2I,
+
+because ε²=1. Multiplication of a Möbius matrix by a nonzero scalar does not change its projective map, so the induced projective action has order two. This is a compact matrix witness of the same involution proved above and introduces no new dependency.
+
+Theorem 2.VII.T3 — Branch preservation and strict reversal of order
+
+M_+ maps (1,+∞) bijectively onto (1,+∞).
+
+M_- maps (0,1) bijectively onto (0,1).
+
+On either branch,
+
+dM_ε/dz=−2/(εz−1)²<0.
+
+Therefore each branch map is strictly decreasing.
+
+Proof.
+
+For ε=+1,
+
+M_+(z)=(z+1)/(z−1)=1+2/(z−1)>1
+
+for z>1.
+
+For ε=−1,
+
+M_-(z)=(1−z)/(1+z),
+
+which lies strictly between 0 and 1 for 0<z<1.
+
+The derivative follows by the quotient rule:
+
+M_ε'(z)
+
+=[(εz−1)−ε(z+ε)]/(εz−1)²
+
+=−2/(εz−1)²<0.
+
+Because M_ε is an involution, injectivity and surjectivity on each preserved interval follow automatically. ∎
+

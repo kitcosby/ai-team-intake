@@ -1,0 +1,100 @@
+2.V.G — Boundary growth on the common domain
+
+Theorem 2.V.T7 — Divergence toward every common seam [B]
+
+As x approaches any b_k∈Σ through either adjacent quadrant,
+
+|urx+uxp|→+∞,
+
+urx·uxp→+∞.
+
+The sign of the sum on each side is the corresponding ε sector.
+
+Proof.
+
+At every b_k,
+
+sin 2b_k=0.
+
+Approaching through D gives |sin 2x|→0^+, so both 4/|sin 2x| quantities diverge in magnitude. The signed sum additionally carries sgn(sin 2x)=ε. ∎
+
+Corollary 2.V.C9 — Reciprocal closures vanish at the seam in their extended right-hand forms [B]
+
+As x→b_k through D,
+
+sin 2x/4→0,
+
+|sin 2x|/4→0.
+
+This is a limit statement. A global extension theorem is deferred.
+
+2.V.H — First-climax statement
+
+Theorem 2.V.T8 — Half-angle/double-angle closure theorem [D]
+
+The named R calculus has now established an exact chain
+
+canonical absolute-valued reciprocal primitives
+
+→ reciprocal half-angle atlas
+
+→ canonically signed UNA differences
+
+→ signed and unsigned double-angle closure,
+
+with
+
+urx+uxp=4/sin 2x
+
+and
+
+urx·uxp=4/|sin 2x|.
+
+No additional axiom, imported law, fitted parameter, dimensional calibration, or physical interpretation is required for this chain.
+
+Proof.
+
+The primitive identities are proved in 2.I, the half-angle atlas and rational double-angle formulas in 2.II, the primitive symmetry in 2.III, the canonical UNA definitions and signs in 2.IV, and the two closure identities in the present section. ∎
+
+Negative Theorem 2.V.N1 — Double-angle closure is not a physical field equation
+
+The identities of this section do not establish an equation of motion, wave equation, conservation law, force law, probability law, physical frequency doubling, or harmonic-generation mechanism.
+
+They prove that the named reciprocal-trigonometric combinations are algebraically equivalent to ordinary double-angle trigonometric functions on the declared domain.
+
+2.V.I — Handoff to the second climax
+
+The first climax has produced two quantities with exactly the same magnitude and only one difference: the binary sign ε.
+
+The following dependency step exploits UNA nonvanishing by taking the two individual reciprocals
+
+1/urx,
+
+1/uxp.
+
+Their sum is the historical FlatWave construction. The central question of 2.VI is whether that apparently nontrivial rational expression contains a continuous amplitude or whether it collapses completely to the binary sign already isolated above.
+
+Book 2, Section 2.V — Closure ledger
+
+Inherited mathematics used: primitive conjugate sums and differences from 2.I; half-angle generator and rational double-angle forms from 2.II; canonical UNA definitions, branch forms, common sign, and nonvanishing from 2.IV; and ordinary double-angle trigonometric identities.
+
+Source provenance: the central identity urx+uxp=4/sin 2x is inherited as a historical target but is fully re-derived here under the canonical uxp sign lock. The accompanying product identity urx·uxp=4/|sin 2x| is elevated in the revised manuscript because it exposes the unsigned companion required to understand FlatWave as a sign/magnitude quotient.
+
+New persistent mathematical symbols introduced: 0. The temporary proof label S_U is local to Theorem 2.V.T5 and is not active notation.
+
+New Projection-specific mathematical axioms: 0.
+
+Physics imports: 0.
+
+Projection contracts: 0.
+
+Empirical calibrations: 0.
+
+FlatWave introduced: no.
+
+Saw names introduced: no.
+
+Proved in 2.V: the exact UNA double-angle sum; its independent branch-cancellation proof; the half-angle-generator form of the sum; the unsigned UNA product theorem; the exact relation |urx+uxp|=urx·uxp; signed and unsigned reciprocal double-angle forms; symmetry and boundary behavior of both closures; and the complete first-climax chain from the canonical primitive quartet to double-angle structure.
+
+Certified handoff: 2.VI introduces the reciprocal UNA partition, resolves its historical Saw naming only after the formulas are fixed, and then defines FlatWave as their sum. The second climax will prove whether that expression carries more information than the branch sign ε.
+

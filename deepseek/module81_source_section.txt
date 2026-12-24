@@ -1,0 +1,110 @@
+2.V — FIRST CLIMAX: EXACT DOUBLE-ANGLE CLOSURE OF THE UNA PAIR
+
+2.V.A — The target
+
+The UNA functions were deliberately introduced one section before they were added. Their individual formulas retain an internal imbalance between |sin x| and |cos x|. The present section asks whether that imbalance survives when the two canonically signed differences are combined.
+
+It does not.
+
+The cancellation is exact, and the resulting object is not another half-angle expression. It is the reciprocal of the ordinary double-angle sine.
+
+Theorem 2.V.T1 — UNA double-angle closure [D]
+
+For every x∈D,
+
+urx(x)+uxp(x)=4/sin 2x.
+
+Proof I — Conjugate-difference collapse.
+
+By definition,
+
+urx+uxp
+
+=(srx−crx)+(cxp−sxp).
+
+Regroup by reciprocal-conjugate channel:
+
+urx+uxp
+
+=(srx−sxp)+(cxp−crx).
+
+From Theorem 2.I.T4,
+
+srx−sxp=2cot x,
+
+cxp−crx=2tan x.
+
+Therefore
+
+urx+uxp
+
+=2cot x+2tan x
+
+=2(cos x/sin x+sin x/cos x)
+
+=2(cos²x+sin²x)/(sin x cos x)
+
+=2/(sin x cos x)
+
+=4/sin 2x.
+
+∎
+
+Proof II — Branch-magnitude cancellation.
+
+Theorems 2.IV.T2–T3 give
+
+urx=
+
+[ε+|cos x|−|sin x|]
+
+/
+
+[|sin x||cos x|],
+
+uxp=
+
+[ε+|sin x|−|cos x|]
+
+/
+
+[|sin x||cos x|].
+
+Adding cancels the magnitude imbalance exactly:
+
+urx+uxp
+
+=2ε/[|sin x||cos x|].
+
+Because
+
+|sin 2x|=2|sin x||cos x|
+
+and
+
+ε=sgn(sin 2x),
+
+we have
+
+ε/|sin 2x|=1/sin 2x.
+
+Hence
+
+urx+uxp=4/sin 2x.
+
+∎
+
+Corollary 2.V.C1 — Canonical sign checksum
+
+The double-angle theorem depends on the canonical definition
+
+uxp=cxp−sxp.
+
+If the retired reversed expression sxp−cxp is substituted instead, the conjugate-difference regrouping is destroyed and the sum becomes
+
+2|csc x|−2|sec x|,
+
+not 4/sin 2x.
+
+Thus the double-angle identity is a permanent checksum for the UNA sign convention.
+

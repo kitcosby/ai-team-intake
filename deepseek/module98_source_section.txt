@@ -1,0 +1,220 @@
+2.VII.H — Complete reconstruction through FlatWave from z
+
+Theorem 2.VII.T7 — One-scalar reconstruction formulas [D]
+
+Let
+
+z=srx>0,
+
+z≠1,
+
+and define
+
+ε=sgn(z−1).
+
+Then every named operator introduced through 2.VI is determined by z:
+
+srx=z,
+
+sxp=1/z,
+
+cxp=(z+ε)/(εz−1),
+
+crx=(εz−1)/(z+ε),
+
+urx=(z²+1)/(z+ε),
+
+uxp=(z²+1)/[z(εz−1)],
+
+saw_r=(z+ε)/(z²+1),
+
+saw_x=z(εz−1)/(z²+1),
+
+FlatWave=ε.
+
+Proof.
+
+The primitive formulas follow from reciprocal pairing and Theorem 2.VII.T1.
+
+For urx,
+
+urx=z−crx
+
+=z−(εz−1)/(z+ε)
+
+=[z(z+ε)−(εz−1)]/(z+ε)
+
+=(z²+1)/(z+ε).
+
+For uxp,
+
+uxp=cxp−1/z
+
+=(z+ε)/(εz−1)−1/z
+
+=[z(z+ε)−(εz−1)]/[z(εz−1)]
+
+=(z²+1)/[z(εz−1)].
+
+The Saw formulas follow by reciprocation. FlatWave=ε was proved in 2.VI, and ε itself is determined by z by Theorem 2.VII.T6. ∎
+
+Corollary 2.VII.C7 — Rational closure on each fixed quadrant
+
+On a fixed open quadrant Q_k, ε is constant. Therefore every named operator through FlatWave is a rational function of the single nonconstant scalar z=srx with coefficients in the constants together with the fixed branch value ε=±1.
+
+Across all of D, the same reconstruction is piecewise rational, with the branch selected internally by the threshold z=1.
+
+2.VII.I — Exact one-generator minimality
+
+Definition 2.VII.D2 — Generator task for the named Book 2 system through FlatWave
+
+On a fixed open quadrant, a nonconstant scalar g is a generator for the named system through 2.VI when every one of
+
+srx, sxp, cxp, crx, urx, uxp, saw_r, saw_x, FlatWave
+
+can be reconstructed from g using finitely many arithmetic operations together with branch constants already fixed on that quadrant.
+
+The branch constant does not count as a continuous generator.
+
+Theorem 2.VII.T8 — Sufficiency of one nonconstant generator [Q]
+
+The scalar
+
+z=srx
+
+is sufficient to generate the complete named system through FlatWave on every open quadrant.
+
+Proof.
+
+Theorem 2.VII.T7 gives explicit reconstruction formulas for every named member. On a fixed quadrant ε is constant, and therefore every expression is rational in z. ∎
+
+Theorem 2.VII.T9 — Necessity of a nonconstant generator [Q]
+
+Zero nonconstant scalar generators cannot generate the named system on any open quadrant.
+
+Proof.
+
+Any expression built from constants alone by finitely many arithmetic operations remains constant wherever defined.
+
+But Section 2.II proved that srx is strictly monotone, hence nonconstant, on every open quadrant. Since srx belongs to the system being generated, constants alone cannot generate the system. ∎
+
+Theorem 2.VII.T10 — Exact one-generator theorem [Q]
+
+Exactly one nonconstant scalar generator is necessary and sufficient for the complete named operator system through FlatWave on every open quadrant.
+
+Proof.
+
+Sufficiency is Theorem 2.VII.T8. Necessity is Theorem 2.VII.T9. ∎
+
+Corollary 2.VII.C8 — Apparent two-primary structure collapses at fixed phase
+
+The pair
+
+z=srx,
+
+w=cxp
+
+does not contain two independent continuous scalar generators at the same phase. The Möbius relation determines w from z, and the branch sign required by that relation is already encoded by the range of z.
+
+Corollary 2.VII.C9 — The derived layers add vocabulary, not continuous dimension
+
+The UNA differences, Saw responses, and FlatWave are deterministic algebraic readouts of the same one-generator system. They expose different invariants and symmetries but do not increase the continuous generator count.
+
+2.VII.J — One generator does not mean full phase recovery
+
+Negative Theorem 2.VII.N1 — One-generator closure does not recover the half-turn branch
+
+The generator z determines the complete named system through FlatWave but does not distinguish x from x+π.
+
+Proof.
+
+Every named operator used in Theorem 2.VII.T7 is π-periodic. Therefore the reconstructed values are identical at x and x+π. Yet those phases are distinct modulo 2π. ∎
+
+Corollary 2.VII.C10 — Continuous generator count and discrete lift data remain distinct
+
+To reconstruct the signed unit-circle point, one additional discrete half-turn label such as
+
+α=sgn(sin x)
+
+is sufficient, as proved in 2.II.
+
+That label is not a second continuous generator.
+
+Negative Theorem 2.VII.N2 — One-generator mathematics does not imply one physical degree of freedom
+
+The exact algebraic reduction does not establish that physical space, spacetime, a quantum state space, a field theory, or the universe has one degree of freedom.
+
+It establishes only the minimal generator count of the named reciprocal-trigonometric operator family for the declared reconstruction task.
+
+2.VII.K — Third-climax theorem
+
+Theorem 2.VII.T11 — Half-angle/FlatWave/Möbius synthesis [D]
+
+The three central reductions of Book 2 now form one exact chain:
+
+1. Half-angle coordinate:
+
+z=srx
+
+is a positive coordinate for phase modulo π on its natural sine domain.
+
+2. Double-angle closure:
+
+urx+uxp=4/sin 2x.
+
+3. Binary FlatWave:
+
+FlatWave=sgn(sin 2x)=ε∈{−1,+1}.
+
+4. Möbius same-phase reduction:
+
+cxp=M_ε(srx)
+
+=
+
+(srx+ε)/(ε·srx−1).
+
+5. One-generator closure:
+
+ε=sgn(srx−1),
+
+so every named primitive, UNA, Saw, and FlatWave quantity is determined by the single positive nonconstant scalar srx.
+
+No additional Projection-specific mathematical axiom is required at any step.
+
+Proof.
+
+Items 1–5 are respectively the results of 2.II, 2.V, 2.VI, and the present section. ∎
+
+2.VII.L — Non-scope
+
+The Möbius involution is a fractional-linear coordinate relation. It is not yet a Lorentz transformation, gauge transformation, scattering map, transfer matrix, physical duality, or dynamical evolution law.
+
+The fixed points √2±1 are exact mathematical constants of the branch maps. Their occurrence does not establish a measured physical constant or harmonic calibration.
+
+The fact that FlatWave selects the Möbius branch does not give FlatWave an independent ontological status, because its value is already recoverable from z.
+
+Book 2, Section 2.VII — Closure ledger
+
+Inherited mathematics used: half-angle generator ranges and midpoint values from 2.II; primitive complementary reflection from 2.III; FlatWave cross-family equation from 2.VI; reciprocal primitive structure from 2.I; and standard fractional-linear algebra.
+
+Source provenance: T0.II explicitly derives
+
+w=(z+ε)/(εz−1),
+
+proves the branch Möbius involution, reconstructs the primitive and derived operator layers from z, and proves exact one-generator minimality on each open quadrant. The revised section preserves those supported results while making the conceptual bridge sharper: M_ε is identified as the z-coordinate realization of complementary reflection, its fixed point is tied to the already-proved quadrant midpoint, and FlatWave is shown to select a branch that is itself already encoded by the generator range.
+
+New mathematical notation activated: M_ε for the branch Möbius involution; I_+=(1,+∞) and I_-=(0,1) for its two admissible positive intervals.
+
+New Projection-specific mathematical axioms: 0.
+
+Physics imports: 0.
+
+Projection contracts: 0.
+
+Empirical calibrations: 0.
+
+Independent continuous generators required through FlatWave: exactly 1 on each open quadrant.
+
+Proved in 2.VII: Möbius denominator nonvanishing; the exact same-phase cross-family formula; explicit positive branch maps; reciprocal companion; Möbius involution; branch preservation; and exact one-generator closure.
+

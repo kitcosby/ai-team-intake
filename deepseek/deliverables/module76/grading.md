@@ -1,0 +1,17 @@
+# Module 76 grading — GRADED-PASS as corrected (2026-12-23, Muse, loop lane)
+
+Deliverable: manifest.jsonl, 20 rows (vol1-b2-2IVC-c1…c20), corrected record copy sha256 2395cf61a8810628d62095de1bdbaa68e1f4610c8d77438a56b10a76fc892fa5. Original downloaded file preserved as manifest_attempt1.jsonl (sha256 19122a9f5c270cf3dd26b9ca7c768373fa40039d2654066c0256e03d3044b511, as saved with a trailing newline added; the download itself was 9,512 bytes, sha256 13b2b6e90a675ae4aa1606b9488e3808bffa47d97e54c86a9784d0c4591059a4). Graded from the downloaded artifact only, not the browser worker's reproduction.
+Source: ~/workspace/deepseek/module76_source_section.txt = source_full.txt lines 6681–6778 (Book 2 §2.IV.C Exact absolute-magnitude branch forms, incl. Theorems 2.IV.T2 and 2.IV.T3). Chat: https://chat.deepseek.com/a/chat/s/6fbd7b2c-a136-4cec-9be7-cdfe96ad4967
+Lane note: no team-lead deliverable or section existed at run start (checked on disk); the loop lane prepared the section and sent it this run — no parallel duplicate arose.
+
+## Checks
+- IDs sequential c1–c20, keys exactly the Module 8 set in order, dependencies all row ids, no self-dependencies; encoding-clean (zero Cyrillic fields); no string-"null" labels.
+- Verbatim: 20/20 claims exact under normalized line-joins vs the source section; glyphs codepoint-exact (ε U+03B5, − U+2212, ² U+00B2, ∈ U+2208, ∎ U+220E); the two magnitude forms preserved distinctly and unswapped — urx numerator [ε+|cos x|−|sin x|] (c4), uxp numerator [ε+|sin x|−|cos x|] (c11), both over [|sin x||cos x|].
+- Coverage complete to the section boundary: §2.IV.C opening prose (c2), Theorem 2.IV.T2 statement (c4) and full proof (c5–c9: Book 1 srx/crx magnitude forms, combination over the positive denominator, numerator reduction via |sin x|²+|cos x|²=1, ∎), Theorem 2.IV.T3 statement (c11) and full proof (c12–c15: cxp/sxp forms, combining terms, same identity, ∎), Corollary 2.IV.C2 in full (c16–c20: both numerators, opposite-sign/same-sign statement, prospective cancellation statement, cancellation reserved for the double-angle section). Next section §2.IV.D begins at source line 6779, outside the section.
+- Scope discipline: T2/T3 keep their exact stated scope "For every x∈D"; C2's cancellation is recorded as prospective/reserved only (c19/c20), not established here; no PROVED/CHECKED issued; theorem/proof/[D] wording recorded in rationale only.
+- Correction applied in the record copy (Modules 18/19/60/75 precedent): DeepSeek labeled the three pure heading rows — Theorem 2.IV.T2 heading (c3), Theorem 2.IV.T3 heading (c10), Corollary 2.IV.C2 heading (c16) — ASSERTED; under the lane's settled convention (Modules 61–71, 75: pure structural/theorem/corollary heading rows are null; the heading's status wording is carried in rationale) those three labels were flipped to null. Diff-verified: the corrected file differs from the downloaded original in exactly those three label fields and nothing else.
+- Labels per the corrected file: ASSERTED 14 / null 6. Null rows: §2.IV.C heading (c1), "Proof." markers (c5, c12), and the three corrected heading rows (c3, c10, c16). DeepSeek's stated tally (ASSERTED 17 / null 3) matched its file as returned exactly — no tally slip this module.
+
+## Verdict
+GRADED-PASS as corrected, one heading-label-class defect corrected deterministically in the record copy and disclosed above.
+Cumulative Volume I intake through Module 76 = 2,478 rows (2,458 through M75 + 20).

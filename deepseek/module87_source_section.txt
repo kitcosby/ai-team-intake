@@ -1,0 +1,82 @@
+2.VI — SECOND CLIMAX: THE RECIPROCAL UNA PARTITION AND THE FLATWAVE BINARY CHARACTER
+
+2.VI.A — Formula first, label second
+
+The UNA functions are nonzero everywhere on D, so their reciprocals exist on the full common domain. Historical materials used more than one numbering convention for the corresponding Saw expressions. The revised manuscript therefore fixes the formulas before permitting any historical alias to influence the notation.
+
+The source T0.II is explicit:
+
+saw_r=1/urx,
+
+saw_x=1/uxp.
+
+These are the canonical Saw labels in the revised theory. Historical labels Saw1 and Saw2 are noncanonical aliases unless a source explicitly states which reciprocal it means.
+
+Definition 2.VI.D1 — Canonical Saw responses [D]
+
+Define
+
+saw_r(x)=1/urx(x),
+
+saw_x(x)=1/uxp(x).
+
+The subscripts r and x are fixed mathematical labels. They carry no physical direction, channel, or measurement meaning.
+
+Definition 2.VI.D2 — Canonical FlatWave [D]
+
+Define
+
+FlatWave(x)=saw_r(x)+saw_x(x).
+
+The capitalization FlatWave is canonical in the revised manuscript. The historical spelling Flatwave is retained only as a source alias.
+
+The name wave does not imply that the function has a continuous amplitude, satisfies a wave equation, propagates, or represents a physical field.
+
+2.VI.B — Rational Saw forms
+
+Theorem 2.VI.T1 — Rational Saw formulas in the primary coordinates [D]
+
+Let
+
+z=srx(x),
+
+w=cxp(x).
+
+Then
+
+saw_r=w/(zw−1),
+
+saw_x=z/(zw−1).
+
+Proof.
+
+Section 2.IV proved
+
+urx=(zw−1)/w,
+
+uxp=(zw−1)/z,
+
+with zw−1≠0 throughout D. Reciprocation gives the displayed formulas. ∎
+
+Corollary 2.VI.C1 — Primitive rational form of FlatWave [D]
+
+For every x∈D,
+
+FlatWave
+
+=(z+w)/(zw−1).
+
+Equivalently,
+
+FlatWave(x)
+
+=
+
+[srx(x)+cxp(x)]/[srx(x)cxp(x)−1].
+
+Proof.
+
+Add the two rational Saw expressions over their common denominator. ∎
+
+This is the historical rational form whose apparently nontrivial amplitude will now be tested.
+

@@ -1,0 +1,62 @@
+2.IV.E — Same-phase rational form in the two primary coordinates
+
+Let
+
+z=srx(x),
+
+w=cxp(x)
+
+on D. Reciprocal conjugacy gives
+
+sxp=1/z,
+
+crx=1/w.
+
+Theorem 2.IV.T5 — Rational UNA forms [D]
+
+For every x∈D,
+
+urx=z−1/w=(zw−1)/w,
+
+uxp=w−1/z=(zw−1)/z.
+
+Proof.
+
+Substitute the reciprocal primitive identities directly into Definitions 2.IV.D1–D2. ∎
+
+Corollary 2.IV.C5 — Common algebraic numerator [D]
+
+The two UNA differences share the same numerator
+
+zw−1.
+
+Because z>0 and w>0, Theorem 2.IV.T4 implies
+
+sgn(zw−1)=ε.
+
+In particular,
+
+zw−1≠0
+
+throughout D.
+
+Corollary 2.IV.C6 — UNA ratio theorem [D]
+
+For every x∈D,
+
+urx/uxp=z/w=srx/cxp.
+
+Proof.
+
+The common nonzero factor zw−1 cancels from the rational forms of Theorem 2.IV.T5. ∎
+
+Clarification 2.IV.CL2 — Common numerator is not yet the Möbius relation
+
+The equations
+
+urx=(zw−1)/w,
+
+uxp=(zw−1)/z
+
+show that both derived differences share one same-phase algebraic numerator. They do not yet determine w from z. The missing cross-family equation will emerge only after FlatWave is derived and then solved in the Möbius climax.
+

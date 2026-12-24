@@ -1,0 +1,180 @@
+2.VIII.D — Carrier ellipse and unit-circle normalization
+
+Definition 2.VIII.D4 — Carrier ellipse
+
+Define
+
+C_car={(h,v)∈ℝ² : v²+4h²=1/4}.
+
+Theorem 2.VIII.T6 — Carrier ellipse identity [R]
+
+For every real x,
+
+V(x)²+4H(x)²=1/4.
+
+Proof.
+
+Substitute
+
+V=cos 2x/2,
+
+H=sin 2x/4.
+
+Then
+
+V²+4H²
+
+=cos²2x/4+sin²2x/4
+
+=1/4. ∎
+
+Definition 2.VIII.D5 — Normalized harmonic coordinates
+
+Define
+
+U=4H,
+
+W=2V.
+
+Corollary 2.VIII.C5 — Normalized unit circle [R]
+
+For every real x,
+
+U=sin 2x,
+
+W=cos 2x,
+
+and
+
+U²+W²=1.
+
+Thus the linear normalization
+
+(h,v)↦(4h,2v)
+
+maps C_car bijectively onto the ordinary unit circle.
+
+Clarification 2.VIII.CL1 — Two displayed coordinates, one continuous dimension
+
+The pair (H,V) has two displayed real components but satisfies one independent constraint. The carrier ellipse is one-dimensional. Its two-component display supplies a globally smooth Euclidean embedding; it does not create a second independent continuous generator.
+
+This is an explicit Book 2 instance of the representation-dimension firewall proved in Book 1.
+
+2.VIII.E — The smooth carrier map
+
+Definition 2.VIII.D6 — Carrier map
+
+Define
+
+F:ℝ→C_car
+
+by
+
+F(x)=(H(x),V(x))
+
+=(sin 2x/4, cos 2x/2).
+
+Theorem 2.VIII.T7 — Smooth regularity of the carrier map [R]
+
+F is smooth on ℝ and has no critical point.
+
+Proof.
+
+Differentiate:
+
+F'(x)=(V,−4H).
+
+If F'(x)=0, then H=0 and V=0 simultaneously. That contradicts
+
+V²+4H²=1/4.
+
+Therefore F' never vanishes. ∎
+
+Corollary 2.VIII.C6 — Constant normalized phase-parameter speed [R]
+
+In normalized coordinates (U,W),
+
+U'=2W,
+
+W'=−2U,
+
+and
+
+(U')²+(W')²=4.
+
+Thus the normalized carrier is traversed at constant derivative magnitude 2 with respect to x.
+
+Proof.
+
+From
+
+U=sin 2x,
+
+W=cos 2x,
+
+we have
+
+U'=2W,
+
+W'=−2U.
+
+Hence
+
+(U')²+(W')²
+
+=4(W²+U²)
+
+=4
+
+by the normalized unit-circle identity. Therefore the derivative magnitude is exactly 2. ∎
+
+Clarification 2.VIII.CL2 — Parameter speed is not physical velocity
+
+The preceding statement concerns differentiation with respect to the dimensionless phase coordinate x. It does not identify x with time or the derivative magnitude with a physical speed.
+
+2.VIII.F — Exact fibers and the half-period quotient
+
+Theorem 2.VIII.T8 — Exact carrier fiber theorem [R]
+
+For real x and y,
+
+F(x)=F(y)
+
+if and only if
+
+x−y∈πℤ.
+
+Proof.
+
+Equality F(x)=F(y) is equivalent to simultaneous equality
+
+sin 2x=sin 2y,
+
+cos 2x=cos 2y.
+
+Equality of both circular coordinates means
+
+2x≡2y mod 2π,
+
+hence
+
+x≡y mod π.
+
+The converse follows immediately from π-periodicity. ∎
+
+Corollary 2.VIII.C7 — Complete carrier representation modulo π
+
+The carrier ellipse C_car is a complete static representation of phase modulo π.
+
+It is not complete for phase modulo 2π, the lifted real phase, or winding history.
+
+Corollary 2.VIII.C8 — Relation to the one-generator theorem
+
+On D, the scalar generator z=srx and the carrier point F(x) encode the same continuous phase modulo π, but they solve different representation tasks.
+
+The scalar z is injective on its punctured half-period chart and cannot include the sine-zero seam as a finite ordinary value.
+
+The pair (H,V) is globally smooth across every seam but uses two constrained displayed coordinates.
+
+No contradiction exists: generator minimality and seam-safe global representation are different minimality tasks.
+

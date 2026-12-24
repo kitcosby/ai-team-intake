@@ -1,0 +1,158 @@
+2.VIII — HARMONIC EXTRACTION: THE SMOOTH DOUBLE-ANGLE CARRIER BENEATH THE UNA SINGULARITY
+
+2.VIII.A — Restricted reciprocal kernel
+
+The UNA sum diverges at every common seam, yet its reciprocal has already simplified on D to an ordinary double-angle function. The present section treats that reciprocal as a derived object in its own right rather than attempting to assign values backward to the singular factors from which it was formed.
+
+Definition 2.VIII.D1 — Reciprocal UNA-sum kernel [D]
+
+Define on D
+
+H_D(x)=1/[urx(x)+uxp(x)].
+
+The subscript D records that this expression is initially defined only where the UNA operators are defined.
+
+Theorem 2.VIII.T1 — Exact harmonic extraction on D [D]
+
+For every x∈D,
+
+H_D(x)=sin 2x/4.
+
+Proof.
+
+Section 2.V proved
+
+urx+uxp=4/sin 2x.
+
+Since sin 2x≠0 on D, reciprocation gives
+
+H_D=sin 2x/4. ∎
+
+Corollary 2.VIII.C1 — Sign and range of the restricted kernel [D]
+
+For every x∈D,
+
+sgn(H_D)=ε=FlatWave,
+
+and
+
+0<|H_D|≤1/4.
+
+The maximum magnitude 1/4 occurs exactly at the quadrant midpoints m_k, where |sin 2x|=1.
+
+Proof.
+
+The sign and range follow immediately from H_D=sin 2x/4 and the FlatWave theorem. ∎
+
+Corollary 2.VIII.C2 — Signed versus binary double-angle data [D]
+
+On D,
+
+FlatWave=sgn(H_D),
+
+while
+
+|H_D|=|sin 2x|/4=1/(urx·uxp).
+
+Thus FlatWave retains only the sign sector of H_D, whereas H_D retains both sign and continuous magnitude.
+
+2.VIII.B — Unique smooth extension through every primitive seam
+
+Definition 2.VIII.D2 — Extended harmonic coordinate [R]
+
+Define for every real x
+
+H(x)=sin 2x/4.
+
+Theorem 2.VIII.T2 — Smooth extension theorem [R]
+
+H is a smooth extension of H_D from D to the full real phase line.
+
+Proof.
+
+H and H_D agree on D by Theorem 2.VIII.T1. The function sin 2x/4 is smooth on all of ℝ. ∎
+
+Theorem 2.VIII.T3 — Uniqueness of the continuous extension [R]
+
+H is the unique continuous real-valued extension of H_D from D to ℝ.
+
+Proof.
+
+The set D is dense in ℝ. Let G be any continuous extension of H_D. For any seam point b∈Σ, choose a sequence x_n∈D with x_n→b. Then
+
+G(b)
+
+=lim G(x_n)
+
+=lim H_D(x_n)
+
+=lim sin(2x_n)/4
+
+=sin(2b)/4
+
+=H(b).
+
+The two extensions already agree on D, so they agree everywhere. ∎
+
+Corollary 2.VIII.C3 — Exact seam value of the extended harmonic coordinate [B]
+
+For every b_k∈Σ,
+
+H(b_k)=0.
+
+This is a value of H, the extended derived coordinate. It is not a value assigned to urx, uxp, or any primitive operator.
+
+Negative Theorem 2.VIII.N1 — Extension does not commute with inversion through zero
+
+The smooth value H(b_k)=0 does not imply that
+
+urx(b_k)+uxp(b_k)
+
+is an ordinary finite reciprocal of zero.
+
+Proof.
+
+The expression urx+uxp is not defined at b_k. The extension is performed only after its reciprocal has simplified on D to the smooth function sin 2x/4. A continuous extension of the reciprocal composite does not define the singular preimage factors at the excluded point. ∎
+
+2.VIII.C — Derivative coordinate and harmonic closure
+
+Definition 2.VIII.D3 — Derivative harmonic coordinate [R]
+
+Define
+
+V(x)=H'(x).
+
+Theorem 2.VIII.T4 — Explicit derivative coordinate [R]
+
+For every real x,
+
+V(x)=cos 2x/2.
+
+Proof.
+
+Differentiate H=sin 2x/4 by the chain rule. ∎
+
+Theorem 2.VIII.T5 — First-order harmonic system [R]
+
+For every real x,
+
+H'=V,
+
+V'=−4H.
+
+Proof.
+
+The first equation is Definition 2.VIII.D3. Differentiating V=cos 2x/2 gives
+
+V'=−sin 2x=−4H. ∎
+
+Corollary 2.VIII.C4 — Second-order harmonic identities [R]
+
+For every real x,
+
+H''+4H=0,
+
+V''+4V=0.
+
+These are identities in the dimensionless phase coordinate x. They are not physical equations of motion.
+

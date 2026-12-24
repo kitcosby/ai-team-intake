@@ -1,0 +1,80 @@
+2.IV.F — Symmetry action on the UNA pair
+
+Theorem 2.IV.T6 — Phase-reflection action [D]
+
+Under ι(x)=−x,
+
+urx(−x)=−uxp(x),
+
+uxp(−x)=−urx(x).
+
+Proof.
+
+Using Theorem 2.III.T1,
+
+urx(−x)
+
+=srx(−x)−crx(−x)
+
+=sxp(x)−cxp(x)
+
+=−uxp(x).
+
+The second identity is identical. ∎
+
+Theorem 2.IV.T7 — Quarter-turn action [D]
+
+Under τ_{π/2},
+
+urx(x+π/2)=−urx(x),
+
+uxp(x+π/2)=−uxp(x).
+
+Proof.
+
+By Theorem 2.III.T2,
+
+urx(x+π/2)
+
+=crx(x)−srx(x)
+
+=−urx(x),
+
+and
+
+uxp(x+π/2)
+
+=sxp(x)−cxp(x)
+
+=−uxp(x). ∎
+
+Theorem 2.IV.T8 — Half-turn and complementary actions [D]
+
+Under τ_π,
+
+urx(x+π)=urx(x),
+
+uxp(x+π)=uxp(x).
+
+Under ι_d,
+
+urx(π/2−x)=uxp(x),
+
+uxp(π/2−x)=urx(x).
+
+Proof.
+
+Half-turn invariance follows immediately from primitive half-turn invariance. Complementary exchange is Theorem 2.IV.T1. ∎
+
+Corollary 2.IV.C7 — UNA pair symmetry summary
+
+Reflection swaps the pair and reverses both signs.
+
+Quarter-turn preserves the labels and reverses both signs.
+
+Half-turn preserves both labels and signs.
+
+Complementary reflection swaps the pair without reversing sign.
+
+This symmetry pattern matches the transformation laws of ε established before the UNA layer was introduced.
+

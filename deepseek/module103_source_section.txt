@@ -1,0 +1,86 @@
+2.IX — DIFFERENTIAL, INTEGRAL, AND ASYMPTOTIC CLOSURE OF THE PRIMITIVE QUARTET
+
+2.IX.A — Scope of the calculus layer
+
+The preceding sections established the primitive quartet algebraically, exposed its half-angle charts, derived the UNA and FlatWave closures, reduced the same-phase system by Möbius transformation, and extracted a smooth harmonic carrier. The present section returns to the four primitive functions themselves and asks what differential and integral structure follows from their canonical definitions.
+
+The answer is unusually compact. Each reciprocal-conjugate primitive satisfies an autonomous Riccati equation on its maximal natural channel domain. The reciprocal partner carries the opposite sign. Applying arctan linearizes every equation to constant slope ±1/2, reproducing the half-angle atlas from calculus alone.
+
+No physical time variable or dynamical law is introduced. Derivatives are with respect to the inherited dimensionless phase coordinate x.
+
+2.IX.B — Sine-channel differential closure
+
+Theorem 2.IX.T1 — Envelope derivative form for the sine pair [D_s]
+
+For every x∈D_s,
+
+srx'=-srx|csc x|,
+
+sxp'=+sxp|csc x|.
+
+Proof.
+
+On any connected component of D_s, the sign α=sgn(sin x) is constant and
+
+srx=(α+cos x)/sin x.
+
+Differentiation gives
+
+srx'
+
+=[-sin²x-(α+cos x)cos x]/sin²x
+
+=-(1+α cos x)/sin²x.
+
+Since
+
+1+α cos x=α(α+cos x)
+
+and
+
+α/sin x=|csc x|,
+
+we obtain
+
+srx'=-srx|csc x|.
+
+Because sxp=1/srx,
+
+sxp'=-srx'/srx²
+
+=sxp|csc x|. ∎
+
+Theorem 2.IX.T2 — Autonomous sine Riccati pair [D_s]
+
+For every x∈D_s,
+
+srx'=-(1+srx²)/2,
+
+sxp'=+(1+sxp²)/2.
+
+Proof.
+
+Section 2.I gives
+
+|csc x|=(srx+sxp)/2.
+
+Using sxp=1/srx,
+
+srx|csc x|
+
+=srx(srx+1/srx)/2
+
+=(srx²+1)/2.
+
+Substitute into Theorem 2.IX.T1. The sxp equation follows identically or by reciprocal differentiation. ∎
+
+Corollary 2.IX.C1 — Exact monotonicity on maximal sine components
+
+On every connected component (nπ,(n+1)π) of D_s,
+
+srx is strictly decreasing,
+
+sxp is strictly increasing.
+
+This strengthens the earlier quadrant-wise monotonicity: no loss of smoothness occurs when the sine pair crosses a cosine-zero point.
+

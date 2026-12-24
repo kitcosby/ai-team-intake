@@ -1,0 +1,118 @@
+2.IX.C — Cosine-channel differential closure
+
+Theorem 2.IX.T3 — Envelope derivative form for the cosine pair [D_c]
+
+For every x∈D_c,
+
+cxp'=+cxp|sec x|,
+
+crx'=-crx|sec x|.
+
+Proof.
+
+On a connected component of D_c, β=sgn(cos x) is constant. Differentiate the signed rational form
+
+cxp=(β+sin x)/cos x
+
+or differentiate |sec x|+tan x directly while β is fixed. In either case,
+
+cxp'=cxp|sec x|.
+
+Then use crx=1/cxp to obtain
+
+crx'=-crx|sec x|. ∎
+
+Theorem 2.IX.T4 — Autonomous cosine Riccati pair [D_c]
+
+For every x∈D_c,
+
+cxp'=+(1+cxp²)/2,
+
+crx'=-(1+crx²)/2.
+
+Proof.
+
+Use
+
+|sec x|=(cxp+crx)/2
+
+and crx=1/cxp exactly as in the sine-channel proof. ∎
+
+Corollary 2.IX.C2 — Exact monotonicity on maximal cosine components
+
+On every connected component (−π/2+nπ,π/2+nπ) of D_c,
+
+cxp is strictly increasing,
+
+crx is strictly decreasing.
+
+The cosine pair remains smooth through the sine-zero point in the middle of each such component.
+
+2.IX.D — Arctangent linearization
+
+The nonlinear Riccati equations are exactly linearized by the principal arctangent because every primitive is strictly positive.
+
+Theorem 2.IX.T5 — Constant-slope arctangent coordinates [D_s,D_c]
+
+On their natural domains,
+
+d/dx arctan(srx)=-1/2,
+
+d/dx arctan(sxp)=+1/2,
+
+d/dx arctan(cxp)=+1/2,
+
+d/dx arctan(crx)=-1/2.
+
+Proof.
+
+For a differentiable positive function y,
+
+d/dx arctan y=y'/(1+y²).
+
+Substitute the four Riccati equations. ∎
+
+Corollary 2.IX.C3 — Differential recovery of the half-angle atlas
+
+With θ_s∈(0,π) and θ_c∈(−π/2,π/2) as defined in 2.II,
+
+arctan(srx)=π/2−θ_s/2,
+
+arctan(sxp)=θ_s/2,
+
+arctan(cxp)=π/4+θ_c/2,
+
+arctan(crx)=π/4−θ_c/2.
+
+Equivalently,
+
+srx=cot(θ_s/2),
+
+sxp=tan(θ_s/2),
+
+cxp=tan(π/4+θ_c/2),
+
+crx=tan(π/4−θ_c/2).
+
+Thus the half-angle atlas and the autonomous Riccati calculus are two exact descriptions of the same primitive structure.
+
+Corollary 2.IX.C4 — Exact phase quadratures
+
+Along any connected natural-domain component,
+
+dx=-2 d(srx)/(1+srx²)
+
+=+2 d(sxp)/(1+sxp²),
+
+and
+
+dx=+2 d(cxp)/(1+cxp²)
+
+=-2 d(crx)/(1+crx²).
+
+Hence a phase difference within one chart is recovered directly by an arctangent difference of any one primitive coordinate.
+
+Clarification 2.IX.CL1 — Constant slope is not constant physical rate
+
+The constant derivatives of the arctangent coordinates are with respect to x. No clock, elapsed time, velocity, frequency, or physical evolution parameter has been supplied.
+

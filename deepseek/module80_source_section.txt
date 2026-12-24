@@ -1,0 +1,130 @@
+2.IV.G — Permanent diagnostic for the retired sign
+
+The historical transcription error can be detected algebraically without referring to notation history.
+
+Negative Theorem 2.IV.N1 — Reversed-uxp diagnostic [D]
+
+Let the retired reversed expression be
+
+sxp−cxp.
+
+Then it equals −uxp, has sign −ε, and when paired with urx gives
+
+urx+(sxp−cxp)
+
+=2|csc x|−2|sec x|.
+
+Proof.
+
+The first statement follows directly from Definition 2.IV.D2.
+
+Since sgn(uxp)=ε, its negative has sign −ε.
+
+For the sum,
+
+urx+(sxp−cxp)
+
+=(srx−crx)+(sxp−cxp)
+
+=(srx+sxp)−(cxp+crx).
+
+By primitive conjugate-sum recovery,
+
+srx+sxp=2|csc x|,
+
+cxp+crx=2|sec x|.
+
+Therefore
+
+urx+(sxp−cxp)
+
+=2|csc x|−2|sec x|. ∎
+
+Corollary 2.IV.C8 — The reversed sign destroys the common-sign UNA architecture
+
+The canonical pair urx,uxp always has common sign ε. Replacing uxp by sxp−cxp forces the two displayed UNA quantities to have opposite signs everywhere on D.
+
+Therefore the reversed expression cannot be substituted into any later theorem that depends on the canonical common-sign pair.
+
+Corollary 2.IV.C9 — π/4 checksum [Q]
+
+At x=π/4,
+
+srx=cxp=√2+1,
+
+sxp=crx=√2−1.
+
+Hence
+
+urx=2,
+
+uxp=2,
+
+while the retired reversed expression equals −2.
+
+The correct and retired conventions therefore differ maximally even at the simplest symmetric interior point.
+
+Clarification 2.IV.CL3 — The double-angle checksum remains downstream
+
+The present section has already excluded the reversed sign by definition, symmetry, and common-sign structure. Section 2.V will provide a still stronger checksum: only the canonical pair produces the intended exact double-angle closure when the two UNA functions are added.
+
+2.IV.H — Status of the UNA layer
+
+Theorem 2.IV.T9 — Derived status of urx and uxp [D]
+
+The UNA functions are derived from the primitive quartet and add no new continuous generator.
+
+Proof.
+
+Both urx and uxp are finite arithmetic combinations of the four primitive values at the same phase. Therefore they are deterministic readouts of the primitive representation. ∎
+
+Corollary 2.IV.C10 — UNA does not enlarge primitive information
+
+Any distinction invisible to the primitive quartet remains invisible to urx and uxp. In particular, because the primitives are π-periodic,
+
+urx(x+π)=urx(x),
+
+uxp(x+π)=uxp(x),
+
+and neither derived function can recover the lost half-turn branch.
+
+2.IV.I — Non-scope
+
+The prefixes and historical verbal names attached to urx and uxp do not establish physical input/output, expansion/contraction, creation/annihilation, forward/backward time, supply/demand, probability flow, or energy transfer.
+
+Their common sign is a mathematical consequence of the reciprocal-trigonometric branch structure. It is not yet a physical orientation or preferred chirality.
+
+Their nonvanishing does not imply a physical prohibition against zero states. It means only that these two particular mathematical functions do not attain zero on D.
+
+Book 2, Section 2.IV — Closure ledger
+
+Inherited mathematics used: primitive definitions and reciprocal identities from 2.I; half-angle range and ε threshold structure from 2.II; primitive symmetry orbit from 2.III; Book 1 absolute-magnitude branch forms; and ordinary Pythagorean trigonometry.
+
+Source provenance: historical T0.II defines urx=srx−crx and the canonical uxp=cxp−sxp, then proves exact branch forms and common sign using an auxiliary branch coordinate. The revised derivation removes the unnecessary auxiliary coordinate by writing the UNA numerators directly in terms of |sin x|, |cos x|, and ε. The historical reversed transcription sxp−cxp is retained only as a retired diagnostic and is not an alternate convention.
+
+New Projection-specific names activated: urx, uxp.
+
+New persistent mathematical symbols introduced: 0.
+
+New Projection-specific mathematical axioms: 0.
+
+Physics imports: 0.
+
+Projection contracts: 0.
+
+Empirical calibrations: 0.
+
+FlatWave introduced: no.
+
+Saw reciprocals introduced: no.
+
+Double-angle UNA sum proved: not yet.
+
+Proved in 2.IV: the canonical UNA definitions; complementary exchange; exact absolute-magnitude branch forms; common sign ε; nonvanishing; the rational forms with common numerator zw−1; the UNA ratio; the full primitive-induced symmetry action on the UNA pair; and a permanent algebraic diagnostic excluding the retired reversed uxp sign.
+
+Certified handoff: 2.V is the first major climax of Book 2. It will add the two canonically signed UNA functions, show the exact cancellation of their internal magnitude imbalance, and derive
+
+urx+uxp=4/sin 2x.
+
+The same section will derive the corresponding unsigned product identity, so that the signed and unsigned double-angle structures stand side by side in preparation for the FlatWave theorem.
+

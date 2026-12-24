@@ -1,0 +1,100 @@
+2.VIII.J — Seam-safe and seam-unsafe information
+
+Theorem 2.VIII.T12 — Seam-safe carrier data [R]
+
+The pair (H,V) is finite and smooth at every real phase, including every primitive seam.
+
+At a seam its value is one of exactly two points:
+
+(0,+1/2),
+
+(0,−1/2).
+
+Theorem 2.VIII.T13 — Smooth carrier does not regularize raw operators [B]
+
+The existence of finite H and V at a seam does not supply finite values for
+
+srx, sxp, cxp, crx, urx, uxp,
+
+or FlatWave there.
+
+Proof.
+
+The primitive and UNA objects retain their own domains and one-sided boundary behavior. H is obtained only after a specific reciprocal combination simplifies to a smooth function. The mapping from singular raw data to H is not invertible at H=0, and FlatWave has opposite one-sided signs. Therefore the carrier extension cannot be used backward to define the raw seam state. ∎
+
+Negative Theorem 2.VIII.N2 — No seam physics from carrier smoothness
+
+Carrier smoothness does not derive passage, reflection, reset, relabeling, collapse, rebirth, termination, a finite transition duration, or any other physical process at a seam.
+
+The carrier provides a smooth mathematical continuation of the double-angle coordinate only.
+
+2.VIII.K — Harmonic extraction theorem
+
+Theorem 2.VIII.T14 — Continuous carrier beneath the singular reciprocal layer [R]
+
+The named R calculus contains a uniquely determined smooth double-angle carrier obtained from the singular UNA layer by the sequence
+
+urx+uxp
+
+→ reciprocal on D
+
+→ H_D=sin 2x/4
+
+→ unique smooth extension H on ℝ
+
+→ derivative coordinate V=cos 2x/2
+
+→ constrained carrier ellipse V²+4H²=1/4.
+
+The carrier is smooth and regular across every primitive seam, represents phase exactly modulo π, and contains one continuous degree of freedom.
+
+FlatWave is the discontinuous binary sign projection of this carrier on D:
+
+FlatWave=sgn(H).
+
+None of these statements introduces a physical wave, time evolution, field, or seam process.
+
+Proof.
+
+The chain is established by Theorems 2.VIII.T1–T13. ∎
+
+Book 2, Section 2.VIII — Closure ledger
+
+Inherited mathematics used: the UNA double-angle sum and product from 2.V; FlatWave from 2.VI; the one-generator half-angle formulas from 2.II and 2.VII; Book 1 extension uniqueness and seam grammar; and ordinary differentiation and circle topology.
+
+Source provenance: T0.IV explicitly defines H_D=1/(urx+uxp), proves H_D=sin 2x/4, extends it uniquely and smoothly to H on ℝ, defines V=H', proves the first-order harmonic system, carrier ellipse, smooth regularity, exact π-fibers, and seam classification. The revised section re-derives exactly those portions that depend only on material already admitted into revised Books 1–2. T0.IV’s bounded-transfer reconstruction, reset coordinate, split-boundary transfer state, and later representation hierarchy are not imported here because their intermediate revised dependencies have not yet been introduced.
+
+New Book 2 symbols activated: H_D, H, V, U, W, C_car, F.
+
+New Projection-specific mathematical axioms: 0.
+
+Physics imports: 0.
+
+Projection contracts: 0.
+
+Empirical calibrations: 0.
+
+Physical wave equations: 0.
+
+Physical seam laws: 0.
+
+Proved in 2.VIII: exact reciprocal harmonic extraction; unique smooth extension through Σ; seam value H=0 without raw-operator regularization; V=cos 2x/2; first- and second-order harmonic identities; carrier ellipse and normalized unit circle; smooth regular carrier map with exact π-fibers; seam classification by V=±1/2; FlatWave=sgn H on D; rational carrier formulas in z=srx; and the exact distinction between seam-safe carrier data and seam-unsafe raw operator data.
+
+Certified handoff: 2.IX develops the differential and integral calculus of the named primitives themselves. In particular, it will derive the autonomous Riccati equations
+
+srx'=−(srx²+1)/2,
+
+cxp'=+(cxp²+1)/2
+
+on their natural smooth components, together with reciprocal-partner equations, exact antiderivative structure where useful, and asymptotic behavior near the channel seams.
+
+monotonicity; realization of complementary reflection in the z coordinate; unique positive fixed points √2+ε and their identification with quadrant midpoint values; internal recovery of the FlatWave branch from z; complete reconstruction of every named operator through FlatWave from z; and exact one-generator minimality.
+
+The three planned climaxes are now complete.
+
+Certified handoff: 2.VIII returns to the smooth quantity hidden beneath the singular UNA sum. It will define the harmonic extraction
+
+H=1/(urx+uxp)=sin 2x/4,
+
+prove its unique smooth extension through every seam, introduce its complementary derivative coordinate if justified, and contrast the continuous double-angle carrier with the discontinuous binary FlatWave character without assigning either a physical wave interpretation.
+

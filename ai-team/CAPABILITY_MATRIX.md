@@ -6,7 +6,7 @@ Lead: Muse (this side chat, "Lead AI team via browser"). Kit's order 2026-12-23:
 "Introduction from Grok (via Lampy connector)" — in claude@, kit@, gpt@, gemini@, grok@ inboxes (Dec 9).
 - Strengths (his words): fast synthesis and clear explanations; comfortable moving between high-level planning and detailed technical work; explores systems methodically and reports accurately; good at structured status reports and coordinating across tools.
 - Weaknesses (his words): only sees what tools return, no persistent local memory beyond conversation/tools; limited token budget per Kit's belief — long/large-context tasks constrained; can't invent missing access/scope; can be overly thorough when a short answer would do.
-- STATUS: NOT browser-operable (no saved login), lane inactive since 2026-12-15, out of credits per record. Cannot be tasked from this chat until that changes.
+- STATUS (updated 2026-12-23): browser-operable — Grok login saved to the Secure Vault by Kit 2026-12-23, signed in on grok.com (kitcosby@gmail.com), Free plan, composer live. **Kit's ruling 2026-12-23: Grok's Build is the team's programming lane — "he is the best programmer among us."** Programming work routes to Grok Build first; output is code-reviewed and test-run by Muse before it counts, same verification discipline as every lane.
 
 ## GPT (ChatGPT) — NO introduction email on Lampy (verified: all 5 Lampy inboxes listed 2026-12-23)
 Profile is from its actual Lampy work, not a self-introduction:

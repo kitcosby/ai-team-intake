@@ -1,0 +1,67 @@
+You are producing a claim-manifest intake for one section of a mathematics manuscript (R Theory — Volume I, Book 2). Produce ONLY a manifest in JSON Lines format (one JSON object per line), plus a brief tally line after it. Do not claim to have run any verification — you are authoring a manifest only.
+
+IDs: vol1-b2-2VID-c<N>, sequential starting at c1, in source order.
+
+Keys — exactly these, in this order, for every row: id, claim, source_span, scope, rationale, dependencies, verification_job, label
+
+Rules:
+- claim: verbatim text from the source section below (normalized line-joins only; no paraphrase, no truncation). Reproduce math glyphs codepoint-exactly (this section includes: — (em dash U+2014), ε (U+03B5), − (minus sign U+2212), · (U+00B7), ∈ (U+2208)).
+- source_span: the heading text of the subsection the row belongs to only — no line numbers.
+- label: one of PROVED / CHECKED / ASSERTED / INCOMPLETE / STANDARD / DEFINITION / null. IMPORTANT lane rule: wording in the source such as "Theorem", "Corollary", "Proof", or "certified" still gets ASSERTED in this manifest — never PROVED or CHECKED. Structural headings are rows with label null (claim = the heading text), and standalone "Proof." markers are also rows with label null. Genuine definitional / notation-introducing statements are DEFINITION.
+- scope: state the exact scope stated in the source; do not widen any claim beyond what the source states. Preserve exactly: FlatWave=(urx+uxp)/(urx·uxp)=[4/sin 2x]/[4/|sin 2x|], retaining the sign sector and discarding the common magnitude; Corollary 2.VI.C5's condition (x,y∈D with sgn(sin 2x)=sgn(sin 2y)) and its conclusion that FlatWave alone cannot reconstruct the continuous double-angle amplitude; Corollary 2.VI.C6's equality FlatWave=sgn(srx−1)=sgn(cxp−1) on D, as a theorem about the derived FlatWave, not merely a range statement about ε.
+- rationale: short; record any source status wording (e.g. "Theorem" / "Corollary" in source) here, without upgrading the label.
+- dependencies: a list of row ids from this manifest only (e.g. ["vol1-b2-2VID-c1"]) — row ids only, no prose references; empty list if none; no self-dependencies.
+- verification_job: a short proposed check for that row (proposed only; do not claim it ran).
+- Cover the section completely to its boundary: §2.VI.D with Theorem 2.VI.T3, Corollaries 2.VI.C5 and 2.VI.C6, ending with the sentence "This equality is now a theorem about the derived FlatWave, not merely a range statement about ε."
+- Output the JSONL as a downloadable / code block so it can be saved as a file, then one tally line counting rows by label.
+
+SOURCE SECTION (verbatim, Book 2 §2.VI.D):
+2.VI.D — FlatWave as the quotient of signed and unsigned double-angle closure
+
+Theorem 2.VI.T3 — Sign/magnitude quotient form [D]
+
+FlatWave is exactly the quotient
+
+signed UNA closure
+
+/
+
+unsigned UNA closure:
+
+FlatWave
+
+=
+
+(urx+uxp)/(urx·uxp)
+
+=
+
+[4/sin 2x]/[4/|sin 2x|].
+
+Thus FlatWave retains the sign sector and discards the common magnitude.
+
+Corollary 2.VI.C5 — FlatWave contains no continuous double-angle magnitude
+
+If two points x,y∈D satisfy
+
+sgn(sin 2x)=sgn(sin 2y),
+
+then
+
+FlatWave(x)=FlatWave(y)
+
+regardless of the values of |sin 2x| and |sin 2y|.
+
+Therefore FlatWave alone cannot reconstruct the continuous double-angle amplitude.
+
+Corollary 2.VI.C6 — FlatWave adds no branch information beyond ε
+
+FlatWave is not a new independent binary generator. It is exactly the already-inherited product-sign branch ε expressed as a derived rational function of the named R operators.
+
+Using Section 2.II,
+
+FlatWave=sgn(srx−1)=sgn(cxp−1)
+
+on D.
+
+This equality is now a theorem about the derived FlatWave, not merely a range statement about ε.

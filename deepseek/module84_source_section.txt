@@ -1,0 +1,24 @@
+2.V.E — Reciprocal double-angle forms
+
+Because the UNA sum and product never vanish on D, their reciprocals are defined there.
+
+Corollary 2.V.C6 — Signed reciprocal closure [D]
+
+For every x∈D,
+
+1/(urx+uxp)=sin 2x/4.
+
+Corollary 2.V.C7 — Unsigned reciprocal closure [D]
+
+For every x∈D,
+
+1/(urx·uxp)=|sin 2x|/4.
+
+Clarification 2.V.CL2 — Algebraic reciprocal versus seam extension
+
+The preceding formulas are identities on D. The right-hand sides have meaningful limiting and extension behavior at Σ, but this section does not yet use those smooth or continuous extensions to assign seam values to the left-hand reciprocal expressions.
+
+That distinction remains governed by the Book 1 rule that a seam-safe composite does not retroactively regularize singular constituents.
+
+The later harmonic section will study the unique global extension of the signed reciprocal closure as its own derived object.
+

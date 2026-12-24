@@ -1,0 +1,224 @@
+
+==============================================================================
+=== JAMES HOME ===
+==============================================================================
+mode: READ-ONLY
+james_home: /opt/james/james-server-jpa-guice
+james_home_source: process
+james_home_detail: process -Dworking.directory
+james_home_score: 33
+conf_directory: /opt/james/james-server-jpa-guice/conf
+james_processes:
+  pid=85 cwd=/opt/james/james-server-jpa-guice cmdline=/usr/bin/java -Xms256m -Xmx768m -Dworking.directory=. -Djava.rmi.server.hostname=127.0.0.1 -Djdk.tls.ephemeralDHKeySize=2048 -Dlogback.configurationFile=conf/logback.xml -jar james-server-jpa-app.jar
+    working.directory=.
+config_files_read: 20
+config_notes:
+  skipped secret-like file name: jmxremote.password
+  skipped secret-like file name: keystore
+  skipped secret-like file name: jmxremote.access
+
+==============================================================================
+=== DERBY DATABASE ===
+==============================================================================
+configured_url:
+  key=database.url
+  source=/opt/james/james-server-jpa-guice/conf/james-database.properties
+  url=jdbc:derby:../var/store/derby;create=true
+resolution_candidates:
+  basis=process cwd base=/opt/james/james-server-jpa-guice path=/opt/james/var/store/derby is_dir=true service.properties=true
+status: FOUND
+path: /opt/james/var/store/derby
+basis: process cwd (service.properties present)
+size_bytes: 3951260
+file_count: 133
+largest_files:
+  1081344 /opt/james/var/store/derby/seg0/c4b0.dat
+  1048576 /opt/james/var/store/derby/log/log2.dat
+  212992 /opt/james/var/store/derby/seg0/c230.dat
+  143360 /opt/james/var/store/derby/seg0/c510.dat
+  69632 /opt/james/var/store/derby/seg0/ca1.dat
+immediate_children:
+  README_DO_NOT_TOUCH_FILES.txt
+  db.lck
+  dbex.lck
+  log
+  seg0
+  service.properties
+  tmp
+
+==============================================================================
+=== DERBY PROPERTIES ===
+==============================================================================
+derby.properties: ABSENT
+derby.properties_searched:
+  /opt/james/james-server-jpa-guice/derby.properties
+  /opt/james/james-server-jpa-guice/bin/derby.properties
+  /opt/james/james-server-jpa-guice/conf/derby.properties
+  /opt/james/var/store/derby/derby.properties
+  /opt/james/var/store/derby.properties
+file: /opt/james/var/store/derby/service.properties
+service.properties: PRESENT
+database_dir: /opt/james/var/store/derby
+setting_count: 16
+comment_line_count: 7
+settings:
+  SysconglomeratesIdentifier=32
+  SyscolumnsIdentifier=144
+  derby.serviceLocale=en_US
+  SystablesIdentifier=96
+  SysconglomeratesIndex3Identifier=81
+  derby.storage.propertiesId=16
+  derby.serviceProtocol=org.apache.derby.database.Database
+  SyscolumnsIndex1Identifier=161
+  SysschemasIndex2Identifier=225
+  SystablesIndex2Identifier=129
+  SyscolumnsIndex2Identifier=177
+  SysconglomeratesIndex2Identifier=65
+  SysschemasIndex1Identifier=209
+  SysschemasIdentifier=192
+  SystablesIndex1Identifier=113
+  SysconglomeratesIndex1Identifier=49
+
+==============================================================================
+=== DERBY LOG DEVICE ===
+==============================================================================
+status: INCLUDED_IN_DATABASE
+path: /opt/james/var/store/derby/log
+basis: no active logDevice in service.properties, JDBC URL, or process properties; Derby keeps the transaction log inside the database directory
+database_dir: /opt/james/var/store/derby
+default_log_subdir_present: yes
+size_bytes: INCLUDED_IN_DATABASE
+file_count: INCLUDED_IN_DATABASE
+largest_files:
+  (included in derby-database measure; not counted again)
+
+==============================================================================
+=== ACTIVEMQ STORE ===
+==============================================================================
+config_references:
+  (none)
+status: FOUND
+path: /opt/james/james-server-jpa-guice/var/store/activemq
+basis: embedded default file://var/store/activemq/brokers/KahaDB via process -Dworking.directory (directory exists)
+size_bytes: 33825032
+file_count: 4
+largest_files:
+  33554432 /opt/james/james-server-jpa-guice/var/store/activemq/brokers/KahaDB/db-1.log
+  135424 /opt/james/james-server-jpa-guice/var/store/activemq/brokers/KahaDB/db.redo
+  135168 /opt/james/james-server-jpa-guice/var/store/activemq/brokers/KahaDB/db.data
+  8 /opt/james/james-server-jpa-guice/var/store/activemq/brokers/KahaDB/lock
+immediate_children:
+  blob-transfer
+  brokers
+matched_paths:
+  /opt/james/james-server-jpa-guice/var/store/activemq/brokers/KahaDB (embedded default file://var/store/activemq/brokers/KahaDB via process -Dworking.directory (directory exists))
+  /opt/james/james-server-jpa-guice/var/store/activemq/blob-transfer (embedded default file://var/store/activemq/blob-transfer via process -Dworking.directory (directory exists))
+  /opt/james/james-server-jpa-guice/var/store/activemq/brokers (embedded default file://var/store/activemq/brokers via process -Dworking.directory (directory exists))
+  /opt/james/james-server-jpa-guice/var/store/activemq (directory var/store/activemq exists)
+
+==============================================================================
+=== BLOBSTORE ===
+==============================================================================
+implementation: NOT CONFIGURED
+path_properties: (none)
+status: NOT FOUND
+path: NOT FOUND
+basis: no blob configuration and the file://var/blob directory does not exist
+size_bytes: NOT FOUND
+file_count: NOT FOUND
+largest_files:
+  (none)
+
+==============================================================================
+=== CONF DIRECTORY ===
+==============================================================================
+status: FOUND
+path: /opt/james/james-server-jpa-guice/conf
+basis: James home conf/ directory
+size_bytes: 81138
+file_count: 33
+largest_files:
+  7738 /opt/james/james-server-jpa-guice/conf/smtpserver.xml.bak-pre-auth-announce-20261221T211908Z
+  7605 /opt/james/james-server-jpa-guice/conf/smtpserver.xml.bak-pre-build-20261209
+  5915 /opt/james/james-server-jpa-guice/conf/mailetcontainer.xml
+  5915 /opt/james/james-server-jpa-guice/conf/mailetcontainer.xml.bak-pre-allgroup-20261209
+  4499 /opt/james/james-server-jpa-guice/conf/smtpserver.xml
+immediate_children:
+  dnsservice.xml
+  domainlist.xml
+  extensions.properties
+  healthcheck.properties
+  imapserver.xml
+  imapserver.xml.bak-pre-build-20261209
+  james-database-mariadb.properties
+  james-database.properties
+  jmx.properties
+  jmx.properties.bak-pre-enable-20261207
+  jmxremote.access
+  jmxremote.password
+  jvm.properties
+  jwt_publickey
+  jwt_publickey.bak-pre-build-20261209
+  keystore
+  keystore.bak-pre-build-20261209
+  listeners.xml
+  lmtpserver.xml
+  logback.xml
+  mailetcontainer.xml
+  mailetcontainer.xml.bak-pre-allgroup-20261209
+  mailrepositorystore.xml
+  managesieveserver.xml
+  pop3server.xml
+  recipientrewritetable.xml
+  smtpserver.xml
+  smtpserver.xml.bak-pre-auth-announce-20261221T211908Z
+  smtpserver.xml.bak-pre-build-20261209
+  usersrepository.xml
+  webadmin.properties
+  webadmin.properties.bak-pre-build-20261209
+  webadmin.properties.bak-pre-port-20261207
+
+==============================================================================
+=== FILESYSTEM FREE SPACE ===
+==============================================================================
+subject: mount holding the James home
+statvfs_path: /opt/james/james-server-jpa-guice
+fragment_size: 4096
+total_bytes: 1081101176832
+free_bytes: 977129828352
+available_bytes_non_root: 922137473024
+mount_device: /dev/sdd
+mount_point: /
+mount_fstype: ext4
+
+==============================================================================
+=== ADDITIONAL ON-DISK STORAGE ===
+==============================================================================
+derby_text_log_files:
+  722 /opt/james/james-server-jpa-guice/derby.log
+component: mail-repositories
+status: FOUND
+path: /opt/james/james-server-jpa-guice/var/mail
+basis: var/mail exists (James spool/rejection repositories; official docs say user mailboxes are not here)
+size_bytes: 0
+file_count: 0
+largest_files:
+  (none)
+
+==============================================================================
+=== SCOPE SUMMARY ===
+==============================================================================
+backup_must_cover:
+  - derby-database: status=FOUND path=/opt/james/var/store/derby size_bytes=3951260 file_count=133
+  - derby-log-device: status=INCLUDED_IN_DATABASE path=/opt/james/var/store/derby size_bytes=- file_count=-
+  - activemq-store: status=FOUND path=/opt/james/james-server-jpa-guice/var/store/activemq size_bytes=33825032 file_count=4
+  - blobstore: status=NOT FOUND path=- size_bytes=- file_count=-
+  - conf: status=FOUND path=/opt/james/james-server-jpa-guice/conf size_bytes=81138 file_count=33
+also_present_on_disk:
+  - mail-repositories: status=FOUND path=/opt/james/james-server-jpa-guice/var/mail size_bytes=0 file_count=0
+not_found:
+  - blobstore
+notes:
+  - No blob.properties and no var/blob directory. On the Spring James 3 Derby/OpenJPA app, message bodies are BLOBs inside Derby, so a missing BlobStore directory is expected and is not a second copy of mailbox data. That is a layout inference, not a located path; BlobStore stays NOT FOUND.
+  - derby.log is the Derby diagnostic text log, not the transaction log device, and is not a required backup component
+result: OK

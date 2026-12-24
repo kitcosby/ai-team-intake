@@ -1,0 +1,140 @@
+2.V.B — Why this is a genuine half-angle-to-double-angle closure
+
+The primitive quartet was exposed in 2.II as a half-angle atlas. Theorem 2.V.T1 shows that a specific cross-channel recombination of those half-angle primitives closes exactly onto the double-angle harmonic denominator.
+
+The structure can therefore be summarized without interpretation as
+
+reciprocal half-angle primitives
+
+→ UNA differences
+
+→ exact double-angle reciprocal.
+
+No approximation, fit, series truncation, or external calibration is involved.
+
+Theorem 2.V.T2 — Half-angle-generator form of the UNA sum [D]
+
+Let
+
+z=srx(x)>0.
+
+Then
+
+urx+uxp
+
+=
+
+(z²+1)²/[z(z²−1)].
+
+Proof.
+
+Section 2.II proved
+
+sin 2x=
+
+4z(z²−1)/(z²+1)².
+
+Substitute this into Theorem 2.V.T1:
+
+urx+uxp
+
+=4/[4z(z²−1)/(z²+1)²]
+
+=(z²+1)²/[z(z²−1)]. ∎
+
+Corollary 2.V.C2 — The double-angle sum is already one-generator data
+
+Although urx and uxp individually still involve both same-phase primary values z=srx and w=cxp in the present dependency order, their sum is determined by z alone.
+
+This does not yet prove the one-generator theorem for the full primitive or UNA system. It proves only that this particular derived combination has already collapsed to the half-angle generator.
+
+2.V.C — The unsigned companion: UNA product closure
+
+The sum carries the sign of the double-angle sine. The product carries the corresponding unsigned magnitude.
+
+Theorem 2.V.T3 — UNA product theorem [D]
+
+For every x∈D,
+
+urx(x)uxp(x)=4/|sin 2x|.
+
+Proof.
+
+Let
+
+s=|sin x|,
+
+c=|cos x|.
+
+Then s,c>0 and s²+c²=1. From Theorems 2.IV.T2–T3,
+
+urx=(ε+c−s)/(sc),
+
+uxp=(ε+s−c)/(sc).
+
+Their product is
+
+urx·uxp
+
+=[(ε+c−s)(ε+s−c)]/(s²c²).
+
+Writing d=c−s, the numerator is
+
+(ε+d)(ε−d)
+
+=ε²−d²
+
+=1−(c−s)².
+
+Since
+
+(c−s)²=c²+s²−2sc=1−2sc,
+
+we obtain
+
+1−(c−s)²=2sc.
+
+Therefore
+
+urx·uxp
+
+=2sc/(s²c²)
+
+=2/(sc).
+
+Finally,
+
+|sin 2x|=2sc,
+
+so
+
+2/(sc)=4/|sin 2x|. ∎
+
+Corollary 2.V.C3 — UNA product is strictly positive [D]
+
+For every x∈D,
+
+urx·uxp>0.
+
+This agrees with the independently proved common-sign theorem: the two UNA factors always have the same sign.
+
+Corollary 2.V.C4 — Half-angle-generator form of the UNA product [D]
+
+For z=srx,
+
+urx·uxp
+
+=
+
+(z²+1)²/[z|z²−1|].
+
+Proof.
+
+From 2.II,
+
+|sin 2x|
+
+=4z|z²−1|/(z²+1)²
+
+because z>0. Substitute into Theorem 2.V.T3. ∎
+

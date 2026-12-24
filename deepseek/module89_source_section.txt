@@ -1,0 +1,50 @@
+2.VI.D — FlatWave as the quotient of signed and unsigned double-angle closure
+
+Theorem 2.VI.T3 — Sign/magnitude quotient form [D]
+
+FlatWave is exactly the quotient
+
+signed UNA closure
+
+/
+
+unsigned UNA closure:
+
+FlatWave
+
+=
+
+(urx+uxp)/(urx·uxp)
+
+=
+
+[4/sin 2x]/[4/|sin 2x|].
+
+Thus FlatWave retains the sign sector and discards the common magnitude.
+
+Corollary 2.VI.C5 — FlatWave contains no continuous double-angle magnitude
+
+If two points x,y∈D satisfy
+
+sgn(sin 2x)=sgn(sin 2y),
+
+then
+
+FlatWave(x)=FlatWave(y)
+
+regardless of the values of |sin 2x| and |sin 2y|.
+
+Therefore FlatWave alone cannot reconstruct the continuous double-angle amplitude.
+
+Corollary 2.VI.C6 — FlatWave adds no branch information beyond ε
+
+FlatWave is not a new independent binary generator. It is exactly the already-inherited product-sign branch ε expressed as a derived rational function of the named R operators.
+
+Using Section 2.II,
+
+FlatWave=sgn(srx−1)=sgn(cxp−1)
+
+on D.
+
+This equality is now a theorem about the derived FlatWave, not merely a range statement about ε.
+
