@@ -1,0 +1,46 @@
+2.X.H — Split boundary versus carrier gluing
+
+Theorem 2.X.T13 — Componentwise bounded extension of Saw and FlatWave [S]
+
+On each closed-quadrant component of the Book 1 split-boundary domain, saw_r, saw_x, and FlatWave possess continuous endpoint extensions given by Theorems 2.X.T3 and 2.X.T7.
+
+Proof.
+
+Inside each open quadrant the Saw responses are continuous and FlatWave is constant. The one-sided endpoint limits are finite. Because adjacent quadrant closures are kept as distinct components, incompatible left and right endpoint values are not required to coincide. ∎
+
+Theorem 2.X.T14 — Carrier gluing and Saw split traces retain different information [S,R]
+
+At a numerical seam, the smooth carrier assigns one glued point
+
+(0,+1/2)
+
+for a sine-zero seam or
+
+(0,−1/2)
+
+for a cosine-zero seam.
+
+The split Saw representation assigns two distinct directional endpoint states:
+
+(ε_−,0)
+
+and
+
+(0,ε_+).
+
+Therefore the carrier seam point does not determine which of the two split Saw endpoint states was used.
+
+Proof.
+
+The carrier values follow from 2.VIII. The two split Saw values follow from Theorem 2.X.T10. A single carrier point is the image of two distinct split directional endpoints, so the identification is many-to-one and cannot be inverted without a boundary-side label. ∎
+
+Corollary 2.X.C6 — Smooth gluing does not erase the legitimacy of split traces
+
+The carrier and split-boundary representations solve different mathematical tasks.
+
+The carrier is appropriate when one wants smooth phase tracking and seam-class identification.
+
+The split representation is appropriate when one wants to preserve the directional endpoint limits of the bounded Saw layer.
+
+Neither representation supplies a physical seam-crossing law.
+

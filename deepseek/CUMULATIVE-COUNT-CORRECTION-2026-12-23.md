@@ -138,3 +138,51 @@ Recomputed row-by-row from deliverables/module<N>/manifest.jsonl on disk (same s
 | 100 | 44 | 3239 |
 
 **Correct cumulative through Module 100: 3,239 rows.** Matches state.json (current_module 100, current_status) and QUEUE.md's cumulative line for every module 89–100 exactly; all twelve modules (89–100) carry grading.md files containing GRADED-PASS and no GRADED-FAIL. Module 100's grading notes DeepSeek's stated label tally (23/3/18) was a report-line slip only — the file itself is ASSERTED 22 / DEFINITION 3 / null 19, verbatim 44/44. No discrepancy in Modules 89–100; this addendum only extends the dossier past M88. Module 101 (Book 2 §2.VIII.G, source lines 9077+) not yet prepared or sent per state.json.
+
+## Addendum 2026-12-24 06:00 PT (self-directed hourly — extension through Module 118)
+Recomputed row-by-row from deliverables/module<N>/manifest.jsonl on disk (same scope: Modules 1 and 8–118; Modules 4–7 are other tasks and excluded, Modules 2–3 have no manifest):
+
+| Module | Rows (file) | Cumulative |
+|---|---|---|
+| 101 | 49 | 3288 |
+| 102 | 57 | 3345 |
+| 103 | 26 | 3371 |
+| 104 | 31 | 3402 |
+| 105 | 69 | 3471 |
+| 106 | 51 | 3522 |
+| 107 | 16 | 3538 |
+| 108 | 23 | 3561 |
+| 109 | 23 | 3584 |
+| 110 | 13 | 3597 |
+| 111 | 12 | 3609 |
+| 112 | 11 | 3620 |
+| 113 | 23 | 3643 |
+| 114 | 27 | 3670 |
+| 115 | 32 | 3702 |
+| 116 | 26 | 3728 |
+| 117 | 17 | 3745 |
+| 118 | 41 | 3786 |
+
+**Correct cumulative through Module 118: 3,786 rows.** Matches state.json (current_module 118, current_status) and QUEUE.md's cumulative line for every module 101–118 exactly; the through-Module-114 figure (3,670) also matches the MEMORY.md intake line. All eighteen modules (101–118) carry grading.md files containing GRADED-PASS and no GRADED-FAIL. No discrepancy in Modules 101–118; this addendum only extends the dossier past M100. Module 119 (§2.XI.C, source lines 10569+) not yet prepared per state.json.
+
+## Addendum 2026-12-24 07:00 PT (self-directed hourly — extension through Module 120)
+Recomputed row-by-row from deliverables/module<N>/manifest.jsonl on disk (counted by splitlines, not `wc -l` — Modules 119 and 120 manifests lack a trailing newline, so `wc -l` undercounts each by 1: 13 and 15 vs true 14 and 16):
+
+| Module | Rows (file) | Cumulative |
+|---|---|---|
+| 119 | 14 | 3800 |
+| 120 | 16 | 3816 |
+
+**Correct cumulative through Module 120: 3,816 rows.** Matches state.json (current_module 120, current_status) and QUEUE.md's cumulative lines for M119 (3,800) and M120 (3,816) exactly. Both modules carry grading.md files containing GRADED-PASS and no GRADED-FAIL (M119: ASSERTED 8 / DEFINITION 1 / null 5, verbatim 14/14; M120: ASSERTED 11 / null 5, verbatim 16/16). No discrepancy in Modules 119–120; this addendum only extends the dossier past M118. Module 121 (Book 2 §2.XI.E, source lines 10687+) not yet prepared or sent per state.json.
+
+## Addendum 2026-12-24 16:15 PT (self-directed hourly — extension through Module 124)
+Recomputed row-by-row from deliverables/module<N>/manifest.jsonl on disk (counted by splitlines; same scope: Modules 1 and 8–124; Modules 4–7 are other tasks and excluded, Modules 2–3 have no manifest):
+
+| Module | Rows (file) | Cumulative |
+|---|---|---|
+| 121 | 22 | 3838 |
+| 122 | 18 | 3856 |
+| 123 | 9 | 3865 |
+| 124 | 50 | 3915 |
+
+**Correct cumulative through Module 124: 3,915 rows.** Matches state.json (current_module 124, current_status) and QUEUE.md's cumulative line for every module 121–124 exactly. All four modules carry grading.md files containing GRADED-PASS and no GRADED-FAIL (M121 clean, verbatim 22/22, tally self-corrected in DeepSeek's report line only; M122 as corrected, verbatim 18/18, Corollary 2.XI.C6 heading row flipped to null scope in the record copy, DeepSeek's stated tally a report-line slip only; M123 clean, verbatim 9/9; M124 clean, verbatim 50/50, tally matched). No discrepancy in Modules 121–124; this addendum only extends the dossier past M120. Module 125 (Book 2 §2.XI.I, source lines 10971+) not yet prepared per state.json; the DeepSeek loop is in the Christmas pause set until Dec 26.

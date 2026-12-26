@@ -1,0 +1,81 @@
+You are producing a claim-manifest intake for one section of a mathematics manuscript (R Theory — Volume I, Book 2). Produce ONLY a manifest in JSON Lines format (one JSON object per line), plus a brief tally line after it. Do not claim to have run any verification — you are authoring a manifest only.
+
+IDs: vol1-b2-2XI-c<N>, sequential starting at c1, in source order.
+
+Keys — exactly these, in this order, for every row: id, claim, source_span, scope, rationale, dependencies, verification_job, label
+
+Rules:
+- claim: verbatim text from the source section below (normalized line-joins only; no paraphrase, no truncation). Reproduce math glyphs codepoint-exactly (this section includes: — (em dash U+2014) ×10, Σ (Greek capital sigma U+03A3) ×4 in Σ_s and Σ_c, – (en dash U+2013) ×3, ∞ (U+221E) ×2, − (minus sign U+2212) ×2, ℝ (U+211D) ×1, ± (U+00B1) ×1, ∎ (U+220E) ×1, → (U+2192) ×1, and the curly quotes “ ” (U+201C/U+201D) around "the seam" — reproduce exactly, no substitutions). Cover EVERY non-empty source line, including standalone connective / lead-in lines (e.g. "At Σ_s,", "At Σ_c,", "The exact endpoint exchange") as their own rows where they appear as separate lines — do not omit any line.
+- source_span: the heading text of the subsection the row belongs to only — no line numbers.
+- label: one of PROVED / CHECKED / ASSERTED / INCOMPLETE / STANDARD / DEFINITION / null. IMPORTANT lane rule: wording in the source such as "Theorem", "Negative Theorem", "Lemma", "Corollary", "Definition", "Proof", or "certified" still gets ASSERTED in this manifest — never PROVED or CHECKED — except that a genuine definitional / notation-introducing statement itself is DEFINITION. Structural headings are rows with label null (claim = the heading text), and standalone "Proof." markers are also rows with label null.
+- scope: state the exact scope stated in the source; do not widen any claim beyond what the source states. Preserve exactly: Theorem 2.X.T15's five categories — Category 1 own-channel primitive zero–pole exchange (at Σ_s, srx and sxp exchange 0 and +∞; at Σ_c, cxp and crx exchange +∞ and 0; no finite own-channel seam value exists); Category 2 opposite-channel regular crossing (at Σ_s, cxp=crx=1 with derivatives +1 and −1 respectively; at Σ_c, srx=sxp=1 with derivatives −1 and +1 respectively); Category 3 UNA mixed finite/pole traces (on each side of every seam, one UNA component tends to a finite signed unit value while the other has a signed simple pole, the roles exchanging across the seam); Category 4 Saw and FlatWave bounded split discontinuity (finite but unequal left and right endpoint vectors; FlatWave opposite unit signs; these extend componentwise on the split boundary but not continuously after gluing the two directional copies into one real seam); Category 5 carrier regularization (H and V smooth on all of ℝ; H vanishes transversely at every seam; V retains the seam class through ±1/2). Negative Theorem 2.X.N1: no theorem may state merely that an operator is singular at "the seam" without identifying which operator and which seam class are meant (sine primitives singular at a sine-zero seam while cosine primitives are regular, the reverse at a cosine-zero seam; H and V regular at both). Negative Theorem 2.X.N2: the exact endpoint exchange (|saw_r|,|saw_x|):(1,0)→(0,1), read left to right, is a statement about one-sided limits in an ordered coordinate and does not derive physical transfer, temporal passage, probability flow, causal propagation, state reset, or conservation — keep this no-go scope exactly, neither widened nor narrowed. Negative Theorem 2.X.N3: the finite carrier point at a seam cannot be substituted backward to define finite values of the own-channel primitives, UNA poles, Saw directional endpoints, or FlatWave; the carrier regularizes the derived double-angle representation, not the singular raw factors.
+- rationale: short; record any source status wording (e.g. "Theorem" / "Negative Theorem" in source) here, without upgrading the label.
+- dependencies: a list of row ids from this manifest only (e.g. ["vol1-b2-2XI-c1"]) — row ids only, no prose references; empty list if none; no self-dependencies.
+- verification_job: a short proposed check for that row (proposed only; do not claim it ran).
+- Cover the section completely to its boundary: §2.X.I (Theorem 2.X.T15 with its five categories and its proof, Negative Theorems 2.X.N1, 2.X.N2, and 2.X.N3), ending with Negative Theorem 2.X.N3's closing sentence "The carrier regularizes the derived double-angle representation, not the singular raw factors."
+- Output the JSONL as a downloadable / code block so it can be saved as a file, then one tally line counting rows by label.
+
+SOURCE SECTION (verbatim, Book 2 §2.X.I):
+2.X.I — Complete boundary taxonomy
+
+Theorem 2.X.T15 — Named boundary classification through 2.IX
+
+At the two seam classes, the named Book 2 quantities fall into five distinct analytic categories.
+
+Category 1 — Own-channel primitive zero–pole exchange.
+
+At Σ_s, srx and sxp exchange 0 and +∞.
+
+At Σ_c, cxp and crx exchange +∞ and 0.
+
+No finite own-channel seam value exists.
+
+Category 2 — Opposite-channel regular crossing.
+
+At Σ_s,
+
+cxp=crx=1
+
+with derivatives +1 and −1 respectively.
+
+At Σ_c,
+
+srx=sxp=1
+
+with derivatives −1 and +1 respectively.
+
+Category 3 — UNA mixed finite/pole traces.
+
+On each side of every seam, one UNA component tends to a finite signed unit value while the other has a signed simple pole. The roles exchange across the seam.
+
+Category 4 — Saw and FlatWave bounded split discontinuity.
+
+The Saw pair has finite but unequal left and right endpoint vectors. FlatWave has opposite unit signs. These extend componentwise on the split boundary but not continuously after gluing the two directional copies into one real seam.
+
+Category 5 — Carrier regularization.
+
+H and V are smooth on all of ℝ. H vanishes transversely at every seam, and V retains the seam class through ±1/2.
+
+Proof.
+
+This is the collected content of Theorems 2.X.T1–T14 and Sections 2.VIII–2.IX. ∎
+
+Negative Theorem 2.X.N1 — A common numerical seam does not imply a common analytic status
+
+No theorem may state merely that an operator is singular at “the seam” without identifying which operator and which seam class are meant.
+
+At a sine-zero seam the sine primitives are singular while the cosine primitives are regular; at a cosine-zero seam the reverse is true; H and V are regular at both.
+
+Negative Theorem 2.X.N2 — Boundary traces do not derive boundary dynamics
+
+The exact endpoint exchange
+
+(|saw_r|,|saw_x|):(1,0)→(0,1)
+
+when x is read from left to right is a statement about one-sided limits in an ordered coordinate. It does not derive physical transfer, temporal passage, probability flow, causal propagation, state reset, or conservation.
+
+Negative Theorem 2.X.N3 — Carrier gluing does not define raw seam values
+
+The finite carrier point at a seam cannot be substituted backward to define finite values of the own-channel primitives, UNA poles, Saw directional endpoints, or FlatWave.
+
+The carrier regularizes the derived double-angle representation, not the singular raw factors.

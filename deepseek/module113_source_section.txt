@@ -1,0 +1,46 @@
+2.X.G — Three exact regularity levels of the double-angle closure
+
+Theorem 2.X.T12 — Smooth, cusp, and jump hierarchy [R,B,D]
+
+The three closely related double-angle quantities have different seam regularity:
+
+1. Signed reciprocal sum:
+
+H=sin 2x/4
+
+extends smoothly through every seam.
+
+2. Unsigned reciprocal product:
+
+1/(urx·uxp)=|sin 2x|/4=|H|
+
+extends continuously through every seam with value 0, but is not differentiable there.
+
+3. Sign quotient:
+
+FlatWave=H/|H|=sgn(H)
+
+on D has no continuous extension through any seam.
+
+Proof.
+
+The first statement is 2.VIII.
+
+For the second, near b_k,
+
+H(b_k+h)~V(b_k)h
+
+with |V(b_k)|=1/2. Hence
+
+|H(b_k+h)|~|h|/2,
+
+whose one-sided derivatives are −1/2 and +1/2. Thus |H| has a cusp.
+
+The third follows from the opposite one-sided FlatWave limits. ∎
+
+Corollary 2.X.C5 — Absolute value can reduce differentiability even while improving boundedness
+
+Passing from H to |H| removes sign but changes a smooth transverse zero into a cusp. Passing further to sgn(H) removes magnitude and turns that cusp structure into a jump.
+
+Thus information compression and analytic regularity are not ordered by a simple rule such as fewer values means smoother representation.
+

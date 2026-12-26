@@ -1,0 +1,63 @@
+2.X.I — Complete boundary taxonomy
+
+Theorem 2.X.T15 — Named boundary classification through 2.IX
+
+At the two seam classes, the named Book 2 quantities fall into five distinct analytic categories.
+
+Category 1 — Own-channel primitive zero–pole exchange.
+
+At Σ_s, srx and sxp exchange 0 and +∞.
+
+At Σ_c, cxp and crx exchange +∞ and 0.
+
+No finite own-channel seam value exists.
+
+Category 2 — Opposite-channel regular crossing.
+
+At Σ_s,
+
+cxp=crx=1
+
+with derivatives +1 and −1 respectively.
+
+At Σ_c,
+
+srx=sxp=1
+
+with derivatives −1 and +1 respectively.
+
+Category 3 — UNA mixed finite/pole traces.
+
+On each side of every seam, one UNA component tends to a finite signed unit value while the other has a signed simple pole. The roles exchange across the seam.
+
+Category 4 — Saw and FlatWave bounded split discontinuity.
+
+The Saw pair has finite but unequal left and right endpoint vectors. FlatWave has opposite unit signs. These extend componentwise on the split boundary but not continuously after gluing the two directional copies into one real seam.
+
+Category 5 — Carrier regularization.
+
+H and V are smooth on all of ℝ. H vanishes transversely at every seam, and V retains the seam class through ±1/2.
+
+Proof.
+
+This is the collected content of Theorems 2.X.T1–T14 and Sections 2.VIII–2.IX. ∎
+
+Negative Theorem 2.X.N1 — A common numerical seam does not imply a common analytic status
+
+No theorem may state merely that an operator is singular at “the seam” without identifying which operator and which seam class are meant.
+
+At a sine-zero seam the sine primitives are singular while the cosine primitives are regular; at a cosine-zero seam the reverse is true; H and V are regular at both.
+
+Negative Theorem 2.X.N2 — Boundary traces do not derive boundary dynamics
+
+The exact endpoint exchange
+
+(|saw_r|,|saw_x|):(1,0)→(0,1)
+
+when x is read from left to right is a statement about one-sided limits in an ordered coordinate. It does not derive physical transfer, temporal passage, probability flow, causal propagation, state reset, or conservation.
+
+Negative Theorem 2.X.N3 — Carrier gluing does not define raw seam values
+
+The finite carrier point at a seam cannot be substituted backward to define finite values of the own-channel primitives, UNA poles, Saw directional endpoints, or FlatWave.
+
+The carrier regularizes the derived double-angle representation, not the singular raw factors.

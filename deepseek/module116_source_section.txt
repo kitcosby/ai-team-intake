@@ -1,0 +1,49 @@
+2.X.J — Boundary atlas theorem
+
+Theorem 2.X.T16 — Complete named seam architecture [B,S,R]
+
+The reciprocal-trigonometric operator calculus now has a fully classified boundary architecture:
+
+primitive reciprocal pairs exchange zero and pole at their own channel seams;
+
+opposite-channel primitives pass smoothly through value 1;
+
+UNA differences exchange finite unit and simple-pole roles;
+
+Saw reciprocals exchange signed unit and zero endpoint roles;
+
+FlatWave reverses its ±1 character;
+
+the unsigned reciprocal double-angle magnitude forms a cusp;
+
+and the signed harmonic carrier H, together with V, glues smoothly through the same numerical seam while retaining its sine-zero versus cosine-zero class.
+
+These statements are mutually consistent because they concern different derived representations and different extension tasks.
+
+Book 2, Section 2.X — Closure ledger
+
+Inherited mathematics used: Book 1 split-boundary and gluing grammar; primitive boundary traces from 1.VII and 2.IX; canonical UNA and Saw definitions from 2.IV and 2.VI; double-angle closure from 2.V; FlatWave from 2.VI; and the smooth carrier from 2.VIII.
+
+Source provenance: T0.IV explicitly distinguishes seam-safe carrier data from seam-unsafe raw operator data, proves carrier seam classification, and distinguishes smooth carrier gluing from split-boundary endpoint data. The revised section supplements that source structure with the exact named primitive, UNA, Saw, and FlatWave one-sided traces already derivable from revised Books 1–2, and assembles them into a single boundary atlas.
+
+New persistent mathematical symbols introduced: 0.
+
+New local notation: 0^± for signed one-sided approach to zero and ε_± for the two one-sided branch signs inside Theorem 2.X.T10 only.
+
+New Projection-specific mathematical axioms: 0.
+
+Physics imports: 0.
+
+Projection contracts: 0.
+
+Empirical calibrations: 0.
+
+Physical boundary laws: 0.
+
+Proved in 2.X: complete sine-zero and cosine-zero trace vectors for the primitive, UNA, Saw, FlatWave, H, and V layers; unified seam formulas; exact Saw endpoint exchange; H=FlatWave·saw_r·saw_x; the smooth/cusp/jump regularity hierarchy; componentwise split-boundary continuity of the bounded derived layer; noninvertibility of carrier gluing back to directional Saw endpoints; and the complete named boundary taxonomy.
+
+Certified handoff: 2.XI audits the proposed complex packaging of the UNA pair, beginning with
+
+Ψ=urx+i·uxp.
+
+The acceptance test will be strict: complex notation will be retained only to the extent that it exposes an exact invariant, simplifies the proved symmetry action, or supplies a genuinely useful representation not already present in the real one-generator and carrier descriptions. No quantum interpretation will be inferred from the appearance of i.

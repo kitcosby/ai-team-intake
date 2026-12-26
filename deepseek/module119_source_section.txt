@@ -1,0 +1,54 @@
+2.XI.C — Hyperbola geometry of Ψ_U
+
+Theorem 2.XI.T2 — UNA hyperbola constraint [D]
+
+Let
+
+u=urx,
+
+v=uxp,
+
+ε=FlatWave.
+
+Then
+
+(u−ε)(v−ε)=1.
+
+Proof.
+
+Section 2.V proved
+
+u+v=εuv.
+
+Therefore
+
+(u−ε)(v−ε)
+
+=uv−ε(u+v)+ε²
+
+=uv−ε(εuv)+1
+
+=uv−uv+1
+
+=1. ∎
+
+Corollary 2.XI.C2 — Two rectangular hyperbola branches
+
+On ε=+1 quadrants,
+
+(u−1)(v−1)=1,
+
+with u>0 and v>0.
+
+On ε=−1 quadrants,
+
+(u+1)(v+1)=1,
+
+with u<0 and v<0.
+
+Thus Ψ_U(D) does not fill the complex plane. It lies on two real one-dimensional rectangular-hyperbola branches embedded in ℂ≅ℝ².
+
+Clarification 2.XI.CL1 — Complex display does not increase dimension
+
+Although Ψ_U has a real and imaginary component, those components obey the exact hyperbola constraint above and arise from the same one-generator phase state. The complex plane is the display space, not the intrinsic state dimension.
+

@@ -1,0 +1,83 @@
+You are producing a claim-manifest intake for one section of a mathematics manuscript (R Theory — Volume I, Book 2). Produce ONLY a manifest in JSON Lines format (one JSON object per line), plus a brief tally line after it. Do not claim to have run any verification — you are authoring a manifest only.
+
+IDs: vol1-b2-2XE-c<N>, sequential starting at c1, in source order.
+
+Keys — exactly these, in this order, for every row: id, claim, source_span, scope, rationale, dependencies, verification_job, label
+
+Rules:
+- claim: verbatim text from the source section below (normalized line-joins only; no paraphrase, no truncation). Reproduce math glyphs codepoint-exactly (this section includes: ε, →, −, —, ∞, ∎).
+- source_span: the heading text of the subsection the row belongs to only — no line numbers.
+- label: one of PROVED / CHECKED / ASSERTED / INCOMPLETE / STANDARD / DEFINITION / null. IMPORTANT lane rule: wording in the source such as "Theorem", "Lemma", "Corollary", "Definition", "Proof", "Proved", or "certified" still gets ASSERTED in this manifest — never PROVED or CHECKED — except that a genuine definitional / notation-introducing statement itself is DEFINITION. Structural headings are rows with label null (claim = the heading text), and standalone "Proof." markers are also rows with label null.
+- scope: state the exact scope stated in the source; do not widen any claim beyond what the source states. Preserve exactly: at every seam b_k; the left Saw limit (ε_−,0) and right Saw limit (0,ε_+); ε_+=−ε_−, ε_−=(-1)^{k-1}, ε_+=(-1)^k; Corollary C2's absolute endpoint exchange (1,0) / (0,1) and its non-scope (not a probability-transfer law, a conservation process, or a physical handoff); Corollary C3's UNA limits (ε_−, ε_−∞) / (ε_+∞, ε_+) with ε∞ meaning divergence with sign ε.
+- rationale: short; record any source status wording here, without upgrading the label.
+- dependencies: a list of row ids from this manifest only (e.g. ["vol1-b2-2XE-c1"]) — row ids only, no prose references; empty list if none; no self-dependencies.
+- verification_job: a short proposed check for that row (proposed only; do not claim it ran).
+- Cover the section completely to its boundary: the §2.X.E heading, Theorem 2.X.T10 with its Proof. marker, Corollary 2.X.C2, and Corollary 2.X.C3 ending with its closing sentence about the finite unit UNA component and the divergent UNA component exchanging labels across every seam.
+- Output the JSONL as a downloadable / code block so it can be saved as a file, then one tally line counting rows by label.
+
+SOURCE SECTION (verbatim, Book 2 §2.X.E):
+2.X.E — Exact Saw endpoint exchange
+
+Theorem 2.X.T10 — Split Saw endpoint theorem [B]
+
+At every seam b_k, the left and right Saw limits have the form
+
+left:
+
+(saw_r,saw_x)
+
+→
+
+(ε_−,0),
+
+right:
+
+(saw_r,saw_x)
+
+→
+
+(0,ε_+),
+
+where
+
+ε_+=−ε_−,
+
+ε_−=(-1)^{k-1},
+
+ε_+=(-1)^k.
+
+The zero component approaches zero with the same sign as the nonzero component on that side.
+
+Proof.
+
+For even k this is Theorem 2.X.T3. For odd k it is Theorem 2.X.T7. ∎
+
+Corollary 2.X.C2 — Absolute Saw endpoint exchange
+
+Taking absolute values gives
+
+left:
+
+(|saw_r|,|saw_x|)→(1,0),
+
+right:
+
+(|saw_r|,|saw_x|)→(0,1).
+
+This is an exact split-boundary endpoint statement. It is not a probability-transfer law, a conservation process, or a physical handoff.
+
+Corollary 2.X.C3 — UNA reciprocal endpoint theorem
+
+The corresponding UNA limits are
+
+left:
+
+(urx,uxp)→(ε_−, ε_−∞),
+
+right:
+
+(urx,uxp)→(ε_+∞, ε_+),
+
+where the notation ε∞ means divergence with sign ε.
+
+Thus the finite unit UNA component and the divergent UNA component exchange labels across every seam, exactly reciprocally to the Saw endpoint exchange.

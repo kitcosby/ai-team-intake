@@ -1,0 +1,42 @@
+2.X.D — Unified seam formulas
+
+Let
+
+b_k=kπ/2.
+
+Then even k are sine-zero seams and odd k are cosine-zero seams.
+
+Theorem 2.X.T9 — Unified FlatWave and carrier seam law [B,R]
+
+At every b_k,
+
+lim_{x→b_k^-}FlatWave(x)=(-1)^{k-1},
+
+lim_{x→b_k^+}FlatWave(x)=(-1)^k,
+
+H(b_k)=0,
+
+V(b_k)=(-1)^k/2.
+
+Moreover, for signed h→0,
+
+H(b_k+h)~[(-1)^k/2]h.
+
+Proof.
+
+Combine Theorems 2.X.T4 and 2.X.T8 with the alternating seam decomposition. ∎
+
+Corollary 2.X.C1 — The sign jump is the sign of a smooth transverse zero
+
+FlatWave reverses at every seam because it is the sign projection of H and H has a simple zero there:
+
+FlatWave=sgn(H)
+
+on D,
+
+H(b_k)=0,
+
+H'(b_k)=V(b_k)≠0.
+
+Thus the discontinuity of FlatWave and the smoothness of H are compatible descriptions of the same zero crossing at different information levels.
+

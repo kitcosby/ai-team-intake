@@ -1,0 +1,18 @@
+2.XI.G — UNA complex audit verdict
+
+Theorem 2.XI.T6 — Status of Ψ_U
+
+The UNA complex package is mathematically legitimate and mildly useful for compact symmetry notation and for displaying the two hyperbola branches of the UNA state.
+
+It is not superior to the real one-generator or harmonic-carrier representations because:
+
+• it contains no new continuous information;
+
+• its modulus is redundant for reconstruction;
+
+• it diverges at every primitive seam;
+
+• and it does not simplify the underlying calculus enough to justify promotion to a foundational coordinate.
+
+Therefore Ψ_U is retained as an optional derived representation, not as a new primitive, axiom, or preferred state variable.
+

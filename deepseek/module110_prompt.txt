@@ -1,0 +1,59 @@
+You are producing a claim-manifest intake for one section of a mathematics manuscript (R Theory — Volume I, Book 2). Produce ONLY a manifest in JSON Lines format (one JSON object per line), plus a brief tally line after it. Do not claim to have run any verification — you are authoring a manifest only.
+
+IDs: vol1-b2-2XD-c<N>, sequential starting at c1, in source order.
+
+Keys — exactly these, in this order, for every row: id, claim, source_span, scope, rationale, dependencies, verification_job, label
+
+Rules:
+- claim: verbatim text from the source section below (normalized line-joins only; no paraphrase, no truncation). Reproduce math glyphs codepoint-exactly (this section includes: π, →, −, ≠, ∎).
+- source_span: the heading text of the subsection the row belongs to only — no line numbers.
+- label: one of PROVED / CHECKED / ASSERTED / INCOMPLETE / STANDARD / DEFINITION / null. IMPORTANT lane rule: wording in the source such as "Theorem", "Lemma", "Corollary", "Definition", "Proof", "Proved", or "certified" still gets ASSERTED in this manifest — never PROVED or CHECKED — except that a genuine definitional / notation-introducing statement itself is DEFINITION. Structural headings are rows with label null (claim = the heading text), and standalone "Proof." markers are also rows with label null.
+- scope: state the exact scope stated in the source; do not widen any claim beyond what the source states. Preserve exactly: b_k=kπ/2 with even k sine-zero seams and odd k cosine-zero seams; the unified FlatWave limits (-1)^{k-1} / (-1)^k; H(b_k)=0; V(b_k)=(-1)^k/2; H(b_k+h)~[(-1)^k/2]h for signed h→0; and Corollary C1's FlatWave=sgn(H) on D with H'(b_k)=V(b_k)≠0.
+- rationale: short; record any source status wording here, without upgrading the label.
+- dependencies: a list of row ids from this manifest only (e.g. ["vol1-b2-2XD-c1"]) — row ids only, no prose references; empty list if none; no self-dependencies.
+- verification_job: a short proposed check for that row (proposed only; do not claim it ran).
+- Cover the section completely to its boundary: the §2.X.D heading, the b_k definition, Theorem 2.X.T9 with its Proof. marker, and Corollary 2.X.C1 ending with its closing sentence about the discontinuity of FlatWave and the smoothness of H.
+- Output the JSONL as a downloadable / code block so it can be saved as a file, then one tally line counting rows by label.
+
+SOURCE SECTION (verbatim, Book 2 §2.X.D):
+2.X.D — Unified seam formulas
+
+Let
+
+b_k=kπ/2.
+
+Then even k are sine-zero seams and odd k are cosine-zero seams.
+
+Theorem 2.X.T9 — Unified FlatWave and carrier seam law [B,R]
+
+At every b_k,
+
+lim_{x→b_k^-}FlatWave(x)=(-1)^{k-1},
+
+lim_{x→b_k^+}FlatWave(x)=(-1)^k,
+
+H(b_k)=0,
+
+V(b_k)=(-1)^k/2.
+
+Moreover, for signed h→0,
+
+H(b_k+h)~[(-1)^k/2]h.
+
+Proof.
+
+Combine Theorems 2.X.T4 and 2.X.T8 with the alternating seam decomposition. ∎
+
+Corollary 2.X.C1 — The sign jump is the sign of a smooth transverse zero
+
+FlatWave reverses at every seam because it is the sign projection of H and H has a simple zero there:
+
+FlatWave=sgn(H)
+
+on D,
+
+H(b_k)=0,
+
+H'(b_k)=V(b_k)≠0.
+
+Thus the discontinuity of FlatWave and the smoothness of H are compatible descriptions of the same zero crossing at different information levels.

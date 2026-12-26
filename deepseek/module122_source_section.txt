@@ -1,0 +1,72 @@
+2.XI.F — Carrier information recoverable from Ψ_U
+
+Theorem 2.XI.T5 — Carrier reconstruction from the UNA complex package [D]
+
+Let
+
+u=Re Ψ_U,
+
+v=Im Ψ_U.
+
+Then
+
+H=1/(u+v).
+
+Moreover,
+
+sgn V=sgn(u−v)
+
+whenever V≠0, and V=0 exactly when u=v.
+
+Therefore
+
+V=
+
+sgn(u−v)√(1/4−4H²)
+
+when u≠v,
+
+and
+
+V=0
+
+when u=v.
+
+Proof.
+
+The first identity is the reciprocal UNA-sum definition of H.
+
+From the exact magnitude forms in 2.IV,
+
+u−v
+
+=2(|cos x|−|sin x|)/(|sin x||cos x|).
+
+The denominator is positive. Also
+
+2V=cos 2x
+
+=|cos x|²−|sin x|²
+
+=(|cos x|−|sin x|)(|cos x|+|sin x|).
+
+The second factor is positive, so
+
+sgn(u−v)=sgn V.
+
+Finally the carrier ellipse gives
+
+V²=1/4−4H².
+
+The sign relation selects the correct square-root branch, with V=0 at u=v. ∎
+
+Corollary 2.XI.C6 — Ψ_U and (H,V) are information-equivalent on D
+
+On D, Ψ_U reconstructs the carrier pair (H,V). Conversely, the carrier pair reconstructs the phase modulo π and therefore reconstructs Ψ_U through the already-proved named operator formulas.
+
+Their difference is therefore not interior information content. Their difference is analytic behavior at the seam:
+
+Ψ_U diverges,
+
+while (H,V) remains finite and smooth.
+

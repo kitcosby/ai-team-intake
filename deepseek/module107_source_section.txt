@@ -1,0 +1,32 @@
+2.X — COMPLETE NAMED BOUNDARY ATLAS: ZERO, POLE, JUMP, AND SMOOTH GLUING
+
+2.X.A — Purpose and one-sided convention
+
+Book 1 established that boundary behavior is function-relative and that split-boundary traces must not be confused with glued continuation. Book 2 can now instantiate that grammar for every named layer introduced so far.
+
+For a seam point b, the notation
+
+x→b^−
+
+means approach from the quadrant immediately to the left, and
+
+x→b^+
+
+means approach from the quadrant immediately to the right.
+
+Where a limit tends to zero through positive or negative values, the descriptive forms 0^+ and 0^− will be used locally to retain the one-sided sign. These are limit annotations, not new numbers.
+
+The ordered tuples used below are:
+
+primitive quartet:
+
+(srx,sxp,cxp,crx),
+
+UNA pair:
+
+(urx,uxp),
+
+Saw pair:
+
+(saw_r,saw_x).
+

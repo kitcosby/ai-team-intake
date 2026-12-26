@@ -1,0 +1,32 @@
+2.XI — COMPLEX PACKAGING AUDIT: UNA COMPLEXIFICATION AND THE UNIT CARRIER PHASOR
+
+2.XI.A — Acceptance criterion
+
+Complex notation is admitted in this book only if it does at least one of the following:
+
+• compresses an already-proved real symmetry law into a materially simpler exact statement;
+
+• exposes an invariant or algebraic geometry not already obvious in the separate real components;
+
+• provides a globally better representation for a declared mathematical task;
+
+• or yields an exact reconstruction theorem that clarifies what information is retained or discarded.
+
+The appearance of i alone is not evidence of quantum structure, electromagnetism, spin, probability amplitude, Hilbert space, or physical phase.
+
+Two candidates will be audited separately:
+
+1. the UNA complex package
+
+Ψ_U=urx+i·uxp,
+
+which packages two seam-unsafe derived coordinates;
+
+2. the carrier complex package
+
+Z_car=2V+i·4H,
+
+which packages the already-proved smooth normalized carrier coordinates.
+
+The first will be tested for whether it adds more than a compact notation for the real UNA pair. The second will be tested for whether it gives a useful exact complex form of the smooth carrier.
+

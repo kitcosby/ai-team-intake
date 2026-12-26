@@ -1,0 +1,80 @@
+2.XI.B — UNA complex package
+
+Definition 2.XI.D1 — UNA complex package [D]
+
+Define
+
+Ψ_U(x)=urx(x)+i·uxp(x).
+
+Because urx and uxp are real on D,
+
+Re Ψ_U=urx,
+
+Im Ψ_U=uxp.
+
+Therefore Ψ_U is information-equivalent to the ordered real pair (urx,uxp) by construction.
+
+Theorem 2.XI.T1 — Exact UNA complex symmetry laws [D]
+
+For every x∈D,
+
+Ψ_U(−x)=−i·conj(Ψ_U(x)),
+
+Ψ_U(x+π/2)=−Ψ_U(x),
+
+Ψ_U(x+π)=Ψ_U(x),
+
+Ψ_U(π/2−x)=i·conj(Ψ_U(x)).
+
+Proof.
+
+Write
+
+Ψ_U=u+i v
+
+with
+
+u=urx,
+
+v=uxp.
+
+Section 2.IV proved
+
+(u,v) under reflection → (−v,−u),
+
+under quarter-turn → (−u,−v),
+
+under half-turn → (u,v),
+
+under complementary reflection → (v,u).
+
+Now
+
+−i·conj(u+i v)
+
+=−i(u−i v)
+
+=−v−i u,
+
+which is exactly the reflected pair.
+
+Also
+
+−(u+i v)=−u−i v,
+
+and
+
+i·conj(u+i v)
+
+=i(u−i v)
+
+=v+i u.
+
+Thus the four complex identities follow. ∎
+
+Corollary 2.XI.C1 — Complex notation compresses the real UNA symmetry table
+
+The four two-component real transformation laws of the UNA pair reduce to multiplication by ±1 or ±i combined, where necessary, with complex conjugation.
+
+This is a genuine notational compression, but it does not create a new symmetry. The symmetry remains the one already proved in the real pair.
+

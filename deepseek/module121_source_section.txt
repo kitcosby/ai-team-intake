@@ -1,0 +1,91 @@
+2.XI.E — The direction of Ψ_U already carries the one-generator state
+
+The magnitude is not needed to reconstruct the named operator state on D.
+
+Theorem 2.XI.T4 — Direction-ratio reconstruction of z=srx [D]
+
+Let
+
+u=urx,
+
+v=uxp,
+
+ρ=u/v>0,
+
+ε=sgn u=sgn v.
+
+Then
+
+z=srx
+
+is uniquely determined by
+
+z=[ε(1+ρ)+√(ρ²+6ρ+1)]/2.
+
+Proof.
+
+Section 2.IV proved
+
+u/v=z/w.
+
+Section 2.VII gives
+
+w=(z+ε)/(εz−1).
+
+Therefore
+
+ρ
+
+=z/w
+
+=z(εz−1)/(z+ε).
+
+Multiply through:
+
+ρ(z+ε)=εz²−z.
+
+Rearrange:
+
+εz²−(1+ρ)z−ερ=0.
+
+Multiplying by ε and using ε²=1 gives
+
+z²−ε(1+ρ)z−ρ=0.
+
+The quadratic formula gives
+
+z=
+
+[ε(1+ρ)±√((1+ρ)²+4ρ)]/2
+
+=
+
+[ε(1+ρ)±√(ρ²+6ρ+1)]/2.
+
+Because ρ>0,
+
+√(ρ²+6ρ+1)>1+ρ.
+
+Exactly one of the two roots is positive on either ε branch, namely the root with the plus sign before the square root. Thus the displayed positive root is unique. ∎
+
+Corollary 2.XI.C5 — Normalized UNA direction is sufficient on D
+
+The complex direction
+
+Ψ_U/|Ψ_U|
+
+encodes both:
+
+• ε, through whether Ψ_U lies in quadrant I or quadrant III of the complex plane;
+
+• ρ=urx/uxp, through its slope.
+
+By Theorem 2.XI.T4 these determine z=srx, and Section 2.VII then reconstructs every named primitive, UNA, Saw, and FlatWave quantity.
+
+Hence the modulus of Ψ_U is informationally redundant for the static operator-reconstruction task on D.
+
+Negative Theorem 2.XI.N1 — UNA complexification is not a new generator
+
+Ψ_U does not add a continuous degree of freedom or a new independent invariant to the operator calculus.
+
+Its real and imaginary parts are the already-defined UNA pair, and even its normalized direction is sufficient to reconstruct the same one-generator state on D.

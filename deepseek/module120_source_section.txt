@@ -1,0 +1,64 @@
+2.XI.D — Modulus and signed carrier magnitude
+
+Theorem 2.XI.T3 — UNA complex modulus theorem [D]
+
+For every x∈D,
+
+|Ψ_U|²
+
+=urx²+uxp²
+
+=1/H²−2/|H|.
+
+Proof.
+
+For real u,v,
+
+|u+i v|²=u²+v²=(u+v)²−2uv.
+
+Sections 2.V and 2.VIII give
+
+u+v=1/H,
+
+uv=1/|H|.
+
+Therefore
+
+|Ψ_U|²
+
+=1/H²−2/|H|. ∎
+
+Corollary 2.XI.C3 — Modulus contains only |H|
+
+Since H²=|H|²,
+
+|Ψ_U|²
+
+=(1−2|H|)/|H|².
+
+Thus the modulus of Ψ_U depends only on the unsigned carrier magnitude |H|. It does not by itself distinguish the sign of H or the sign of V.
+
+Corollary 2.XI.C4 — Modulus range and seam divergence
+
+On D,
+
+|H|∈(0,1/4],
+
+so
+
+|Ψ_U|≥2√2.
+
+Equality occurs exactly at quadrant midpoints, where
+
+urx=uxp=2ε.
+
+As a seam is approached,
+
+|H|→0,
+
+hence
+
+|Ψ_U|→+∞.
+
+Therefore UNA complexification does not regularize the seam.
+

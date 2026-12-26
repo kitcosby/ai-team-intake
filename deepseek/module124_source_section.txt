@@ -1,0 +1,102 @@
+2.XI.H — Smooth carrier complexification
+
+The harmonic carrier has a much stronger complex packaging because its two normalized components already form the ordinary unit circle.
+
+Definition 2.XI.D2 — Unit carrier phasor [R]
+
+Define
+
+Z_car(x)=2V(x)+i·4H(x).
+
+Equivalently, using W=2V and U=4H,
+
+Z_car=W+iU.
+
+Theorem 2.XI.T7 — Euler form of the carrier [R]
+
+For every real x,
+
+Z_car(x)=cos 2x+i sin 2x=e^{2ix}.
+
+Proof.
+
+Section 2.VIII gives
+
+2V=cos 2x,
+
+4H=sin 2x.
+
+Substitution yields
+
+Z_car=cos 2x+i sin 2x.
+
+Euler’s identity
+
+e^{iθ}=cos θ+i sin θ
+
+with θ=2x gives
+
+Z_car=e^{2ix}. ∎
+
+Corollary 2.XI.C7 — Unit modulus [R]
+
+For every real x,
+
+|Z_car|=1.
+
+Proof.
+
+|Z_car|²
+
+=cos²2x+sin²2x
+
+=1. ∎
+
+Theorem 2.XI.T8 — Complex linear harmonic equation [R]
+
+For every real x,
+
+Z_car'=2i Z_car.
+
+Consequently,
+
+Z_car''+4Z_car=0.
+
+Proof.
+
+Differentiate
+
+Z_car=e^{2ix}.
+
+Then
+
+Z_car'=2i e^{2ix}=2i Z_car.
+
+Differentiating once more gives
+
+Z_car''=(2i)²Z_car=−4Z_car. ∎
+
+Corollary 2.XI.C8 — Exact complex linearization of the real carrier system
+
+The two real first-order equations
+
+H'=V,
+
+V'=−4H
+
+are equivalent, after the normalization Z_car=2V+i4H, to the single complex linear equation
+
+Z_car'=2iZ_car.
+
+This is a genuine algebraic compression of the smooth carrier dynamics in the coordinate x.
+
+Clarification 2.XI.CL2 — Linear phase equation is not physical Schrödinger evolution
+
+The occurrence of
+
+i
+
+and a first-order complex equation does not make Z_car a quantum state and does not make x physical time.
+
+No Hilbert space, Hamiltonian, Born rule, norm interpreted as probability, or time-evolution postulate has been introduced.
+

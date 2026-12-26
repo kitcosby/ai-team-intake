@@ -1,0 +1,126 @@
+2.X.B — Sine-zero seam atlas
+
+Let b∈Σ_s. By π-periodicity it is sufficient to analyze one sine-zero seam; every translated sine seam has the same named one-sided structure.
+
+Theorem 2.X.T1 — Primitive sine-seam traces [B]
+
+At every b∈Σ_s,
+
+as x→b^−,
+
+(srx,sxp,cxp,crx)
+
+→
+
+(0,+∞,1,1),
+
+while as x→b^+,
+
+(srx,sxp,cxp,crx)
+
+→
+
+(+∞,0,1,1).
+
+Moreover, cxp and crx are actually defined at b on their natural domain D_c and satisfy
+
+cxp(b)=crx(b)=1.
+
+The sine pair has no ordinary real value at b because b∉D_s.
+
+Proof.
+
+The sine zero–pole limits are Theorem 2.IX.T7. The cosine pair is regular at every sine-zero seam by Theorem 2.IX.T10. ∎
+
+Theorem 2.X.T2 — UNA sine-seam traces [B]
+
+At every b∈Σ_s,
+
+as x→b^−,
+
+(urx,uxp)
+
+→
+
+(−1,−∞),
+
+while as x→b^+,
+
+(urx,uxp)
+
+→
+
+(+∞,+1).
+
+More precisely, if h→0^+,
+
+uxp(b−h)~−2/h,
+
+urx(b+h)~+2/h,
+
+while
+
+urx(b−h)→−1,
+
+uxp(b+h)→+1.
+
+Proof.
+
+Use
+
+urx=srx−crx,
+
+uxp=cxp−sxp
+
+with Theorem 2.X.T1 and the first-order primitive asymptotics of 2.IX. ∎
+
+Theorem 2.X.T3 — Saw and FlatWave sine-seam traces [B]
+
+At every b∈Σ_s,
+
+as x→b^−,
+
+(saw_r,saw_x)
+
+→
+
+(−1,0^−),
+
+FlatWave→−1,
+
+while as x→b^+,
+
+(saw_r,saw_x)
+
+→
+
+(0^+,+1),
+
+FlatWave→+1.
+
+Proof.
+
+Reciprocate the UNA traces. Then add the Saw limits or use FlatWave=sgn(sin 2x). ∎
+
+Theorem 2.X.T4 — Carrier sine-seam value [R]
+
+At every b∈Σ_s,
+
+H(b)=0,
+
+V(b)=+1/2.
+
+Furthermore,
+
+H(b−h)~−h/2,
+
+H(b+h)~+h/2
+
+as h→0^+.
+
+Thus H crosses zero smoothly with positive derivative while FlatWave reverses from −1 to +1.
+
+Proof.
+
+Use H=sin 2x/4, V=cos 2x/2, and the first-order Taylor expansion about b=kπ. ∎
+

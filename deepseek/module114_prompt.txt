@@ -1,0 +1,64 @@
+You are producing a claim-manifest intake for one section of a mathematics manuscript (R Theory — Volume I, Book 2). Produce ONLY a manifest in JSON Lines format (one JSON object per line), plus a brief tally line after it. Do not claim to have run any verification — you are authoring a manifest only.
+
+IDs: vol1-b2-2XH-c<N>, sequential starting at c1, in source order.
+
+Keys — exactly these, in this order, for every row: id, claim, source_span, scope, rationale, dependencies, verification_job, label
+
+Rules:
+- claim: verbatim text from the source section below (normalized line-joins only; no paraphrase, no truncation). Reproduce math glyphs codepoint-exactly (this section includes: — (em dash U+2014), − (minus sign U+2212), ∎ (U+220E), ε (Greek small epsilon U+03B5) with subscript minus/plus in ε_− and ε_+ — reproduce exactly, no substitutions). Cover EVERY non-empty source line, including standalone connective / lead-in lines (e.g. "and", "for a sine-zero seam or", "for a cosine-zero seam.") as their own rows where they appear as separate lines — do not omit any line.
+- source_span: the heading text of the subsection the row belongs to only — no line numbers.
+- label: one of PROVED / CHECKED / ASSERTED / INCOMPLETE / STANDARD / DEFINITION / null. IMPORTANT lane rule: wording in the source such as "Theorem", "Lemma", "Corollary", "Definition", "Proof", or "certified" still gets ASSERTED in this manifest — never PROVED or CHECKED — except that a genuine definitional / notation-introducing statement itself is DEFINITION. Structural headings are rows with label null (claim = the heading text), and standalone "Proof." markers are also rows with label null.
+- scope: state the exact scope stated in the source; do not widen any claim beyond what the source states. Preserve exactly: Theorem 2.X.T13's componentwise bounded extension (on each closed-quadrant component of the Book 1 split-boundary domain, saw_r, saw_x, and FlatWave possess continuous endpoint extensions given by Theorems 2.X.T3 and 2.X.T7, because adjacent quadrant closures are kept as distinct components so incompatible left and right endpoint values are not required to coincide); Theorem 2.X.T14's carrier gluing ((0,+1/2) for a sine-zero seam, (0,−1/2) for a cosine-zero seam) versus the two distinct split Saw directional endpoint states (ε_−,0) and (0,ε_+), with the identification many-to-one and not invertible without a boundary-side label, so the carrier seam point does not determine which split Saw endpoint state was used; and Corollary 2.X.C6's statement that the carrier and split-boundary representations solve different mathematical tasks and neither representation supplies a physical seam-crossing law.
+- rationale: short; record any source status wording (e.g. "Theorem" / "Corollary" in source) here, without upgrading the label.
+- dependencies: a list of row ids from this manifest only (e.g. ["vol1-b2-2XH-c1"]) — row ids only, no prose references; empty list if none; no self-dependencies.
+- verification_job: a short proposed check for that row (proposed only; do not claim it ran).
+- Cover the section completely to its boundary: §2.X.H (Theorem 2.X.T13 with its proof, Theorem 2.X.T14 with its proof, Corollary 2.X.C6), ending with Corollary 2.X.C6's closing sentence "Neither representation supplies a physical seam-crossing law."
+- Output the JSONL as a downloadable / code block so it can be saved as a file, then one tally line counting rows by label.
+
+SOURCE SECTION (verbatim, Book 2 §2.X.H):
+2.X.H — Split boundary versus carrier gluing
+
+Theorem 2.X.T13 — Componentwise bounded extension of Saw and FlatWave [S]
+
+On each closed-quadrant component of the Book 1 split-boundary domain, saw_r, saw_x, and FlatWave possess continuous endpoint extensions given by Theorems 2.X.T3 and 2.X.T7.
+
+Proof.
+
+Inside each open quadrant the Saw responses are continuous and FlatWave is constant. The one-sided endpoint limits are finite. Because adjacent quadrant closures are kept as distinct components, incompatible left and right endpoint values are not required to coincide. ∎
+
+Theorem 2.X.T14 — Carrier gluing and Saw split traces retain different information [S,R]
+
+At a numerical seam, the smooth carrier assigns one glued point
+
+(0,+1/2)
+
+for a sine-zero seam or
+
+(0,−1/2)
+
+for a cosine-zero seam.
+
+The split Saw representation assigns two distinct directional endpoint states:
+
+(ε_−,0)
+
+and
+
+(0,ε_+).
+
+Therefore the carrier seam point does not determine which of the two split Saw endpoint states was used.
+
+Proof.
+
+The carrier values follow from 2.VIII. The two split Saw values follow from Theorem 2.X.T10. A single carrier point is the image of two distinct split directional endpoints, so the identification is many-to-one and cannot be inverted without a boundary-side label. ∎
+
+Corollary 2.X.C6 — Smooth gluing does not erase the legitimacy of split traces
+
+The carrier and split-boundary representations solve different mathematical tasks.
+
+The carrier is appropriate when one wants smooth phase tracking and seam-class identification.
+
+The split representation is appropriate when one wants to preserve the directional endpoint limits of the bounded Saw layer.
+
+Neither representation supplies a physical seam-crossing law.
+

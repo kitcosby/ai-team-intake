@@ -1,0 +1,81 @@
+You are producing a claim-manifest intake for one section of a mathematics manuscript (R Theory — Volume I, Book 2). Produce ONLY a manifest in JSON Lines format (one JSON object per line), plus a brief tally line after it. Do not claim to have run any verification — you are authoring a manifest only.
+
+IDs: vol1-b2-2XID-c<N>, sequential starting at c1, in source order.
+
+Keys — exactly these, in this order, for every row: id, claim, source_span, scope, rationale, dependencies, verification_job, label
+
+Rules:
+- claim: verbatim text from the source section below (normalized line-joins only; no paraphrase, no truncation). Reproduce math glyphs codepoint-exactly (this section includes: Ψ (Greek capital Psi U+03A8), ε (Greek small epsilon U+03B5), − (minus sign U+2212), — (em dash U+2014), ² (superscript two U+00B2), ∎ (end of proof U+220E), ∈ (element of U+2208), → (rightwards arrow U+2192), ≥ (greater-than or equal to U+2265), √ (square root U+221A), ∞ (infinity U+221E), and the subscript in Ψ_U exactly as in the source).
+- source_span: the heading text of the subsection the row belongs to only — no line numbers.
+- label: one of PROVED / CHECKED / ASSERTED / INCOMPLETE / STANDARD / DEFINITION / null. IMPORTANT lane rule: wording in the source such as "Theorem", "Lemma", "Corollary", "Definition", "Proof", or "certified" still gets ASSERTED in this manifest — never PROVED or CHECKED — except that a genuine definitional / notation-introducing statement itself is DEFINITION. Structural headings are rows with label null (claim = the heading text), and standalone "Proof." markers are also rows with label null.
+- scope: state the exact scope stated in the source; do not widen any claim beyond what the source states. Preserve exactly: Theorem 2.XI.T3 holds for every x∈D with |Ψ_U|² = urx²+uxp² = 1/H²−2/|H|; Corollary 2.XI.C3 — the modulus of Ψ_U depends only on the unsigned carrier magnitude |H| and does not by itself distinguish the sign of H or the sign of V, with |Ψ_U|² = (1−2|H|)/|H|²; and Corollary 2.XI.C4 — on D, |H|∈(0,1/4], so |Ψ_U|≥2√2, equality exactly at quadrant midpoints where urx=uxp=2ε, and as a seam is approached |H|→0 hence |Ψ_U|→+∞, so UNA complexification does not regularize the seam.
+- rationale: short; record any source status wording here, without upgrading the label.
+- dependencies: a list of row ids from this manifest only (e.g. ["vol1-b2-2XID-c1"]) — row ids only, no prose references; empty list if none; no self-dependencies.
+- verification_job: a short proposed check for that row (proposed only; do not claim it ran).
+- Cover the section completely to its boundary: §2.XI.D Modulus and signed carrier magnitude, including Theorem 2.XI.T3 and its proof, Corollary 2.XI.C3, and Corollary 2.XI.C4, ending with the sentence "Therefore UNA complexification does not regularize the seam."
+- Output the JSONL as a downloadable / code block so it can be saved as a file, then one tally line counting rows by label.
+
+SOURCE SECTION (verbatim, Book 2 §2.XI.D):
+2.XI.D — Modulus and signed carrier magnitude
+
+Theorem 2.XI.T3 — UNA complex modulus theorem [D]
+
+For every x∈D,
+
+|Ψ_U|²
+
+=urx²+uxp²
+
+=1/H²−2/|H|.
+
+Proof.
+
+For real u,v,
+
+|u+i v|²=u²+v²=(u+v)²−2uv.
+
+Sections 2.V and 2.VIII give
+
+u+v=1/H,
+
+uv=1/|H|.
+
+Therefore
+
+|Ψ_U|²
+
+=1/H²−2/|H|. ∎
+
+Corollary 2.XI.C3 — Modulus contains only |H|
+
+Since H²=|H|²,
+
+|Ψ_U|²
+
+=(1−2|H|)/|H|².
+
+Thus the modulus of Ψ_U depends only on the unsigned carrier magnitude |H|. It does not by itself distinguish the sign of H or the sign of V.
+
+Corollary 2.XI.C4 — Modulus range and seam divergence
+
+On D,
+
+|H|∈(0,1/4],
+
+so
+
+|Ψ_U|≥2√2.
+
+Equality occurs exactly at quadrant midpoints, where
+
+urx=uxp=2ε.
+
+As a seam is approached,
+
+|H|→0,
+
+hence
+
+|Ψ_U|→+∞.
+
+Therefore UNA complexification does not regularize the seam.

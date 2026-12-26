@@ -1,0 +1,120 @@
+2.X.C — Cosine-zero seam atlas
+
+Let c∈Σ_c. Again, π-periodicity makes every translated cosine-zero seam equivalent at the named level.
+
+Theorem 2.X.T5 — Primitive cosine-seam traces [B]
+
+At every c∈Σ_c,
+
+as x→c^−,
+
+(srx,sxp,cxp,crx)
+
+→
+
+(1,1,+∞,0),
+
+while as x→c^+,
+
+(srx,sxp,cxp,crx)
+
+→
+
+(1,1,0,+∞).
+
+Moreover, srx and sxp are actually defined at c on D_s and satisfy
+
+srx(c)=sxp(c)=1.
+
+The cosine pair has no ordinary real value at c because c∉D_c.
+
+Proof.
+
+Use Theorem 2.IX.T8 for the cosine zero–pole exchange and Theorem 2.IX.T9 for the regular sine-channel crossing. ∎
+
+Theorem 2.X.T6 — UNA cosine-seam traces [B]
+
+At every c∈Σ_c,
+
+as x→c^−,
+
+(urx,uxp)
+
+→
+
+(+1,+∞),
+
+while as x→c^+,
+
+(urx,uxp)
+
+→
+
+(−∞,−1).
+
+More precisely, if h→0^+,
+
+uxp(c−h)~+2/h,
+
+urx(c+h)~−2/h,
+
+while
+
+urx(c−h)→+1,
+
+uxp(c+h)→−1.
+
+Proof.
+
+Substitute the primitive asymptotics into the UNA definitions. ∎
+
+Theorem 2.X.T7 — Saw and FlatWave cosine-seam traces [B]
+
+At every c∈Σ_c,
+
+as x→c^−,
+
+(saw_r,saw_x)
+
+→
+
+(+1,0^+),
+
+FlatWave→+1,
+
+while as x→c^+,
+
+(saw_r,saw_x)
+
+→
+
+(0^−,−1),
+
+FlatWave→−1.
+
+Proof.
+
+Reciprocate Theorem 2.X.T6 and use FlatWave=saw_r+saw_x. ∎
+
+Theorem 2.X.T8 — Carrier cosine-seam value [R]
+
+At every c∈Σ_c,
+
+H(c)=0,
+
+V(c)=−1/2.
+
+Furthermore,
+
+H(c−h)~+h/2,
+
+H(c+h)~−h/2
+
+as h→0^+.
+
+Thus H crosses zero smoothly with negative derivative while FlatWave reverses from +1 to −1.
+
+Proof.
+
+Use the carrier formulas and Taylor expansion about c=π/2+kπ. ∎
+

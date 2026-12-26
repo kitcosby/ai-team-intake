@@ -1,0 +1,36 @@
+2.X.F — Why H remains smooth while FlatWave jumps
+
+Theorem 2.X.T11 — Vanishing-magnitude factorization [D]
+
+For every x∈D,
+
+H=FlatWave·saw_r·saw_x.
+
+Proof.
+
+Section 2.VI proved
+
+saw_r·saw_x=|sin 2x|/4=|H|
+
+and
+
+FlatWave=sgn(H).
+
+Therefore
+
+FlatWave·saw_r·saw_x
+
+=sgn(H)|H|
+
+=H. ∎
+
+Corollary 2.X.C4 — FlatWave jump is annihilated by the vanishing Saw product
+
+At every seam,
+
+saw_r·saw_x→0
+
+from both sides while FlatWave has opposite one-sided values ±1. Their product nevertheless tends to the same value 0 from both sides, producing the continuous H limit.
+
+This explains the seam regularization algebraically without assigning a value to FlatWave at the seam.
+

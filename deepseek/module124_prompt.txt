@@ -1,0 +1,119 @@
+You are producing a claim-manifest intake for one section of a mathematics manuscript (R Theory — Volume I, Book 2). Produce ONLY a manifest in JSON Lines format (one JSON object per line), plus a brief tally line after it. Do not claim to have run any verification — you are authoring a manifest only.
+
+IDs: vol1-b2-2XIH-c<N>, sequential starting at c1, in source order.
+
+Keys — exactly these, in this order, for every row: id, claim, source_span, scope, rationale, dependencies, verification_job, label
+
+Rules:
+- claim: verbatim text from the source section below (normalized line-joins only; no paraphrase, no truncation). Reproduce math glyphs codepoint-exactly (this section includes: — (em dash U+2014), · (middle dot U+00B7), θ (theta U+03B8), ² (superscript two U+00B2), − (minus U+2212), ∎ (end of proof U+220E), ’ (right single quote U+2019), ö (o-diaeresis U+00F6, in "Schrödinger")).
+- source_span: the heading text of the subsection the row belongs to only — no line numbers.
+- label: one of PROVED / CHECKED / ASSERTED / INCOMPLETE / STANDARD / DEFINITION / null. IMPORTANT lane rule: wording in the source such as "Theorem", "Lemma", "Corollary", "Definition", "Proof", or "certified" still gets ASSERTED in this manifest — never PROVED or CHECKED — except that a genuine definitional / notation-introducing statement itself is DEFINITION. Structural headings are rows with label null (claim = the heading text), and standalone "Proof." markers are also rows with label null.
+- scope: state the exact scope stated in the source; do not widen any claim beyond what the source states. Preserve exactly: Definition 2.XI.D2 defines Z_car(x)=2V(x)+i·4H(x) (equivalently Z_car=W+iU with W=2V and U=4H); Theorem 2.XI.T7 gives Z_car(x)=cos 2x+i sin 2x=e^{2ix} for every real x; Corollary 2.XI.C7 gives |Z_car|=1; Theorem 2.XI.T8 gives Z_car'=2i Z_car and consequently Z_car''+4Z_car=0; Corollary 2.XI.C8 states the equivalence, after the normalization Z_car=2V+i4H, of the two real equations H'=V and V'=−4H to the single complex equation Z_car'=2iZ_car; and Clarification 2.XI.CL2's non-scope exactly — the occurrence of i and a first-order complex equation does NOT make Z_car a quantum state and does NOT make x physical time, and no Hilbert space, Hamiltonian, Born rule, norm interpreted as probability, or time-evolution postulate has been introduced.
+- rationale: short; record any source status wording (e.g. "Theorem" / "Corollary" / "[R]" in source) here, without upgrading the label.
+- dependencies: a list of row ids from this manifest only (e.g. ["vol1-b2-2XIH-c1"]) — row ids only, no prose references; empty list if none; no self-dependencies.
+- verification_job: a short proposed check for that row (proposed only; do not claim it ran).
+- Cover the section completely to its boundary: §2.XI.H (Definition 2.XI.D2, Theorem 2.XI.T7, Corollary 2.XI.C7, Theorem 2.XI.T8, Corollary 2.XI.C8, Clarification 2.XI.CL2), ending with Clarification 2.XI.CL2's closing sentence "No Hilbert space, Hamiltonian, Born rule, norm interpreted as probability, or time-evolution postulate has been introduced."
+- Output the JSONL as a downloadable / code block so it can be saved as a file, then one tally line counting rows by label.
+
+SOURCE SECTION (verbatim, Book 2 §2.XI.H):
+2.XI.H — Smooth carrier complexification
+
+The harmonic carrier has a much stronger complex packaging because its two normalized components already form the ordinary unit circle.
+
+Definition 2.XI.D2 — Unit carrier phasor [R]
+
+Define
+
+Z_car(x)=2V(x)+i·4H(x).
+
+Equivalently, using W=2V and U=4H,
+
+Z_car=W+iU.
+
+Theorem 2.XI.T7 — Euler form of the carrier [R]
+
+For every real x,
+
+Z_car(x)=cos 2x+i sin 2x=e^{2ix}.
+
+Proof.
+
+Section 2.VIII gives
+
+2V=cos 2x,
+
+4H=sin 2x.
+
+Substitution yields
+
+Z_car=cos 2x+i sin 2x.
+
+Euler’s identity
+
+e^{iθ}=cos θ+i sin θ
+
+with θ=2x gives
+
+Z_car=e^{2ix}. ∎
+
+Corollary 2.XI.C7 — Unit modulus [R]
+
+For every real x,
+
+|Z_car|=1.
+
+Proof.
+
+|Z_car|²
+
+=cos²2x+sin²2x
+
+=1. ∎
+
+Theorem 2.XI.T8 — Complex linear harmonic equation [R]
+
+For every real x,
+
+Z_car'=2i Z_car.
+
+Consequently,
+
+Z_car''+4Z_car=0.
+
+Proof.
+
+Differentiate
+
+Z_car=e^{2ix}.
+
+Then
+
+Z_car'=2i e^{2ix}=2i Z_car.
+
+Differentiating once more gives
+
+Z_car''=(2i)²Z_car=−4Z_car. ∎
+
+Corollary 2.XI.C8 — Exact complex linearization of the real carrier system
+
+The two real first-order equations
+
+H'=V,
+
+V'=−4H
+
+are equivalent, after the normalization Z_car=2V+i4H, to the single complex linear equation
+
+Z_car'=2iZ_car.
+
+This is a genuine algebraic compression of the smooth carrier dynamics in the coordinate x.
+
+Clarification 2.XI.CL2 — Linear phase equation is not physical Schrödinger evolution
+
+The occurrence of
+
+i
+
+and a first-order complex equation does not make Z_car a quantum state and does not make x physical time.
+
+No Hilbert space, Hamiltonian, Born rule, norm interpreted as probability, or time-evolution postulate has been introduced.

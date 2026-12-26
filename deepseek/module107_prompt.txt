@@ -1,0 +1,49 @@
+You are producing a claim-manifest intake for one section of a mathematics manuscript (R Theory — Volume I, Book 2). Produce ONLY a manifest in JSON Lines format (one JSON object per line), plus a brief tally line after it. Do not claim to have run any verification — you are authoring a manifest only.
+
+IDs: vol1-b2-2XA-c<N>, sequential starting at c1, in source order.
+
+Keys — exactly these, in this order, for every row: id, claim, source_span, scope, rationale, dependencies, verification_job, label
+
+Rules:
+- claim: verbatim text from the source section below (normalized line-joins only; no paraphrase, no truncation). Reproduce math glyphs codepoint-exactly (this section includes: — (em dash U+2014), → (rightwards arrow U+2192), − (minus sign U+2212, in the superscripts b^− and in 0^−)).
+- source_span: the heading text of the subsection the row belongs to only — no line numbers.
+- label: one of PROVED / CHECKED / ASSERTED / INCOMPLETE / STANDARD / DEFINITION / null. IMPORTANT lane rule: wording in the source such as "Theorem", "Lemma", "Corollary", "Definition", "Proof", "Proved", or "certified" still gets ASSERTED in this manifest — never PROVED or CHECKED — except that a genuine definitional / notation-introducing statement itself is DEFINITION. Structural headings are rows with label null (claim = the heading text), and standalone "Proof." markers are also rows with label null.
+- scope: state the exact scope stated in the source; do not widen any claim beyond what the source states. Preserve exactly: the one-sided convention (x→b^− = approach from the quadrant immediately to the left; x→b^+ = approach from the quadrant immediately to the right); the descriptive forms 0^+ and 0^− are limit annotations, not new numbers; and the three ordered tuples exactly as given (primitive quartet (srx,sxp,cxp,crx), UNA pair (urx,uxp), Saw pair (saw_r,saw_x)).
+- rationale: short; record any source status wording here, without upgrading the label.
+- dependencies: a list of row ids from this manifest only (e.g. ["vol1-b2-2XA-c1"]) — row ids only, no prose references; empty list if none; no self-dependencies.
+- verification_job: a short proposed check for that row (proposed only; do not claim it ran).
+- Cover the section completely to its boundary: the §2.X section heading, §2.X.A heading, and every statement in §2.X.A (Purpose and one-sided convention), ending with the Saw pair tuple (saw_r,saw_x).
+- Output the JSONL as a downloadable / code block so it can be saved as a file, then one tally line counting rows by label.
+
+SOURCE SECTION (verbatim, Book 2 §2.X opening + §2.X.A):
+2.X — COMPLETE NAMED BOUNDARY ATLAS: ZERO, POLE, JUMP, AND SMOOTH GLUING
+
+2.X.A — Purpose and one-sided convention
+
+Book 1 established that boundary behavior is function-relative and that split-boundary traces must not be confused with glued continuation. Book 2 can now instantiate that grammar for every named layer introduced so far.
+
+For a seam point b, the notation
+
+x→b^−
+
+means approach from the quadrant immediately to the left, and
+
+x→b^+
+
+means approach from the quadrant immediately to the right.
+
+Where a limit tends to zero through positive or negative values, the descriptive forms 0^+ and 0^− will be used locally to retain the one-sided sign. These are limit annotations, not new numbers.
+
+The ordered tuples used below are:
+
+primitive quartet:
+
+(srx,sxp,cxp,crx),
+
+UNA pair:
+
+(urx,uxp),
+
+Saw pair:
+
+(saw_r,saw_x).

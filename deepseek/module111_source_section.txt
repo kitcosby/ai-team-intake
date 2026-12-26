@@ -1,0 +1,66 @@
+2.X.E — Exact Saw endpoint exchange
+
+Theorem 2.X.T10 — Split Saw endpoint theorem [B]
+
+At every seam b_k, the left and right Saw limits have the form
+
+left:
+
+(saw_r,saw_x)
+
+→
+
+(ε_−,0),
+
+right:
+
+(saw_r,saw_x)
+
+→
+
+(0,ε_+),
+
+where
+
+ε_+=−ε_−,
+
+ε_−=(-1)^{k-1},
+
+ε_+=(-1)^k.
+
+The zero component approaches zero with the same sign as the nonzero component on that side.
+
+Proof.
+
+For even k this is Theorem 2.X.T3. For odd k it is Theorem 2.X.T7. ∎
+
+Corollary 2.X.C2 — Absolute Saw endpoint exchange
+
+Taking absolute values gives
+
+left:
+
+(|saw_r|,|saw_x|)→(1,0),
+
+right:
+
+(|saw_r|,|saw_x|)→(0,1).
+
+This is an exact split-boundary endpoint statement. It is not a probability-transfer law, a conservation process, or a physical handoff.
+
+Corollary 2.X.C3 — UNA reciprocal endpoint theorem
+
+The corresponding UNA limits are
+
+left:
+
+(urx,uxp)→(ε_−, ε_−∞),
+
+right:
+
+(urx,uxp)→(ε_+∞, ε_+),
+
+where the notation ε∞ means divergence with sign ε.
+
+Thus the finite unit UNA component and the divergent UNA component exchange labels across every seam, exactly reciprocally to the Saw endpoint exchange.
+
