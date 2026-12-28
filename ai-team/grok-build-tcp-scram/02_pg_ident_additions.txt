@@ -1,0 +1,14 @@
+# 02_pg_ident_additions.txt (Grok, verified correct by Muse)
+# Append these exact lines to the existing "lampy_local" map in pg_ident.conf.
+# Current map already contains:
+#   lampy_local   root      postgres
+#   lampy_local   postgres  postgres
+# The four new mappings allow the root OS user to authenticate as the
+# dedicated LOGIN roles via peer (the consumers request their role with -U /
+# the connection user parameter; peer checks the requested role against
+# this map).
+
+lampy_local   root      pgai_rtheory_worker
+lampy_local   root      pgai_bible_worker
+lampy_local   root      pgai_artifact_worker
+lampy_local   root      gwen_training_runner
