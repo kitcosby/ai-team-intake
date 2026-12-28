@@ -49,6 +49,6 @@ SELECT artifact_id, 'registered', 2, 'Nightly notes archive; sha256 verified hos
 RETURNING artifact_id;
 COMMIT;
 EOF
-AID=$(cat "$SQL" | ~/workspace/lampy-ssh2.sh 'psql -h 127.0.0.1 -U postgres -d artifact_ledger -v ON_ERROR_STOP=1 -At' 2>/dev/null | sed -n 2p)
+AID=$(cat "$SQL" | ~/workspace/lampy-ssh2.sh 'psql -h /tmp -U postgres -d artifact_ledger -v ON_ERROR_STOP=1 -At' 2>/dev/null | sed -n 2p)
 rm -f "$LOCAL" "$SQL"
 echo "RESULT OK slug=$SLUG artifact_id=$AID sha256=$SHA size=$SIZE entries=$COUNT remote=$REMOTE"
