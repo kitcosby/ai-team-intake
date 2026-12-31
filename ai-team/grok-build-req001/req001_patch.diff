@@ -1,0 +1,81 @@
+--- oauth_as_dev_original.py	2026-12-24 15:52:23.745268989 +0000
++++ oauth_as_patched.py	2026-12-24 15:57:42.876266530 +0000
+@@ -289,15 +289,40 @@
+                 "Already completed",
+                 "<p>This request was already completed. Return to the "
+                 "app to finish connecting.</p>"))
+-        if rec["status"] != "approved":
++        if rec["status"] not in ("approved", "issued"):
+             body = (
+                 f"<p>Request <b>{req_id}</b> is still awaiting owner approval.</p>"
+                 f"<p><a href='/oauth/authorize/complete?req={req_id}'>"
+                 "Check again</a></p>"
+             )
+             return HTMLResponse(_page("Still pending", body))
+-        code = secrets.token_urlsafe(32)
+         codes = _load(CODES_FILE, "codes")
++        # REQ-001: before ANY mint for this request, settle what its
++        # earlier codes say. This runs on the "approved" path too, not
++        # only the "issued" re-drive: if an earlier mint saved its code
++        # but the pending save failed, the record still reads
++        # "approved" with a live code outstanding, and minting again
++        # without invalidating would leave two live codes.
++        mine = [e for e in codes.values()
++                if e.get("req_id") == req_id]
++        if any(e.get("redeemed") for e in mine):
++            # A code for this request WAS redeemed, but the pending
++            # record never advanced (its save failed at redemption
++            # time). Heal the record; never mint another code.
++            pending[req_id]["status"] = "completed"
++            _save(PENDING_FILE, "requests", pending)
++            return HTMLResponse(_page(
++                "Already completed",
++                "<p>This request was already completed. Return to the "
++                "app to finish connecting.</p>"))
++        # Invalidate every outstanding code BEFORE minting its
++        # replacement, inside the same LOCK, so a request never has
++        # two live codes. A missing "used" field is treated as
++        # already unusable (conservative; GPT review F3).
++        for entry in mine:
++            if not entry.get("used", True):
++                entry["used"] = True
++        code = secrets.token_urlsafe(32)
+         codes[_sha(code)] = {
+             "client_id": rec["client_id"],
+             "redirect_uri": rec["redirect_uri"],
+@@ -305,9 +330,12 @@
+             "scope": rec["scope"],
+             "expires": int(time.time()) + 600,
+             "used": False,
++            "req_id": req_id,
+         }
+         _save(CODES_FILE, "codes", codes)
+-        pending[req_id]["status"] = "completed"
++        # Minting is not completion: the request is "issued" until the
++        # token endpoint redeems the code (REQ-001).
++        pending[req_id]["status"] = "issued"
+         _save(PENDING_FILE, "requests", pending)
+         redirect_uri = rec["redirect_uri"]
+         state = rec["state"]
+@@ -382,7 +410,21 @@
+                     status_code=400,
+                 )
+             rec["used"] = True
++            rec["redeemed"] = True
+             _save(CODES_FILE, "codes", codes)
++            # REQ-001: redemption is what completes a request. The
++            # pending record has been at "issued" since the code was
++            # minted; only now does it become "completed". Every
++            # validation (code state, client, redirect URI, PKCE) has
++            # already passed above — a failed validation returns
++            # before this point and never completes a request.
++            code_req_id = rec.get("req_id")
++            if code_req_id is not None:
++                pend = _load(PENDING_FILE, "requests")
++                prec = pend.get(code_req_id)
++                if prec is not None and prec["status"] == "issued":
++                    prec["status"] = "completed"
++                    _save(PENDING_FILE, "requests", pend)
+         access_scopes = [s for s in rec["scope"].split()
+                          if s != "offline_access"]
+         access = issue_access_token(f"oauth:{_client['client_name']}",
